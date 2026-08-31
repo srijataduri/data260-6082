@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-08-31T08:21:49.426538+00:00",
+  "temperatures": {
+    "0.0": {
+      "run_count": 20,
+      "distinct_tag_sets": 1,
+      "tags_in_all_runs": [
+        "publictransportdisruption",
+        "roadconstructionimpact",
+        "route22delays"
+      ],
+      "tags_in_exactly_one_run": [],
+      "latency_ms": {
+        "p50": 195499.72,
+        "p95": 272581.4,
+        "p99": 280784.76
+      }
+    },
+    "0.7": {
+      "run_count": 20,
+      "distinct_tag_sets": 10,
+      "tags_in_all_runs": [],
+      "tags_in_exactly_one_run": [
+        "downtown lane closure",
+        "downtown traffic congestion",
+        "lane closure impact",
+        "public transit delay",
+        "public transit disruption",
+        "route 22 delays",
+        "route 22 traffic disruption",
+        "route 22 transit delay",
+        "single lane blockage",
+        "traffic lane blockage",
+        "travel time increase"
+      ],
+      "latency_ms": {
+        "p50": 250721.59,
+        "p95": 369769.08,
+        "p99": 379247.06
+      }
+    }
+  }
+}

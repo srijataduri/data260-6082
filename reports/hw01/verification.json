@@ -1,0 +1,40 @@
+{
+  "homework": "hw01",
+  "sid4": "6082",
+  "domain_id": 2,
+  "domain": "Municipal transit incidents",
+  "verified_at": "2026-08-31T08:27:23.352433+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "required_files",
+      "passed": true,
+      "details": "All required files are present."
+    },
+    {
+      "name": "html_requirements",
+      "passed": true,
+      "details": "HTML requirements are present."
+    },
+    {
+      "name": "javascript_requirements",
+      "passed": true,
+      "details": "JavaScript requirements are present."
+    },
+    {
+      "name": "nondeterminism_experiment",
+      "passed": true,
+      "details": "Total=40, temperature_0.0=20, temperature_0.7=20"
+    },
+    {
+      "name": "screenshots",
+      "passed": true,
+      "details": "Expected screenshots are present."
+    },
+    {
+      "name": "docker_web_application",
+      "passed": true,
+      "details": "HTTP status from localhost:8682 = 200"
+    }
+  ]
+}

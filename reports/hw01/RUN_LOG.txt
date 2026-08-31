@@ -1,0 +1,160 @@
+[2026-08-31T00:45:27.123410+00:00] Starting experiment with qwen3:8b
+[2026-08-31T00:45:27.123532+00:00] temperature=0.0, run=1/1
+Saved: {"temperature": 0.0, "run": 1, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 143121.99}
+[2026-08-31T00:47:50.258471+00:00] temperature=0.7, run=1/1
+Saved: {"temperature": 0.7, "run": 1, "tags": ["Route22Delays", "RoadConstructionImpact", "DowntownTrafficCongestion"], "latency_ms": 317837.78}
+Experiment complete.
+{
+  "generated_at": "2026-08-31T00:53:36.528176+00:00",
+  "temperatures": {
+    "0.0": {
+      "run_count": 1,
+      "distinct_tag_sets": 1,
+      "tags_in_all_runs": [
+        "publictransportdisruption",
+        "roadconstructionimpact",
+        "route22delays"
+      ],
+      "tags_in_exactly_one_run": [
+        "publictransportdisruption",
+        "roadconstructionimpact",
+        "route22delays"
+      ],
+      "latency_ms": {
+        "p50": 143121.99,
+        "p95": 143121.99,
+        "p99": 143121.99
+      }
+    },
+    "0.7": {
+      "run_count": 1,
+      "distinct_tag_sets": 1,
+      "tags_in_all_runs": [
+        "downtowntrafficcongestion",
+        "roadconstructionimpact",
+        "route22delays"
+      ],
+      "tags_in_exactly_one_run": [
+        "downtowntrafficcongestion",
+        "roadconstructionimpact",
+        "route22delays"
+      ],
+      "latency_ms": {
+        "p50": 317837.78,
+        "p95": 317837.78,
+        "p99": 317837.78
+      }
+    }
+  }
+}
+[2026-08-31T01:47:46.069051+00:00] Starting experiment with qwen3:8b
+[2026-08-31T01:47:46.069186+00:00] temperature=0.0, run=8/20
+[2026-08-31T01:52:28.821840+00:00] Starting experiment with qwen3:8b
+[2026-08-31T01:52:28.822205+00:00] temperature=0.0, run=8/20
+Saved: {"temperature": 0.0, "run": 8, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 123850.7}
+[2026-08-31T01:54:32.684407+00:00] temperature=0.0, run=9/20
+Saved: {"temperature": 0.0, "run": 9, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 263343.81}
+[2026-08-31T01:58:56.040932+00:00] temperature=0.0, run=10/20
+Saved: {"temperature": 0.0, "run": 10, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 282835.6}
+[2026-08-31T02:31:10.088398+00:00] temperature=0.0, run=11/20
+Saved: {"temperature": 0.0, "run": 11, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 116173.58}
+[2026-08-31T02:33:06.273333+00:00] temperature=0.0, run=12/20
+Saved: {"temperature": 0.0, "run": 12, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 165218.05}
+[2026-08-31T02:35:51.504944+00:00] temperature=0.0, run=13/20
+Saved: {"temperature": 0.0, "run": 13, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 171126.23}
+[2026-08-31T02:38:42.645468+00:00] temperature=0.0, run=14/20
+Saved: {"temperature": 0.0, "run": 14, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 219873.21}
+[2026-08-31T02:42:22.533906+00:00] temperature=0.0, run=15/20
+Saved: {"temperature": 0.0, "run": 15, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 272041.71}
+[2026-08-31T02:46:54.589581+00:00] temperature=0.0, run=16/20
+Saved: {"temperature": 0.0, "run": 16, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 269061.13}
+[2026-08-31T02:51:23.660619+00:00] temperature=0.0, run=17/20
+Saved: {"temperature": 0.0, "run": 17, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 135446.77}
+[2026-08-31T03:18:15.567345+00:00] temperature=0.0, run=18/20
+Saved: {"temperature": 0.0, "run": 18, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 113635.35}
+[2026-08-31T03:20:09.211887+00:00] temperature=0.0, run=19/20
+Saved: {"temperature": 0.0, "run": 19, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 161981.79}
+[2026-08-31T03:22:51.203851+00:00] temperature=0.0, run=20/20
+Saved: {"temperature": 0.0, "run": 20, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 166274.31}
+[2026-08-31T03:25:37.487984+00:00] temperature=0.7, run=2/20
+Saved: {"temperature": 0.7, "run": 2, "tags": ["Route22Delays", "RoadConstructionImpact", "DowntownTrafficJam"], "latency_ms": 220337.37}
+[2026-08-31T03:29:17.834583+00:00] temperature=0.7, run=3/20
+Saved: {"temperature": 0.7, "run": 3, "tags": ["Route22Delays", "RoadConstructionImpact", "DowntownTrafficJam"], "latency_ms": 381616.56}
+[2026-08-31T03:35:39.460726+00:00] temperature=0.7, run=4/20
+Saved: {"temperature": 0.7, "run": 4, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 341666.91}
+[2026-08-31T03:41:21.135269+00:00] temperature=0.7, run=5/20
+Saved: {"temperature": 0.7, "run": 5, "tags": ["Route 22 Delays", "Road Construction Impact", "Downtown Traffic Disruption"], "latency_ms": 182406.66}
+[2026-08-31T03:44:23.552096+00:00] temperature=0.7, run=6/20
+Saved: {"temperature": 0.7, "run": 6, "tags": ["Route22Delays", "RoadConstructionImpact", "DowntownTrafficCongestion"], "latency_ms": 328057.32}
+[2026-08-31T03:49:51.624862+00:00] temperature=0.7, run=7/20
+Saved: {"temperature": 0.7, "run": 7, "tags": ["Road Construction Impact", "Downtown Lane Closure", "Route 22 Traffic Disruption"], "latency_ms": 157468.26}
+[2026-08-31T03:52:29.107573+00:00] temperature=0.7, run=8/20
+Saved: {"temperature": 0.7, "run": 8, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 274114.17}
+[2026-08-31T03:57:03.898898+00:00] temperature=0.7, run=9/20
+Saved: {"temperature": 0.7, "run": 9, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 289847.23}
+[2026-08-31T04:01:53.763838+00:00] temperature=0.7, run=10/20
+Saved: {"temperature": 0.7, "run": 10, "tags": ["Route22Delays", "RoadConstructionImpact", "DowntownTrafficJam"], "latency_ms": 188471.31}
+[2026-08-31T04:05:02.251359+00:00] temperature=0.7, run=11/20
+Saved: {"temperature": 0.7, "run": 11, "tags": ["Lane Closure Impact", "Downtown Traffic Congestion", "Route 22 Transit Delay"], "latency_ms": 167951.38}
+[2026-08-31T04:07:50.216619+00:00] temperature=0.7, run=12/20
+Saved: {"temperature": 0.7, "run": 12, "tags": ["Road Construction Impact", "Public Transit Disruption", "Traffic Lane Blockage"], "latency_ms": 151081.83}
+[2026-08-31T04:10:21.313768+00:00] temperature=0.7, run=13/20
+Saved: {"temperature": 0.7, "run": 13, "tags": ["Road Construction Impact", "Bus Route Delay", "Downtown Traffic Disruption"], "latency_ms": 184891.0}
+[2026-08-31T04:13:26.216070+00:00] temperature=0.7, run=14/20
+Saved: {"temperature": 0.7, "run": 14, "tags": ["Route22Delays", "RoadConstructionImpact", "DowntownTrafficJam"], "latency_ms": 115598.59}
+[2026-08-31T04:15:21.831365+00:00] temperature=0.7, run=15/20
+Saved: {"temperature": 0.7, "run": 15, "tags": ["Route22Delays", "RoadConstructionImpact", "DowntownTrafficJam"], "latency_ms": 248345.79}
+[2026-08-31T04:19:30.195122+00:00] temperature=0.7, run=16/20
+Saved: {"temperature": 0.7, "run": 16, "tags": ["Route22Delays", "RoadConstructionImpact", "DowntownTrafficJam"], "latency_ms": 300673.08}
+[2026-08-31T04:24:30.887365+00:00] temperature=0.7, run=17/20
+Saved: {"temperature": 0.7, "run": 17, "tags": ["Bus Route Delay", "Road Construction Impact", "Travel Time Increase"], "latency_ms": 348542.96}
+[2026-08-31T04:30:19.427540+00:00] temperature=0.7, run=18/20
+Saved: {"temperature": 0.7, "run": 18, "tags": ["Road Construction Impact", "Single Lane Blockage", "Public Transit Delay"], "latency_ms": 369145.53}
+[2026-08-31T04:36:28.589205+00:00] temperature=0.7, run=19/20
+Saved: {"temperature": 0.7, "run": 19, "tags": ["Route22Delays", "RoadConstructionImpact", "PublicTransportDisruption"], "latency_ms": 219578.25}
+[2026-08-31T04:40:08.182742+00:00] temperature=0.7, run=20/20
+Saved: {"temperature": 0.7, "run": 20, "tags": ["Route22Delays", "RoadConstructionImpact", "DowntownTrafficCongestion"], "latency_ms": 253097.39}
+Experiment complete.
+{
+  "generated_at": "2026-08-31T04:44:21.295274+00:00",
+  "temperatures": {
+    "0.0": {
+      "run_count": 20,
+      "distinct_tag_sets": 1,
+      "tags_in_all_runs": [
+        "publictransportdisruption",
+        "roadconstructionimpact",
+        "route22delays"
+      ],
+      "tags_in_exactly_one_run": [],
+      "latency_ms": {
+        "p50": 195499.72,
+        "p95": 272581.4,
+        "p99": 280784.76
+      }
+    },
+    "0.7": {
+      "run_count": 20,
+      "distinct_tag_sets": 10,
+      "tags_in_all_runs": [],
+      "tags_in_exactly_one_run": [
+        "downtown lane closure",
+        "downtown traffic congestion",
+        "lane closure impact",
+        "public transit delay",
+        "public transit disruption",
+        "route 22 delays",
+        "route 22 traffic disruption",
+        "route 22 transit delay",
+        "single lane blockage",
+        "traffic lane blockage",
+        "travel time increase"
+      ],
+      "latency_ms": {
+        "p50": 250721.59,
+        "p95": 369769.08,
+        "p99": 379247.06
+      }
+    }
+  }
+}

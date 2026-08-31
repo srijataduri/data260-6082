@@ -1,0 +1,1122 @@
+[
+  {
+    "timestamp": "2026-08-31T00:47:50.254768+00:00",
+    "temperature": 0.0,
+    "run": 1,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 143121.99,
+    "usage": {
+      "planner": {
+        "input_tokens": 417,
+        "output_tokens": 66,
+        "total_tokens": 483,
+        "latency_ms": 35433.85
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 107688.14
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T00:53:36.519855+00:00",
+    "temperature": 0.7,
+    "run": 1,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "DowntownTrafficCongestion"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 317837.78,
+    "usage": {
+      "planner": {
+        "input_tokens": 414,
+        "output_tokens": 74,
+        "total_tokens": 488,
+        "latency_ms": 74272.39
+      },
+      "reviewer": {
+        "input_tokens": 1689,
+        "output_tokens": 57,
+        "total_tokens": 1746,
+        "latency_ms": 243565.39
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T01:25:22.079248+00:00",
+    "temperature": 0.0,
+    "run": 2,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 134726.26,
+    "usage": {
+      "planner": {
+        "input_tokens": 417,
+        "output_tokens": 66,
+        "total_tokens": 483,
+        "latency_ms": 32057.59
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 102668.67
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T01:29:07.201696+00:00",
+    "temperature": 0.0,
+    "run": 3,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 225112.75,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 39383.52
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 185729.23
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T01:32:58.922692+00:00",
+    "temperature": 0.0,
+    "run": 4,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 231711.52,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 43060.45
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 188651.07
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T01:36:58.587468+00:00",
+    "temperature": 0.0,
+    "run": 5,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 239654.09,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 44101.6
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 195552.49
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T01:41:13.250285+00:00",
+    "temperature": 0.0,
+    "run": 6,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 254651.44,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 47568.46
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 207082.98
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T01:45:41.705265+00:00",
+    "temperature": 0.0,
+    "run": 7,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 268439.75,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 50261.49
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 218178.26
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T01:54:32.677675+00:00",
+    "temperature": 0.0,
+    "run": 8,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 123850.7,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 21816.82
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 102033.88
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T01:58:56.033489+00:00",
+    "temperature": 0.0,
+    "run": 9,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 263343.81,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 53290.85
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 210052.96
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T02:31:10.081768+00:00",
+    "temperature": 0.0,
+    "run": 10,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 282835.6,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 41886.66
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 240948.94
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T02:33:06.265266+00:00",
+    "temperature": 0.0,
+    "run": 11,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 116173.58,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 22839.45
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 93334.13
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T02:35:51.495401+00:00",
+    "temperature": 0.0,
+    "run": 12,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 165218.05,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 24422.76
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 140795.29
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T02:38:42.637198+00:00",
+    "temperature": 0.0,
+    "run": 13,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 171126.23,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 38479.9
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 132646.33
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T02:42:22.523439+00:00",
+    "temperature": 0.0,
+    "run": 14,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 219873.21,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 35669.59
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 184203.62
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T02:46:54.580319+00:00",
+    "temperature": 0.0,
+    "run": 15,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 272041.71,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 55089.07
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 216952.64
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T02:51:23.655474+00:00",
+    "temperature": 0.0,
+    "run": 16,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 269061.13,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 52520.47
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 216540.66
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:18:15.559014+00:00",
+    "temperature": 0.0,
+    "run": 17,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 135446.77,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 36061.75
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 99385.02
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:20:09.205344+00:00",
+    "temperature": 0.0,
+    "run": 18,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 113635.35,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 22579.64
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 91055.71
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:22:51.196389+00:00",
+    "temperature": 0.0,
+    "run": 19,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 161981.79,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 23281.86
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 138699.93
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:25:37.480103+00:00",
+    "temperature": 0.0,
+    "run": 20,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 166274.31,
+    "usage": {
+      "planner": {
+        "input_tokens": 404,
+        "output_tokens": 66,
+        "total_tokens": 470,
+        "latency_ms": 32421.04
+      },
+      "reviewer": {
+        "input_tokens": 1586,
+        "output_tokens": 52,
+        "total_tokens": 1638,
+        "latency_ms": 133853.27
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:29:17.827343+00:00",
+    "temperature": 0.7,
+    "run": 2,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "DowntownTrafficJam"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 220337.37,
+    "usage": {
+      "planner": {
+        "input_tokens": 462,
+        "output_tokens": 72,
+        "total_tokens": 534,
+        "latency_ms": 44307.44
+      },
+      "reviewer": {
+        "input_tokens": 1589,
+        "output_tokens": 56,
+        "total_tokens": 1645,
+        "latency_ms": 176029.93
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:35:39.453402+00:00",
+    "temperature": 0.7,
+    "run": 3,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "DowntownTrafficJam"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 381616.56,
+    "usage": {
+      "planner": {
+        "input_tokens": 1136,
+        "output_tokens": 69,
+        "total_tokens": 1205,
+        "latency_ms": 140364.14
+      },
+      "reviewer": {
+        "input_tokens": 1980,
+        "output_tokens": 52,
+        "total_tokens": 2032,
+        "latency_ms": 241252.42
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:41:21.129582+00:00",
+    "temperature": 0.7,
+    "run": 4,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane, increasing travel time.",
+    "latency_ms": 341666.91,
+    "usage": {
+      "planner": {
+        "input_tokens": 1006,
+        "output_tokens": 73,
+        "total_tokens": 1079,
+        "latency_ms": 125006.99
+      },
+      "reviewer": {
+        "input_tokens": 1814,
+        "output_tokens": 52,
+        "total_tokens": 1866,
+        "latency_ms": 216659.92
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:44:23.545627+00:00",
+    "temperature": 0.7,
+    "run": 5,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route 22 Delays",
+      "Road Construction Impact",
+      "Downtown Traffic Disruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking one lane.",
+    "latency_ms": 182406.66,
+    "usage": {
+      "planner": {
+        "input_tokens": 417,
+        "output_tokens": 76,
+        "total_tokens": 493,
+        "latency_ms": 49870.71
+      },
+      "reviewer": {
+        "input_tokens": 1152,
+        "output_tokens": 50,
+        "total_tokens": 1202,
+        "latency_ms": 132535.95
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:49:51.614489+00:00",
+    "temperature": 0.7,
+    "run": 6,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "DowntownTrafficCongestion"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking one lane.",
+    "latency_ms": 328057.32,
+    "usage": {
+      "planner": {
+        "input_tokens": 983,
+        "output_tokens": 66,
+        "total_tokens": 1049,
+        "latency_ms": 121725.97
+      },
+      "reviewer": {
+        "input_tokens": 1684,
+        "output_tokens": 49,
+        "total_tokens": 1733,
+        "latency_ms": 206331.35
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:52:29.100369+00:00",
+    "temperature": 0.7,
+    "run": 7,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Road Construction Impact",
+      "Downtown Lane Closure",
+      "Route 22 Traffic Disruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 157468.26,
+    "usage": {
+      "planner": {
+        "input_tokens": 550,
+        "output_tokens": 84,
+        "total_tokens": 634,
+        "latency_ms": 68768.47
+      },
+      "reviewer": {
+        "input_tokens": 789,
+        "output_tokens": 54,
+        "total_tokens": 843,
+        "latency_ms": 88699.79
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T03:57:03.263963+00:00",
+    "temperature": 0.7,
+    "run": 8,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane.",
+    "latency_ms": 274114.17,
+    "usage": {
+      "planner": {
+        "input_tokens": 1138,
+        "output_tokens": 70,
+        "total_tokens": 1208,
+        "latency_ms": 151792.42
+      },
+      "reviewer": {
+        "input_tokens": 1116,
+        "output_tokens": 48,
+        "total_tokens": 1164,
+        "latency_ms": 122321.75
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:01:53.753730+00:00",
+    "temperature": 0.7,
+    "run": 9,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane, increasing travel time.",
+    "latency_ms": 289847.23,
+    "usage": {
+      "planner": {
+        "input_tokens": 1061,
+        "output_tokens": 81,
+        "total_tokens": 1142,
+        "latency_ms": 129810.78
+      },
+      "reviewer": {
+        "input_tokens": 1362,
+        "output_tokens": 56,
+        "total_tokens": 1418,
+        "latency_ms": 160036.45
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:05:02.241391+00:00",
+    "temperature": 0.7,
+    "run": 10,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "DowntownTrafficJam"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane, increasing travel time.",
+    "latency_ms": 188471.31,
+    "usage": {
+      "planner": {
+        "input_tokens": 490,
+        "output_tokens": 74,
+        "total_tokens": 564,
+        "latency_ms": 51496.86
+      },
+      "reviewer": {
+        "input_tokens": 1256,
+        "output_tokens": 56,
+        "total_tokens": 1312,
+        "latency_ms": 136974.45
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:07:50.207712+00:00",
+    "temperature": 0.7,
+    "run": 11,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Lane Closure Impact",
+      "Downtown Traffic Congestion",
+      "Route 22 Transit Delay"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane, increasing travel time.",
+    "latency_ms": 167951.38,
+    "usage": {
+      "planner": {
+        "input_tokens": 743,
+        "output_tokens": 82,
+        "total_tokens": 825,
+        "latency_ms": 96165.14
+      },
+      "reviewer": {
+        "input_tokens": 663,
+        "output_tokens": 54,
+        "total_tokens": 717,
+        "latency_ms": 71786.24
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:10:21.303581+00:00",
+    "temperature": 0.7,
+    "run": 12,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Road Construction Impact",
+      "Public Transit Disruption",
+      "Traffic Lane Blockage"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 151081.83,
+    "usage": {
+      "planner": {
+        "input_tokens": 501,
+        "output_tokens": 78,
+        "total_tokens": 579,
+        "latency_ms": 64706.26
+      },
+      "reviewer": {
+        "input_tokens": 728,
+        "output_tokens": 51,
+        "total_tokens": 779,
+        "latency_ms": 86375.57
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:13:26.209071+00:00",
+    "temperature": 0.7,
+    "run": 13,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Road Construction Impact",
+      "Bus Route Delay",
+      "Downtown Traffic Disruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 184891.0,
+    "usage": {
+      "planner": {
+        "input_tokens": 454,
+        "output_tokens": 85,
+        "total_tokens": 539,
+        "latency_ms": 62030.73
+      },
+      "reviewer": {
+        "input_tokens": 1006,
+        "output_tokens": 51,
+        "total_tokens": 1057,
+        "latency_ms": 122860.27
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:15:21.819629+00:00",
+    "temperature": 0.7,
+    "run": 14,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "DowntownTrafficJam"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 115598.59,
+    "usage": {
+      "planner": {
+        "input_tokens": 470,
+        "output_tokens": 74,
+        "total_tokens": 544,
+        "latency_ms": 55691.04
+      },
+      "reviewer": {
+        "input_tokens": 579,
+        "output_tokens": 56,
+        "total_tokens": 635,
+        "latency_ms": 59907.55
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:19:30.184080+00:00",
+    "temperature": 0.7,
+    "run": 15,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "DowntownTrafficJam"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking one lane and increased travel time.",
+    "latency_ms": 248345.79,
+    "usage": {
+      "planner": {
+        "input_tokens": 888,
+        "output_tokens": 72,
+        "total_tokens": 960,
+        "latency_ms": 117626.88
+      },
+      "reviewer": {
+        "input_tokens": 1106,
+        "output_tokens": 56,
+        "total_tokens": 1162,
+        "latency_ms": 130718.91
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:24:30.874959+00:00",
+    "temperature": 0.7,
+    "run": 16,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "DowntownTrafficJam"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and extending travel time.",
+    "latency_ms": 300673.08,
+    "usage": {
+      "planner": {
+        "input_tokens": 467,
+        "output_tokens": 70,
+        "total_tokens": 537,
+        "latency_ms": 58726.56
+      },
+      "reviewer": {
+        "input_tokens": 1882,
+        "output_tokens": 56,
+        "total_tokens": 1938,
+        "latency_ms": 241946.52
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:30:19.420025+00:00",
+    "temperature": 0.7,
+    "run": 17,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Bus Route Delay",
+      "Road Construction Impact",
+      "Travel Time Increase"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 348542.96,
+    "usage": {
+      "planner": {
+        "input_tokens": 670,
+        "output_tokens": 65,
+        "total_tokens": 735,
+        "latency_ms": 86990.91
+      },
+      "reviewer": {
+        "input_tokens": 1999,
+        "output_tokens": 49,
+        "total_tokens": 2048,
+        "latency_ms": 261552.05
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:36:28.576083+00:00",
+    "temperature": 0.7,
+    "run": 18,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Road Construction Impact",
+      "Single Lane Blockage",
+      "Public Transit Delay"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking one lane, increasing travel time.",
+    "latency_ms": 369145.53,
+    "usage": {
+      "planner": {
+        "input_tokens": 788,
+        "output_tokens": 68,
+        "total_tokens": 856,
+        "latency_ms": 108046.04
+      },
+      "reviewer": {
+        "input_tokens": 2006,
+        "output_tokens": 50,
+        "total_tokens": 2056,
+        "latency_ms": 261099.49
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:40:08.171646+00:00",
+    "temperature": 0.7,
+    "run": 19,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "PublicTransportDisruption"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 219578.25,
+    "usage": {
+      "planner": {
+        "input_tokens": 424,
+        "output_tokens": 86,
+        "total_tokens": 510,
+        "latency_ms": 55781.02
+      },
+      "reviewer": {
+        "input_tokens": 1313,
+        "output_tokens": 56,
+        "total_tokens": 1369,
+        "latency_ms": 163797.23
+      }
+    }
+  },
+  {
+    "timestamp": "2026-08-31T04:44:21.284590+00:00",
+    "temperature": 0.7,
+    "run": 20,
+    "title": "Route 22 Service Delay",
+    "content": "Route 22 buses are delayed near downtown because road construction is blocking one lane and increasing travel time.",
+    "tags": [
+      "Route22Delays",
+      "RoadConstructionImpact",
+      "DowntownTrafficCongestion"
+    ],
+    "summary": "Route 22 buses face delays near downtown due to road construction blocking a lane and increasing travel time.",
+    "latency_ms": 253097.39,
+    "usage": {
+      "planner": {
+        "input_tokens": 661,
+        "output_tokens": 66,
+        "total_tokens": 727,
+        "latency_ms": 83654.81
+      },
+      "reviewer": {
+        "input_tokens": 1322,
+        "output_tokens": 57,
+        "total_tokens": 1379,
+        "latency_ms": 169442.58
+      }
+    }
+  }
+]

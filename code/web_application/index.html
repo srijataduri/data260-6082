@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+
+    <title>HW1-Srija Taduri</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef4f7;
+            margin: 0;
+            padding: 30px;
+            color: #1f2933;
+        }
+
+        main {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #075985;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #52606d;
+            margin-bottom: 25px;
+        }
+
+        form {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #9ca3af;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .terms-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .terms-group input {
+            width: auto;
+        }
+
+        .terms-group label {
+            margin: 0;
+            font-weight: normal;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #0369a1;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #075985;
+        }
+
+        #successMessage {
+            display: none;
+            margin-top: 20px;
+            padding: 12px;
+            background-color: #dcfce7;
+            border: 1px solid #16a34a;
+            color: #166534;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <!-- The assignment requires the largest heading tag. -->
+        <h1>Municipal Transit Incident</h1>
+
+        <p class="subtitle">
+            Report a delay, breakdown, collision, or safety incident.
+        </p>
+
+        <form id="incidentForm">
+            <div class="form-group">
+                <label for="incidentTitle">Incident Title *</label>
+                <input
+                    type="text"
+                    id="incidentTitle"
+                    name="incidentTitle"
+                    placeholder="Example: Route 22 service delay"
+                    required
+                    autofocus
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="routeNumber">Route Number *</label>
+                <input
+                    type="text"
+                    id="routeNumber"
+                    name="routeNumber"
+                    placeholder="Example: Route 22"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="submitterEmail">Submitter Email *</label>
+                <input
+                    type="email"
+                    id="submitterEmail"
+                    name="submitterEmail"
+                    placeholder="Example: student@sjsu.edu"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="incidentDescription">Incident Description *</label>
+                <textarea
+                    id="incidentDescription"
+                    name="incidentDescription"
+                    placeholder="Describe what happened, where it happened, and how transit service was affected."
+                    required
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="incidentCategory">Incident Category *</label>
+                <select
+                    id="incidentCategory"
+                    name="incidentCategory"
+                    required
+                >
+                    <option value="" selected disabled>
+                        Select an incident category
+                    </option>
+                    <option value="Service Delay">Service Delay</option>
+                    <option value="Vehicle Breakdown">Vehicle Breakdown</option>
+                    <option value="Traffic Collision">Traffic Collision</option>
+                    <option value="Safety Incident">Safety Incident</option>
+                </select>
+            </div>
+
+            <div class="form-group terms-group">
+                <input
+                    type="checkbox"
+                    id="termsAccepted"
+                    name="termsAccepted"
+                >
+                <label for="termsAccepted">
+                    I agree to the terms and conditions.
+                </label>
+            </div>
+
+            <button type="submit">Submit Transit Incident</button>
+        </form>
+
+        <div id="successMessage" role="status">
+            Transit incident submitted successfully. Open the browser console
+            to view the required JavaScript output.
+        </div>
+    </main>
+
+    <!-- The assignment requires the JavaScript link at the end. -->
+    <script src="app.js"></script>
+</body>
+</html>
