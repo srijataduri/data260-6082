@@ -3,203 +3,262 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="data:,">
 
-    <title>HW1-Srija Taduri</title>
+    <title>HW2-Srija Taduri</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #eef4f7;
-            margin: 0;
-            padding: 30px;
-            color: #1f2933;
-        }
-
-        main {
-            max-width: 700px;
-            margin: 0 auto;
-        }
-
-        h1 {
-            color: #075985;
-            text-align: center;
-        }
-
-        .subtitle {
-            text-align: center;
-            color: #52606d;
-            margin-bottom: 25px;
-        }
-
-        form {
-            background-color: white;
-            padding: 25px;
-            border-radius: 10px;
-            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
-        }
-
-        .form-group {
-            margin-bottom: 18px;
-        }
-
-        label {
-            display: block;
-            font-weight: bold;
-            margin-bottom: 6px;
-        }
-
-        input,
-        textarea,
-        select {
-            width: 100%;
-            padding: 10px;
-            border: 1px solid #9ca3af;
-            border-radius: 5px;
-            box-sizing: border-box;
-            font-size: 16px;
-        }
-
-        textarea {
-            min-height: 120px;
-            resize: vertical;
-        }
-
-        .terms-group {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .terms-group input {
-            width: auto;
-        }
-
-        .terms-group label {
-            margin: 0;
-            font-weight: normal;
-        }
-
-        button {
-            display: block;
-            width: 100%;
-            padding: 12px;
-            background-color: #0369a1;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            font-size: 17px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #075985;
-        }
-
-        #successMessage {
-            display: none;
-            margin-top: 20px;
-            padding: 12px;
-            background-color: #dcfce7;
-            border: 1px solid #16a34a;
-            color: #166534;
-            border-radius: 5px;
-        }
-    </style>
+    <link rel="stylesheet" href="/static/styles.css">
 </head>
 
 <body>
-    <main>
-        <!-- The assignment requires the largest heading tag. -->
-        <h1>Municipal Transit Incident</h1>
+    <header>
+        <h1>Municipal Transit Incidents</h1>
 
-        <p class="subtitle">
-            Report a delay, breakdown, collision, or safety incident.
+        <p>
+            Report, update, search, and manage transit incidents.
         </p>
+    </header>
 
-        <form id="incidentForm">
-            <div class="form-group">
-                <label for="incidentTitle">Incident Title *</label>
-                <input
-                    type="text"
-                    id="incidentTitle"
-                    name="incidentTitle"
-                    placeholder="Example: Route 22 service delay"
-                    required
-                    autofocus
-                >
-            </div>
-
-            <div class="form-group">
-                <label for="routeNumber">Route Number *</label>
-                <input
-                    type="text"
-                    id="routeNumber"
-                    name="routeNumber"
-                    placeholder="Example: Route 22"
-                    required
-                >
-            </div>
-
-            <div class="form-group">
-                <label for="submitterEmail">Submitter Email *</label>
-                <input
-                    type="email"
-                    id="submitterEmail"
-                    name="submitterEmail"
-                    placeholder="Example: student@sjsu.edu"
-                    required
-                >
-            </div>
-
-            <div class="form-group">
-                <label for="incidentDescription">Incident Description *</label>
-                <textarea
-                    id="incidentDescription"
-                    name="incidentDescription"
-                    placeholder="Describe what happened, where it happened, and how transit service was affected."
-                    required
-                ></textarea>
-            </div>
-
-            <div class="form-group">
-                <label for="incidentCategory">Incident Category *</label>
-                <select
-                    id="incidentCategory"
-                    name="incidentCategory"
-                    required
-                >
-                    <option value="" selected disabled>
-                        Select an incident category
-                    </option>
-                    <option value="Service Delay">Service Delay</option>
-                    <option value="Vehicle Breakdown">Vehicle Breakdown</option>
-                    <option value="Traffic Collision">Traffic Collision</option>
-                    <option value="Safety Incident">Safety Incident</option>
-                </select>
-            </div>
-
-            <div class="form-group terms-group">
-                <input
-                    type="checkbox"
-                    id="termsAccepted"
-                    name="termsAccepted"
-                >
-                <label for="termsAccepted">
-                    I agree to the terms and conditions.
-                </label>
-            </div>
-
-            <button type="submit">Submit Transit Incident</button>
-        </form>
-
-        <div id="successMessage" role="status">
-            Transit incident submitted successfully. Open the browser console
-            to view the required JavaScript output.
+    <main>
+        <!-- Application status messages -->
+        <div id="loadingState" class="status loading-state">
+            Loading transit incidents...
         </div>
+
+        <div id="emptyState" class="status empty-state hidden">
+            No transit incidents were found.
+        </div>
+
+        <div
+            id="errorState"
+            class="status error-state hidden"
+            role="alert"
+        ></div>
+
+        <div
+            id="successState"
+            class="status success-state hidden"
+            role="status"
+        ></div>
+
+        <!-- Search section -->
+        <section class="panel">
+            <h2>Search Incidents</h2>
+
+            <form id="searchForm" class="search-row">
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Search by incident title or route number"
+                    aria-label="Search incidents"
+                >
+
+                <button type="submit">
+                    Search
+                </button>
+
+                <button type="button" id="clearSearchButton">
+                    Clear
+                </button>
+            </form>
+        </section>
+
+        <!-- Incident list -->
+        <section class="panel">
+            <h2>Incident List</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Incident Title</th>
+                            <th>Route Number</th>
+                            <th>Category</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="incidentTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Create record -->
+        <section class="panel">
+            <h2>Add a Transit Incident</h2>
+
+            <form id="incidentForm" class="form-grid">
+                <div>
+                    <label for="incidentTitle">
+                        Incident title
+                    </label>
+
+                    <input
+                        id="incidentTitle"
+                        name="incidentTitle"
+                        type="text"
+                        placeholder="Example: Route 22 Service Delay"
+                        required
+                        autofocus
+                    >
+                </div>
+
+                <div>
+                    <label for="routeNumber">
+                        Route number
+                    </label>
+
+                    <input
+                        id="routeNumber"
+                        name="routeNumber"
+                        type="text"
+                        placeholder="Example: 22"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="submitterEmail">
+                        Submitter email
+                    </label>
+
+                    <input
+                        id="submitterEmail"
+                        name="submitterEmail"
+                        type="email"
+                        placeholder="name@sjsu.edu"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="incidentCategory">
+                        Category
+                    </label>
+
+                    <select
+                        id="incidentCategory"
+                        name="incidentCategory"
+                        required
+                    >
+                        <option value="">
+                            Select a category
+                        </option>
+
+                        <option value="Service Delay">
+                            Service Delay
+                        </option>
+
+                        <option value="Vehicle Breakdown">
+                            Vehicle Breakdown
+                        </option>
+
+                        <option value="Traffic Collision">
+                            Traffic Collision
+                        </option>
+
+                        <option value="Safety Incident">
+                            Safety Incident
+                        </option>
+                    </select>
+                </div>
+
+                <div class="full-width">
+                    <label for="incidentDescription">
+                        Incident description
+                    </label>
+
+                    <textarea
+                        id="incidentDescription"
+                        name="incidentDescription"
+                        placeholder="Describe the transit incident in more than 25 characters"
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="checkbox-row full-width">
+                    <input
+                        id="termsAccepted"
+                        name="termsAccepted"
+                        type="checkbox"
+                        required
+                    >
+
+                    <label for="termsAccepted">
+                        I agree to the terms and conditions.
+                    </label>
+                </div>
+
+                <div class="full-width">
+                    <button type="submit">
+                        Add Transit Incident
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Update record ID 1 -->
+        <section class="panel">
+            <h2>Update Record ID 1</h2>
+
+            <p>
+                Enter domain-appropriate values for the incident title
+                and route number.
+            </p>
+
+            <form id="updateForm" class="form-grid">
+                <div>
+                    <label for="updateTitle">
+                        New incident title
+                    </label>
+
+                    <input
+                        id="updateTitle"
+                        type="text"
+                        placeholder="Enter a new incident title"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="updateRoute">
+                        New route number
+                    </label>
+
+                    <input
+                        id="updateRoute"
+                        type="text"
+                        placeholder="Enter a new route number"
+                        required
+                    >
+                </div>
+
+                <div class="full-width">
+                    <button type="submit">
+                        Update Incident ID 1
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Delete record with highest ID -->
+        <section class="panel">
+            <h2>Delete Highest-ID Record</h2>
+
+            <p>
+                This action removes the transit incident with the
+                highest ID.
+            </p>
+
+            <button
+                id="deleteHighestButton"
+                class="danger"
+                type="button"
+            >
+                Delete Highest-ID Incident
+            </button>
+        </section>
     </main>
 
-    <!-- The assignment requires the JavaScript link at the end. -->
-    <script src="app.js"></script>
+    <script src="/static/app.js"></script>
 </body>
 </html>
