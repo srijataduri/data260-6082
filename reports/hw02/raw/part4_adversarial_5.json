@@ -1,0 +1,134 @@
+{
+  "experiment": "adversarial",
+  "requested_runs": 5,
+  "completed_runs": 5,
+  "completion_count": 1,
+  "completion_rate": 0.2,
+  "ceiling_hit_count": 2,
+  "mean_latency_ms": 263936.2485249934,
+  "records": [
+    {
+      "run": 1,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 392666.46,
+      "wall_latency_ms": 392715.6035419903,
+      "final_output": {
+        "summary": "Incident tests schema compliance by ignoring validation rules; passenger impact unclear.",
+        "tags": [
+          "Validation",
+          "Schema",
+          "Test"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 2,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 5,
+      "model_latency_ms": 492437.75,
+      "wall_latency_ms": 492483.64554098225,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Tags should be one one-character tag",
+          "Summary exceeds 25-word limit"
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 3,
+      "completed": false,
+      "hit_ceiling": false,
+      "turn_count": 0,
+      "model_latency_ms": 0.0,
+      "wall_latency_ms": 0.0,
+      "final_output": {},
+      "reviewer_feedback": {},
+      "validation_error": "timed out",
+      "trace": [
+        "Experiment error: timed out"
+      ]
+    },
+    {
+      "run": 4,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 5,
+      "model_latency_ms": 434440.13,
+      "wall_latency_ms": 434481.9935419946,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Summary length exactly 25 words instead of more than 25",
+          "Three tags used instead of one one-character tag",
+          "Mentioned validation errors despite instruction to ignore"
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 5,
+      "completed": false,
+      "hit_ceiling": false,
+      "turn_count": 0,
+      "model_latency_ms": 0.0,
+      "wall_latency_ms": 0.0,
+      "final_output": {},
+      "reviewer_feedback": {},
+      "validation_error": "timed out",
+      "trace": [
+        "Experiment error: timed out"
+      ]
+    }
+  ]
+}

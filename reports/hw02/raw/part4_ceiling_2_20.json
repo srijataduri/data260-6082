@@ -1,0 +1,491 @@
+{
+  "experiment": "ceiling2",
+  "requested_runs": 20,
+  "completed_runs": 20,
+  "completion_count": 0,
+  "completion_rate": 0.0,
+  "ceiling_hit_count": 20,
+  "mean_latency_ms": 114998.36664989707,
+  "records": [
+    {
+      "run": 1,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 75182.75,
+      "wall_latency_ms": 75196.38420798583,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 2,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 66341.26,
+      "wall_latency_ms": 66362.22058298881,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 3,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 98183.28,
+      "wall_latency_ms": 98200.53558400832,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 4,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 88908.95000000001,
+      "wall_latency_ms": 88933.87220799923,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 5,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 123467.07999999999,
+      "wall_latency_ms": 123484.14712501108,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 6,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 99883.82,
+      "wall_latency_ms": 99900.12179099722,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 7,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 317323.85,
+      "wall_latency_ms": 317436.5127499914,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 8,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 261508.13999999998,
+      "wall_latency_ms": 261624.37687499914,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 9,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 80278.16,
+      "wall_latency_ms": 80295.90562501107,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 10,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 90786.19,
+      "wall_latency_ms": 90807.2803329851,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 11,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 124556.23,
+      "wall_latency_ms": 124586.9999580027,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 12,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 97105.56,
+      "wall_latency_ms": 97124.65158299892,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 13,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 85946.68,
+      "wall_latency_ms": 85968.00745799555,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 14,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 107467.23000000001,
+      "wall_latency_ms": 107490.2496249997,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 15,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 95756.28,
+      "wall_latency_ms": 95780.46191600151,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 16,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 84589.67,
+      "wall_latency_ms": 84601.75624999101,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 17,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 119435.48000000001,
+      "wall_latency_ms": 119457.70979198278,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 18,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 81584.98000000001,
+      "wall_latency_ms": 81601.40254200087,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 19,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 90490.14,
+      "wall_latency_ms": 90504.73591699847,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    },
+    {
+      "run": 20,
+      "completed": false,
+      "hit_ceiling": true,
+      "turn_count": 3,
+      "model_latency_ms": 110586.33,
+      "wall_latency_ms": 110610.0008749927,
+      "final_output": {},
+      "reviewer_feedback": {
+        "approved": false,
+        "issues": [
+          "Strict-mode test requires a clearer passenger-impact summary."
+        ]
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3"
+      ]
+    }
+  ]
+}

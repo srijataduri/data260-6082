@@ -1,0 +1,70 @@
+{
+  "student": "Srija Taduri",
+  "sid4": "6082",
+  "assignment": "DATA 260 Homework 2",
+  "repository": "https://github.com/srijataduri/data260-6082",
+  "configuration": {
+    "domain_id": 2,
+    "domain": "Municipal Transit Incidents",
+    "model": "qwen3:8b",
+    "port": 8682,
+    "prefix": "s6082",
+    "seed": 6082,
+    "verification_seed": 266082,
+    "python_version": "3.12.14",
+    "computer": "Apple Silicon MacBook Air",
+    "memory_gb": 16
+  },
+  "checks": {
+    "responsive_ui": true,
+    "loading_state": true,
+    "empty_state": true,
+    "error_state": true,
+    "create_operation": true,
+    "update_operation": true,
+    "delete_operation": true,
+    "search_operation": true,
+    "langgraph_compiled": true,
+    "normal_workflow_completed": true,
+    "correction_loop_completed": true,
+    "pydantic_validation_enabled": true,
+    "raw_experiment_results_saved": true,
+    "screenshots_saved": true
+  },
+  "experiments": {
+    "classification": {
+      "requested_runs": 30,
+      "completed_runs": 30,
+      "completion_count": 30,
+      "completion_rate": 1.0,
+      "ceiling_hit_count": 0,
+      "mean_latency_ms": 77973.52498320203
+    },
+    "ceiling_2": {
+      "requested_runs": 20,
+      "completed_runs": 20,
+      "completion_count": 0,
+      "completion_rate": 0.0,
+      "ceiling_hit_count": 20,
+      "mean_latency_ms": 114998.36664989707
+    },
+    "ceiling_10": {
+      "requested_runs": 20,
+      "completed_runs": 20,
+      "completion_count": 20,
+      "completion_rate": 1.0,
+      "ceiling_hit_count": 0,
+      "mean_latency_ms": 182663.77072495234
+    },
+    "adversarial": {
+      "requested_runs": 5,
+      "completed_runs": 5,
+      "completion_count": 1,
+      "completion_rate": 0.2,
+      "ceiling_hit_count": 2,
+      "timed_out_runs": 2,
+      "mean_latency_ms": 263936.2485249934
+    }
+  },
+  "verified": true
+}

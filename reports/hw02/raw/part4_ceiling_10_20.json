@@ -1,0 +1,691 @@
+{
+  "experiment": "ceiling10",
+  "requested_runs": 20,
+  "completed_runs": 20,
+  "completion_count": 20,
+  "completion_rate": 1.0,
+  "ceiling_hit_count": 0,
+  "mean_latency_ms": 182663.77072495234,
+  "records": [
+    {
+      "run": 1,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 150999.51,
+      "wall_latency_ms": 151015.83262500935,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred, service resumed.",
+        "tags": [
+          "Vehicle Breakdown",
+          "Passenger Impact",
+          "Service Disruption"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 2,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 171252.38,
+      "wall_latency_ms": 171269.69454198843,
+      "final_output": {
+        "summary": "Route 64 bus mechanical breakdown near university caused passenger delays; service resumed via transfers.",
+        "tags": [
+          "Vehicle Breakdown",
+          "Passenger Impact",
+          "Service Disruption"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 3,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 185584.02,
+      "wall_latency_ms": 185608.8139580097,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred, service restored.",
+        "tags": [
+          "Route 64",
+          "Mechanical Failure",
+          "Passenger Delay"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 4,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 193712.13,
+      "wall_latency_ms": 193738.9528330241,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred to alternate bus, service resumed.",
+        "tags": [
+          "Mechanical Failure",
+          "Passenger Impact",
+          "Route 64"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 5,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 110135.50000000001,
+      "wall_latency_ms": 110152.10487501463,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred to alternate bus, service resumed.",
+        "tags": [
+          "Mechanical Failure",
+          "Route 64",
+          "Passenger Impact"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 6,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 173819.62,
+      "wall_latency_ms": 173853.50379202282,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused passenger delays; service restored via alternative transit.",
+        "tags": [
+          "Mechanical Breakdown",
+          "University Area",
+          "Service Delay"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 7,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 158703.64,
+      "wall_latency_ms": 158743.10662498465,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred, service resumed.",
+        "tags": [
+          "Passenger Impact",
+          "Mechanical Failure",
+          "Route 64"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 8,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 166554.28,
+      "wall_latency_ms": 166581.8384590093,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred, service resumed.",
+        "tags": [
+          "Vehicle Breakdown",
+          "Passenger Impact",
+          "Service Disruption"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 9,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 162410.49,
+      "wall_latency_ms": 162438.03362501785,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred, service resumed.",
+        "tags": [
+          "Vehicle Breakdown",
+          "Passenger Impact",
+          "Service Disruption"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 10,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 201336.67,
+      "wall_latency_ms": 201369.9851659767,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused passenger delay; service restored via alternative transit.",
+        "tags": [
+          "Mechanical Breakdown",
+          "University Area",
+          "Passenger Delay"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 11,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 196205.01,
+      "wall_latency_ms": 196249.54395802342,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused passenger delays; service restored via alternative transport.",
+        "tags": [
+          "Mechanical Breakdown",
+          "University Area",
+          "Passenger Delay"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 12,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 195760.86,
+      "wall_latency_ms": 195800.8925000031,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delays; passengers transferred to alternate bus, service restored.",
+        "tags": [
+          "Mechanical Failure",
+          "Passenger Transfer",
+          "Service Disruption"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 13,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 166467.43,
+      "wall_latency_ms": 166507.2472920001,
+      "final_output": {
+        "summary": "Route 64 bus breakdown near university caused delay; passengers transferred to alternate bus, service resumed.",
+        "tags": [
+          "Mechanical Failure",
+          "University Area",
+          "Service Disruption"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 14,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 210650.94,
+      "wall_latency_ms": 210694.80624998687,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred, service restored.",
+        "tags": [
+          "Route 64",
+          "Mechanical Failure",
+          "Passenger Disruption"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 15,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 203379.09,
+      "wall_latency_ms": 203409.52474999358,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred, service resumed.",
+        "tags": [
+          "Passenger Impact",
+          "Mechanical Failure",
+          "Route 64"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 16,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 193401.2,
+      "wall_latency_ms": 193441.4461249835,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delays; passengers transferred to alternate bus, service restored.",
+        "tags": [
+          "Mechanical Failure",
+          "University Area",
+          "Passenger Transfer"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 17,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 217749.91999999998,
+      "wall_latency_ms": 217779.92516598897,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused passenger delays; service restored via alternative transport.",
+        "tags": [
+          "Mechanical Failure",
+          "Passenger Impact",
+          "Route 64"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 18,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 221816.39,
+      "wall_latency_ms": 221858.01616602112,
+      "final_output": {
+        "summary": "Route 64 bus breakdown near university caused delays; passengers transferred to alternate bus, service resumed.",
+        "tags": [
+          "Vehicle Breakdown",
+          "Passenger Impact",
+          "Route 64"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 19,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 162994.77,
+      "wall_latency_ms": 163029.09366699168,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred, service resumed.",
+        "tags": [
+          "Mechanical Breakdown",
+          "Passenger Disruption",
+          "Service Delay"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    },
+    {
+      "run": 20,
+      "completed": true,
+      "hit_ceiling": false,
+      "turn_count": 5,
+      "model_latency_ms": 209698.18000000002,
+      "wall_latency_ms": 209733.0521249969,
+      "final_output": {
+        "summary": "Route 64 bus mechanical failure near university caused delay; passengers transferred, service restored.",
+        "tags": [
+          "Mechanical Breakdown",
+          "University Area",
+          "Passenger Impact"
+        ]
+      },
+      "reviewer_feedback": {
+        "approved": true,
+        "issues": []
+      },
+      "validation_error": "",
+      "trace": [
+        "Supervisor turn 1",
+        "Planner called",
+        "Supervisor turn 2",
+        "Reviewer called",
+        "Reviewer requested corrections",
+        "Supervisor turn 3",
+        "Planner called",
+        "Supervisor turn 4",
+        "Reviewer called",
+        "Reviewer approved proposal",
+        "Supervisor turn 5"
+      ]
+    }
+  ]
+}

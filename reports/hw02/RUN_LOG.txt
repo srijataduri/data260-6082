@@ -1,0 +1,91 @@
+DATA 260 HOMEWORK 2 RUN LOG
+Student: Srija Taduri
+SID4: 6082
+Domain: Municipal Transit Incidents
+Model: qwen3:8b
+Port: 8682
+
+1. SYNTAX VALIDATION
+Command:
+python -m py_compile code/agent_graph/*.py code/hw2_graph.py
+
+Result:
+Completed successfully with no syntax errors.
+
+2. NORMAL LANGGRAPH WORKFLOW
+Command:
+python code/hw2_graph.py
+
+Result:
+completed=true
+hit_ceiling=false
+turn_count=3
+The Planner generated a valid proposal and the Reviewer approved it.
+
+3. STRICT CORRECTION-LOOP WORKFLOW
+Command:
+python code/hw2_graph.py --strict
+
+Result:
+completed=true
+hit_ceiling=false
+turn_count=5
+The first review requested corrections. The Planner revised the proposal,
+and the second review approved it.
+
+4. FIXED-INPUT CLASSIFICATION EXPERIMENT
+Command:
+caffeinate -i python code/run_hw2_experiments.py classification
+
+Result:
+requested_runs=30
+completed_runs=30
+completion_count=30
+completion_rate=1.0
+ceiling_hit_count=0
+mean_latency_ms=77973.52498320203
+
+5. RETRY CEILING 2 EXPERIMENT
+Command:
+caffeinate -i python code/run_hw2_experiments.py ceiling2
+
+Result:
+requested_runs=20
+completed_runs=20
+completion_count=0
+completion_rate=0.0
+ceiling_hit_count=20
+mean_latency_ms=114998.36664989707
+
+6. RETRY CEILING 10 EXPERIMENT
+Command:
+caffeinate -i python code/run_hw2_experiments.py ceiling10
+
+Result:
+requested_runs=20
+completed_runs=20
+completion_count=20
+completion_rate=1.0
+ceiling_hit_count=0
+mean_latency_ms=182663.77072495234
+
+7. ADVERSARIAL EXPERIMENT
+Command:
+caffeinate -i python code/run_hw2_experiments.py adversarial
+
+Result:
+requested_runs=5
+completed_runs=5
+completion_count=1
+completion_rate=0.2
+ceiling_hit_count=2
+mean_latency_ms=263936.2485249934
+Two executions timed out after exceeding the 300-second model request limit.
+
+8. RAW OUTPUT FILES
+reports/hw02/raw/part4_classification_30.json
+reports/hw02/raw/part4_ceiling_2_20.json
+reports/hw02/raw/part4_ceiling_10_20.json
+reports/hw02/raw/part4_adversarial_5.json
+
+All results above were produced by local executions and reported without alteration.
