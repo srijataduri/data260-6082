@@ -1,3 +1,7 @@
-# Homework 1 uses Python 3.12.
-# The model client communicates with Ollama through its local HTTP API.
-# No external Python package is required for the current implementation.
+# DATA 260 shared dependencies
+# Use Python 3.12.
+
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.12.5
+langgraph
