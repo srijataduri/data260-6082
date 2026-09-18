@@ -1,0 +1,68 @@
+domain: Municipal Transit Incidents
+question_count: 5
+
+questions:
+  - id: Q1
+    question: >-
+      What percentage of VTA's operating budget is allocated to
+      ridership-oriented service and what percentage is allocated to
+      coverage-oriented service?
+    expected_answer: >-
+      VTA allocates 90 percent of its operating budget to
+      ridership-oriented service and 10 percent to coverage-oriented service.
+    expected_source: vta_transit_service_guidelines_2023.pdf
+    expected_keywords:
+      - 90%
+      - 10%
+      - ridership-oriented
+      - coverage-oriented
+
+  - id: Q2
+    question: >-
+      What three aspects of transit service design are addressed by VTA's
+      service level guidelines?
+    expected_answer: >-
+      The three aspects are service span, service frequency, and passenger
+      loads.
+    expected_source: vta_transit_service_guidelines_2023.pdf
+    expected_keywords:
+      - service span
+      - service frequency
+      - passenger loads
+
+  - id: Q3
+    question: >-
+      According to VTA's service frequency guidelines, what is the lowest
+      frequency at which a route should operate?
+    expected_answer: >-
+      No route should operate less frequently than every 60 minutes, meaning
+      vehicles should arrive at least once every hour.
+    expected_source: vta_transit_service_guidelines_2023.pdf
+    expected_keywords:
+      - 60 minutes
+      - once every hour
+
+  - id: Q4
+    question: >-
+      On what three bases does Title VI prohibit discrimination in programs
+      and activities receiving federal financial assistance?
+    expected_answer: >-
+      Title VI prohibits discrimination based on race, color, and national
+      origin.
+    expected_source: vta_title_vi_program_2025.pdf
+    expected_keywords:
+      - race
+      - color
+      - national origin
+
+  - id: Q5
+    question: >-
+      On what date was VTA's 2025 Title VI Program scheduled to be submitted
+      to the Federal Transit Administration?
+    expected_answer: >-
+      The program was scheduled to be submitted to the FTA on
+      November 28, 2025.
+    expected_source: vta_title_vi_program_2025.pdf
+    expected_keywords:
+      - November 28, 2025
+      - FTA

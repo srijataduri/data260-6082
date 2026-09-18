@@ -9,3 +9,12 @@ jinja2
 python-multipart
 bcrypt
 itsdangerous
+# DATA 260 HW3 retrieval dependencies
+llama-index
+llama-index-embeddings-huggingface
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+pypdf
+pyyaml
