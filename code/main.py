@@ -1,7 +1,8 @@
-"""FastAPI backend for DATA 260 HW2."""
+"""FastAPI backend for DATA 260 HW3."""
 
 from __future__ import annotations
 
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Literal
@@ -11,7 +12,8 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, field_validator
-
+from routers.auth import router as auth_router
+from starlette.middleware.sessions import SessionMiddleware
 
 PORT_BASE = 8682
 STATIC_DIR = Path(__file__).resolve().parent / "web_application"
@@ -91,6 +93,22 @@ app = FastAPI(
     version="2.0.0",
 )
 
+SECRET_KEY = os.getenv(
+    "SECRET_KEY",
+    "s6082-hw3-development-secret",
+)
+
+app.add_middleware(
+    SessionMiddleware,
+    secret_key=SECRET_KEY,
+    session_cookie="s6082_session",
+    max_age=120,
+    same_site="lax",
+    https_only=True,
+)
+
+app.include_router(auth_router)
+
 app.mount(
     "/static",
     StaticFiles(directory=STATIC_DIR),
@@ -126,9 +144,9 @@ incidents: list[Incident] = [
 ]
 
 
-@app.get("/")
-def home() -> FileResponse:
-    """Return the application's home view."""
+@app.get("/incidents")
+def incident_manager() -> FileResponse:
+    """Return the existing municipal transit incident manager."""
 
     return FileResponse(STATIC_DIR / "index.html")
 
