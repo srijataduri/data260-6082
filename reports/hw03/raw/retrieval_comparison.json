@@ -1,0 +1,1103 @@
+{
+  "domain": "Municipal Transit Incidents",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 3,
+  "retrieval_only": true,
+  "index_type": "VectorStoreIndex",
+  "vector_store_type": "SimpleVectorStore",
+  "strategies": {
+    "token": {
+      "strategy": "token",
+      "index_type": "VectorStoreIndex",
+      "vector_store_type": "SimpleVectorStore",
+      "metrics": {
+        "chunk_count": 63,
+        "average_chunk_length": 884.0793650793651,
+        "stored_embedding_matrix_shape": [
+          63,
+          384
+        ],
+        "mean_top1_cosine": 0.6729889631271362,
+        "mean_cosine_at_k": 0.6303454001744588,
+        "source_recall_at_k": 1.0,
+        "evidence_recall_at_k": 0.8,
+        "mean_latency_ms": 7.531566824764013
+      },
+      "questions": [
+        {
+          "id": "Q1",
+          "question": "What percentage of VTA's operating budget is allocated to ridership-oriented service and what percentage is allocated to coverage-oriented service?",
+          "expected_answer": "VTA allocates 90 percent of its operating budget to ridership-oriented service and 10 percent to coverage-oriented service.",
+          "expected_source": "vta_transit_service_guidelines_2023.pdf",
+          "expected_keywords": [
+            "90%",
+            "10%",
+            "ridership-oriented",
+            "coverage-oriented"
+          ],
+          "found_keywords": [
+            "90%",
+            "10%",
+            "ridership-oriented",
+            "coverage-oriented"
+          ],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": true,
+          "latency_ms": 8.919792016968131,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            0.051590148359537125,
+            0.046379074454307556,
+            0.002751883352175355,
+            -0.039374470710754395,
+            -0.04194598272442818,
+            0.03236744925379753,
+            -0.03445594012737274,
+            0.04195036739110947
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 4,
+              "store_score": 0.746609550006932,
+              "cosine_similarity": 0.7310853004455566,
+              "chunk_length": 657,
+              "preview": "and less to ridership-purposed expectations such as productivity or speed. Accordingly, the Transit Service Guidelines policy establishes guidelines to design a",
+              "text": "and less to ridership-purposed expectations such as productivity or speed. \nAccordingly, the Transit Service Guidelines policy establishes guidelines to design and evaluate transit \nservice based on each route\u2019s purpose on the ridership-coverage spectrum.  \nBy Board policy beginning with the Next Network, VTA\u2019s transit network allocates 90% of VTA\u2019s \noperating budget to ridership-oriented service and the remaining 10% to coverage-oriented service. \nSubsequent service changes and annual Transit Service Plans will maintain this balance unless otherwise \ndirected by the VTA Board of Directors. Staff monitor and report changes to this balance over time."
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 6,
+              "store_score": 0.7109956482037963,
+              "cosine_similarity": 0.5541650056838989,
+              "chunk_length": 778,
+              "preview": "Light Rail Rapid Frequent Local Express Primary Purpose ridership ridership ridership varies coverage Color Brand Typical Frequency 15 min 15 min 15 min 30-60 m",
+              "text": "Light Rail Rapid Frequent Local Express \nPrimary \nPurpose ridership ridership ridership varies coverage \nColor \nBrand      \nTypical \nFrequency 15 min 15 min 15 min 30-60 min n/a \nDays per Week 7 days 7 days 7 days 5-7 days 5 days \nStop \nSpacing wide wide local local non-stop \nCapital \nInvestments significant significant moderate low low \n VTA\u2019s Frequent Network   \n \nThis framework of service classes and characteristics also forms the basis by which services are \ndeveloped, evaluated, and modified as described in the Service Planning Process section. Ridership-\noriented services are held to a more strict productivity standard, reflecting their primary objective, while \ncoverage-oriented services are evaluated by how well they achieve coverage goals. \nred red blue green"
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 4,
+              "store_score": 0.6953614538579913,
+              "cosine_similarity": 0.6298681497573853,
+              "chunk_length": 1228,
+              "preview": "with few routes, but where routes are frequent, direct, and serve transit-supportive areas. The coverage objective leads agencies to maximize access by designin",
+              "text": "with few routes, but where \nroutes are frequent, direct, and serve transit-supportive areas. The coverage objective leads agencies to \nmaximize access by designing routes that travel to as many places as possible regardless of the level of \ntransit demand. A purely ridership-oriented network would have the highest ridership, while a purely \ncoverage-oriented network would have the lowest ridership. \nWhile the overall transit network is a mix of the two competing goals, each VTA transit route exists \nsomewhere along this ridership-coverage spectrum and is evaluated according to whether it is achieving \nits intended purpose. Ridership-oriented routes are held to ridership-purposed expectations such as \nproductivity, simplicity, and directness, and less to coverage-purposed expectations such as geographic \ncoverage or service to special need facilities. At the same time, coverage-oriented routes are held to \ncoverage-purposed expectations such as geographic coverage, service to vulnerable groups, and service \nfor specific communities, and less to ridership-purposed expectations such as productivity or speed. \nAccordingly, the Transit Service Guidelines policy establishes guidelines to design and evaluate transit"
+            }
+          ]
+        },
+        {
+          "id": "Q2",
+          "question": "What three aspects of transit service design are addressed by VTA's service level guidelines?",
+          "expected_answer": "The three aspects are service span, service frequency, and passenger loads.",
+          "expected_source": "vta_transit_service_guidelines_2023.pdf",
+          "expected_keywords": [
+            "service span",
+            "service frequency",
+            "passenger loads"
+          ],
+          "found_keywords": [
+            "service span",
+            "service frequency",
+            "passenger loads"
+          ],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": true,
+          "latency_ms": 7.293709029909223,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            -0.0017714772839099169,
+            -0.0013654620852321386,
+            0.03415226563811302,
+            -0.08381535112857819,
+            -0.06375597417354584,
+            0.06081623584032059,
+            -0.06537351757287979,
+            -0.0023594447411596775
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 11,
+              "store_score": 0.7946068333069292,
+              "cosine_similarity": 0.6771193742752075,
+              "chunk_length": 1062,
+              "preview": "Transit Service Guidelines 9 Weekdays Begin no later than 5:00 AM 6:00 AM 5:30 AM 6:30 AM * End no earlier than 12:00 AM 11:00 PM 12:00 AM 7:00 PM * Saturdays S",
+              "text": "Transit Service Guidelines \n \n  9 \nWeekdays      \nBegin no later than 5:00 AM 6:00 AM 5:30 AM 6:30 AM * \nEnd no earlier than 12:00 AM 11:00 PM 12:00 AM 7:00 PM * \nSaturdays    \nSaturday service  \nwhere appropriate \n6 SERVICE LEVEL GUIDELINES \nSetting guidelines for the amount of service provided creates structure to guide service planning \ndecisions, helps potential riders understand the transit network, and communicates to stakeholders how \nservice will be provided. Combined with service productivity guidelines, service level guidelines set the \nframework for service investment. Service level guidelines are established for three aspects of service \ndesign: \n1. Service span \n2. Service frequency \n3. Passenger loads \nThe guidelines listed in this section are used to determine minimum service levels for each transit route, \nby route class. They set guidelines for the minimum service span and minimum service frequency, as \nwell as passenger loads. \nGenerally, service levels should be consistent for the entire length of a route to provide consistency"
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 7,
+              "store_score": 0.793066224686504,
+              "cosine_similarity": 0.7659265398979187,
+              "chunk_length": 1084,
+              "preview": "3. Provide objective and consistent criteria for making service changes The following service design guidelines are general best practices for all transit types",
+              "text": "3. Provide objective and consistent criteria for making service changes \nThe following service design guidelines are general best practices for all transit types of transit services, \nthough they are most critical in the design of ridership-oriented services. As such, these guidelines are \nintended to improve the service design of all VTA routes, though more exceptions to these guidelines \nwill likely occur for coverage-oriented routes. \nROUTES SHOULD BE SIMPLE AND CONSISTENT \nTransit should be easy to understand and use. The way service is designed influences how easy it is for \npeople to understand the transportation options available to take them where and when they want to \ngo. Accordingly, transit routes should strive for simplicity and operate along consistent and simple \nalignments, at regular intervals (headways), have consistent schedules. People can easily remember \nsimple and repeating patterns but have difficulty remembering complex and irregular ones. For \nexample, routes that provide four trips an hour should depart from their terminals every 15 minutes."
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 18,
+              "store_score": 0.7892419652973606,
+              "cosine_similarity": 0.618070125579834,
+              "chunk_length": 614,
+              "preview": "meet any of the above criteria \uf0a7 Proposed changes that are anticipated to be controversial with a particular community or interested parties based on public fee",
+              "text": "meet any of the above criteria \n\uf0a7 Proposed changes that are anticipated to be controversial with a particular community or interested \nparties based on public feedback \n\uf0a7 A systemwide change concurrently affecting 5% or more of the total system revenue hours \nService change proposals that do not meet the above criteria are handled by VTA staff. These proposals are still \nsubject to an appropriate level of public and community review and com ment. The criteria for major service \nchanges were adopted by VTA\u2019s Board of Directors in 2013 as part of the Title VI Systemwide Service Standards \n& Policies document."
+            }
+          ]
+        },
+        {
+          "id": "Q3",
+          "question": "According to VTA's service frequency guidelines, what is the lowest frequency at which a route should operate?",
+          "expected_answer": "No route should operate less frequently than every 60 minutes, meaning vehicles should arrive at least once every hour.",
+          "expected_source": "vta_transit_service_guidelines_2023.pdf",
+          "expected_keywords": [
+            "60 minutes",
+            "once every hour"
+          ],
+          "found_keywords": [
+            "60 minutes",
+            "once every hour"
+          ],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": true,
+          "latency_ms": 7.514083001296967,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            0.06080462783575058,
+            0.008425368927419186,
+            -0.04623313993215561,
+            -0.023391183465719223,
+            -0.13188929855823517,
+            0.030531486496329308,
+            -0.10838654637336731,
+            0.019805504009127617
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 12,
+              "store_score": 0.7222509819021687,
+              "cosine_similarity": 0.6169507503509521,
+              "chunk_length": 1212,
+              "preview": "Transit Service Guidelines 10 SERVICE FREQUENCY Service frequency, or headway, refers to the time interval between two vehicles traveling in the same direction ",
+              "text": "Transit Service Guidelines \n10 \nSERVICE FREQUENCY \nService frequency, or headway, refers to the time interval between two vehicles traveling in the same \ndirection on the same route. Frequency has a major influence on transit usefulness and its ridership; \nhigh frequency service is a fundamental requirement for attractive service. At the same time, frequency \nhas a significant impact on operating costs, and service resource requirements increase with \nimprovements in service frequency. \nThe frequency on a route is determined by demand and policy. Routes with higher ridership demand \nwarrant higher frequency service (more buses per hour, where vehicles come more often), while routes \nwith lower ridership demand warrant lower frequency service (fewer buses per hour, where vehicles \ncome less often). Also, the delineation of minimum service frequencies is a policy decision that gives \nlong-term consistency to the system and helps riders better understand and use the system. The service \nfrequency minimums are used to balance passenger convenience, resources, and costs (see Table 4). \n\uf0a7 Minimum head way guidelines are often used to specify a minimum level of service that should \nbe operated on low"
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 12,
+              "store_score": 0.7179654663038857,
+              "cosine_similarity": 0.5976819396018982,
+              "chunk_length": 1057,
+              "preview": "and costs (see Table 4). \uf0a7 Minimum head way guidelines are often used to specify a minimum level of service that should be operated on low ridership lines or du",
+              "text": "and costs (see Table 4). \n\uf0a7 Minimum head way guidelines are often used to specify a minimum level of service that should \nbe operated on low ridership lines or during off-pea k periods. Service frequency could be higher \non heavy ridership lines where the level of service operated is more a function of passenger \ndemand and vehicle loading guidelines. \n\uf0a7 No route sho uld operate at a lower frequency than every 60 minutes at any time (i.e. buses or \nlight rail vehicles should come at least once every hour).  \n\uf0a7 Frequencies between 10 and 60 minutes should operate on clock-face headways. A clock-face \nheadway is any frequency that is evenly divisible into 60 minutes: 10, 12, 15, 20, 30, or 60 \nminutes. Although sometimes necessary due to operational scheduling constraints, 45-minute \nfrequencies should be avoided because they are more complicated and difficult for riders \nmaking trips involving a transfer. \n\uf0a7 For routes with mixed service levels, the service frequency guidelines apply to the route\u2019s \npredominant segment with the higher service"
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 12,
+              "store_score": 0.6832214239457062,
+              "cosine_similarity": 0.5448307991027832,
+              "chunk_length": 857,
+              "preview": "involving a transfer. \uf0a7 For routes with mixed service levels, the service frequency guidelines apply to the route\u2019s predominant segment with the higher service ",
+              "text": "involving a transfer. \n\uf0a7 For routes with mixed service levels, the service frequency guidelines apply to the route\u2019s \npredominant segment with the higher service level, though ideally all segments have consistent \nservice levels for simplicity. \n\uf0a7 Express bus services, due to their unique service design and partnership model, are not held to \nspecific frequency guidelines, however service should operate a minimum of three trips per \ndirection if possible. \nTABLE 4: SERVICE FREQUENCY GUIDELINES \n Light Rail Rapid Frequent Local Express \nWeekday Minimum Headways (minutes between vehicles) \nPeak Periods 15 15 15 60 n/a \nMidday 15 15 15 60 n/a \nSaturday Minimum Headways (minutes between vehicles) Saturday service \nwhere appropriate Daytime 20 15 20 \nSunday Minimum Headways (minutes between vehicles) Sunday service \nwhere appropriate Daytime 20 15 20"
+            }
+          ]
+        },
+        {
+          "id": "Q4",
+          "question": "On what three bases does Title VI prohibit discrimination in programs and activities receiving federal financial assistance?",
+          "expected_answer": "Title VI prohibits discrimination based on race, color, and national origin.",
+          "expected_source": "vta_title_vi_program_2025.pdf",
+          "expected_keywords": [
+            "race",
+            "color",
+            "national origin"
+          ],
+          "found_keywords": [
+            "race",
+            "color",
+            "national origin"
+          ],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": true,
+          "latency_ms": 7.344000041484833,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            -0.046180129051208496,
+            0.023330416530370712,
+            -0.018283052369952202,
+            -0.03826969489455223,
+            -0.008735468611121178,
+            0.10597796738147736,
+            0.015374715439975262,
+            -0.045602839440107346
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 4,
+              "store_score": 0.7241487279590008,
+              "cosine_similarity": 0.7259957790374756,
+              "chunk_length": 463,
+              "preview": "4 Title VI Applicability to VTA \uf0a7 As clarified by the Civil Rights Restoration Act of 1987, Title VI covers all operations of federal aid recipients without reg",
+              "text": "4\nTitle VI Applicability to VTA\n\uf0a7 As clarified by the Civil Rights Restoration Act of 1987, \nTitle VI covers all operations of federal aid recipients \nwithout regard to whether specific portions of the \nrecipients\u2019 programs or activities are federally funded.\n\uf0a7 As a recipient of federal financial assistance, all VTA \nprograms, services, and activities are subject to Title VI.\nNon-compliance with Title VI can cause federal funding to be conditioned or withheld"
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 3,
+              "store_score": 0.665766954237817,
+              "cosine_similarity": 0.599723219871521,
+              "chunk_length": 314,
+              "preview": "3 What is Title VI? \uf0a7 Title VI (codified 42 U.S.C. \u00a72000d et seq.) was enacted as part of the landmark Civil Rights Act of 1964 signed by President Lyndon B. Jo",
+              "text": "3\nWhat is Title VI?\n\uf0a7 Title VI (codified 42 U.S.C. \u00a72000d et seq.) was enacted \nas part of the landmark Civil Rights Act of 1964 signed \nby President Lyndon B. Johnson. \n\uf0a7 Prohibits discrimination on the basis of race, color, and \nnational origin in programs and activities receiving \nfederal financial assistance."
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 1,
+              "store_score": 0.594385202766136,
+              "cosine_similarity": 0.5829263925552368,
+              "chunk_length": 137,
+              "preview": "Title VI Program Accessibility and Civil Rights September 2025 Administration & Finance Committee October 2025 Board of Directors Meeting",
+              "text": "Title VI Program\nAccessibility and Civil Rights\nSeptember 2025 Administration & Finance Committee\nOctober 2025 Board of Directors Meeting"
+            }
+          ]
+        },
+        {
+          "id": "Q5",
+          "question": "On what date was VTA's 2025 Title VI Program scheduled to be submitted to the Federal Transit Administration?",
+          "expected_answer": "The program was scheduled to be submitted to the FTA on November 28, 2025.",
+          "expected_source": "vta_title_vi_program_2025.pdf",
+          "expected_keywords": [
+            "November 28, 2025",
+            "FTA"
+          ],
+          "found_keywords": [],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": false,
+          "latency_ms": 6.586250034160912,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            -0.03406648710370064,
+            0.020567340776324272,
+            0.08208100497722626,
+            -0.03586110472679138,
+            -0.04769255220890045,
+            0.04921295493841171,
+            -0.12153904139995575,
+            0.0013970650034025311
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 8,
+              "store_score": 0.7689410372702087,
+              "cosine_similarity": 0.6137936115264893,
+              "chunk_length": 196,
+              "preview": "8 Required Board Action \u2013 Adoption and Approval \uf0a7 Results of the Service Monitoring Report \u2013 Requesting Approval in September 2025. \uf0a7 2025 Title VI Program \u2013 Re",
+              "text": "8\nRequired Board Action \u2013 Adoption and Approval\n\uf0a7 Results of the Service Monitoring Report \u2013 Requesting \nApproval in September 2025.\n\uf0a7 2025 Title VI Program \u2013 Requesting Approval in October \n2025."
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 1,
+              "store_score": 0.7133984087306916,
+              "cosine_similarity": 0.5710694789886475,
+              "chunk_length": 71,
+              "preview": "Transit Service Guidelines Rev ised May 2023",
+              "text": "Transit Service Guidelines \n \n \n \n \n \n \n \n \n \n \n \n \n \nRev\nised May 2023"
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 10,
+              "store_score": 0.700752071704089,
+              "cosine_similarity": 0.6259745359420776,
+              "chunk_length": 541,
+              "preview": "10 Final Thoughts \uf0a7 Three Year Review Period \uf0a7 This program covers VTA's Title VI activities over the last three years, spanning two different presidential admi",
+              "text": "10\nFinal Thoughts\n\uf0a7 Three Year Review Period\n\uf0a7 This program covers VTA's Title VI activities over the last three years, spanning \ntwo different presidential administrations.\n\uf0a7 Moving Forward\n\uf0a7 Continue to prioritize connecting with members of the community to allow them \nto be informed and have meaningful engagement.\n\uf0a7 Continue to partner with departments throughout our Agency \nto provide guidance to ensure that our programs, services, and activities serve \nall members of the community without regard to race, color, or national origin."
+            }
+          ]
+        }
+      ],
+      "confident_false_positive": {
+        "question": "What is VTA's official procedure for investigating a bus collision caused by brake failure?",
+        "supported_by_corpus": false,
+        "retrieved_source": "vta_transit_service_guidelines_2023.pdf",
+        "retrieved_page": 16,
+        "score": 0.4578291397753729,
+        "preview": "Rider feedback \uf0a7 Transit vehicle location and on-time performance data \uf0a7 Staff ride-alongs and audits \uf0a7 Incident reports \uf0a7 Operator and front-line worker feedback \uf0a7 Bus stop, rail station, and transit"
+      }
+    },
+    "semantic": {
+      "strategy": "semantic",
+      "index_type": "VectorStoreIndex",
+      "vector_store_type": "SimpleVectorStore",
+      "metrics": {
+        "chunk_count": 56,
+        "average_chunk_length": 905.1964285714286,
+        "stored_embedding_matrix_shape": [
+          56,
+          384
+        ],
+        "mean_top1_cosine": 0.6596945881843567,
+        "mean_cosine_at_k": 0.6316871523857117,
+        "source_recall_at_k": 1.0,
+        "evidence_recall_at_k": 0.6,
+        "mean_latency_ms": 7.594133191742003
+      },
+      "questions": [
+        {
+          "id": "Q1",
+          "question": "What percentage of VTA's operating budget is allocated to ridership-oriented service and what percentage is allocated to coverage-oriented service?",
+          "expected_answer": "VTA allocates 90 percent of its operating budget to ridership-oriented service and 10 percent to coverage-oriented service.",
+          "expected_source": "vta_transit_service_guidelines_2023.pdf",
+          "expected_keywords": [
+            "90%",
+            "10%",
+            "ridership-oriented",
+            "coverage-oriented"
+          ],
+          "found_keywords": [
+            "90%",
+            "10%",
+            "ridership-oriented",
+            "coverage-oriented"
+          ],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": true,
+          "latency_ms": 9.192375000566244,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            0.051590148359537125,
+            0.046379074454307556,
+            0.002751883352175355,
+            -0.039374470710754395,
+            -0.04194598272442818,
+            0.03236744925379753,
+            -0.03445594012737274,
+            0.04195036739110947
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 6,
+              "store_score": 0.7306034429287731,
+              "cosine_similarity": 0.7082969546318054,
+              "chunk_length": 1138,
+              "preview": "Capital Investments. In alignment with VTA\u2019s Transit Passenger Environment Plan, ridership- oriented services receive more significant investments such as upgra",
+              "text": "Capital Investments. In alignment with VTA\u2019s Transit Passenger Environment Plan, ridership-\noriented services receive more significant investments such as upgraded stops/stations, added \nstop/station amenities, ticketing machines, dedicated rights of way, transit information signage, \nand real-time information displays. \nTABLE 1: VTA\u2019S FAMILY OF SERVICES \n Light Rail Rapid Frequent Local Express \nPrimary \nPurpose ridership ridership ridership varies coverage \nColor \nBrand      \nTypical \nFrequency 15 min 15 min 15 min 30-60 min n/a \nDays per Week 7 days 7 days 7 days 5-7 days 5 days \nStop \nSpacing wide wide local local non-stop \nCapital \nInvestments significant significant moderate low low \n VTA\u2019s Frequent Network   \n \nThis framework of service classes and characteristics also forms the basis by which services are \ndeveloped, evaluated, and modified as described in the Service Planning Process section. Ridership-\noriented services are held to a more strict productivity standard, reflecting their primary objective, while \ncoverage-oriented services are evaluated by how well they achieve coverage goals. \nred red blue green "
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 4,
+              "store_score": 0.6386067971900382,
+              "cosine_similarity": 0.6228297352790833,
+              "chunk_length": 2655,
+              "preview": "Transit Service Guidelines 2 1 BACKGROUND This Transit Service Guidelines document guides the provision of VTA\u2019s transit service by establishing: \uf0a7 A framework ",
+              "text": "Transit Service Guidelines \n2 \n1 BACKGROUND \nThis Transit Service Guidelines document guides the provision of VTA\u2019s transit service by establishing: \n\uf0a7 A framework to objectively design, monitor, and evaluate VTA\u2019s transit services. \n\uf0a7 A process to develop service change recommendations for the VTA Board of Directors to \nconsider that are based on best practices in the transit industry. \n\uf0a7 Objective measures to guide service planning decisions that are equitable, systematic, timely, \nand move VTA toward achieving the goal of providing Faster Frequent Reliable Transit from the \nVTA Strategic Plan. \n2 RIDERSHIP AND COVERAGE BALANCE \nVTA\u2019s Next Network, implemented in 2019, adopted a new framework for designing and operating \ntransit service, and that change is reflected in this document. Under this new framework, transit routes \nare classified by their primary purpose: ridership or coverage. These objectives are inherently \ncontradictory. The ridership objective leads agencies to design networks with few routes, but where \nroutes are frequent, direct, and serve transit-supportive areas. The coverage objective leads agencies to \nmaximize access by designing routes that travel to as many places as possible regardless of the level of \ntransit demand. A purely ridership-oriented network would have the highest ridership, while a purely \ncoverage-oriented network would have the lowest ridership. \nWhile the overall transit network is a mix of the two competing goals, each VTA transit route exists \nsomewhere along this ridership-coverage spectrum and is evaluated according to whether it is achieving \nits intended purpose. Ridership-oriented routes are held to ridership-purposed expectations such as \nproductivity, simplicity, and directness, and less to coverage-purposed expectations such as geographic \ncoverage or service to special need facilities. At the same time, coverage-oriented routes are held to \ncoverage-purposed expectations such as geographic coverage, service to vulnerable groups, and service \nfor specific communities, and less to ridership-purposed expectations such as productivity or speed. \nAccordingly, the Transit Service Guidelines policy establishes guidelines to design and evaluate transit \nservice based on each route\u2019s purpose on the ridership-coverage spectrum.  \nBy Board policy beginning with the Next Network, VTA\u2019s transit network allocates 90% of VTA\u2019s \noperating budget to ridership-oriented service and the remaining 10% to coverage-oriented service. \nSubsequent service changes and annual Transit Service Plans will maintain this balance unless otherwise \ndirected by the VTA Board of Directors. "
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 6,
+              "store_score": 0.6310742327566494,
+              "cosine_similarity": 0.6199148893356323,
+              "chunk_length": 1584,
+              "preview": "Transit Service Guidelines 4 VTA\u2019s Next Network adopted a hierarchy of transit services, where routes are classified into five classes of service that reflect a",
+              "text": "Transit Service Guidelines \n4 \nVTA\u2019s Next Network adopted a hierarchy of transit services, where routes are classified into five classes \nof service that reflect and convey the functional, operational, and ridership-coverage characteristics of \nthe service in each class (see Table 1). Through this new family of services, potential riders will be able to \nbetter understand VTA\u2019s network at a glance. For example, the color red and term \u201cFrequent\u201d are used \nthroughout the system to indicate VTA\u2019s core \u201cshow up and go\u201d routes with 15-minute or better \nheadways from at least 6:30 am to 6:30 pm on weekdays. The service classes convey several important \ncharacteristics such as: \n\uf0a7  Ridership-oriented services offer service every 15 minutes or better on weekdays \n(every 20 minutes or better on weekends) because frequency is a key determinant of ridership \ndue to its direct relationship with usefulness. Coverage-oriented services offer less frequent \nservice. \n\uf0a7  Ridership-oriented services offer service 7 days a week in order to provide \nattractive service to a broad array of users and travel patterns, while coverage-oriented services \noffer service on weekdays only to focus resources on critical-need travel patterns (such as \nmedical appointments, school trips, and job commutes). \n\uf0a7  Ridership-oriented services stop less often in order to maximize transit speed and \nridership, while coverage-oriented services can stop more often to minimize walking distances. \nLong-distance Express services travel non-stop on freeways. \n\uf0a7 \nFrequency.\nDays of Service.\nStop Spacing.\n"
+            }
+          ]
+        },
+        {
+          "id": "Q2",
+          "question": "What three aspects of transit service design are addressed by VTA's service level guidelines?",
+          "expected_answer": "The three aspects are service span, service frequency, and passenger loads.",
+          "expected_source": "vta_transit_service_guidelines_2023.pdf",
+          "expected_keywords": [
+            "service span",
+            "service frequency",
+            "passenger loads"
+          ],
+          "found_keywords": [
+            "service span",
+            "service frequency",
+            "passenger loads"
+          ],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": true,
+          "latency_ms": 7.7114999876357615,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            -0.0017714772839099169,
+            -0.0013654620852321386,
+            0.03415226563811302,
+            -0.08381535112857819,
+            -0.06375597417354584,
+            0.06081623584032059,
+            -0.06537351757287979,
+            -0.0023594447411596775
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 17,
+              "store_score": 0.7768477874164003,
+              "cosine_similarity": 0.6813764572143555,
+              "chunk_length": 260,
+              "preview": "Transit Service Guidelines 15 on several factors, including low/high performance, heightened community interest, development activity, or nonconformance with se",
+              "text": "Transit Service Guidelines \n \n  15 \non several factors, including low/high performance, heightened community interest, development \nactivity, or nonconformance with service guidelines. The goal is to evaluate 2-3 routes per year, \ndepending on staff capacity. "
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 4,
+              "store_score": 0.7657802079463106,
+              "cosine_similarity": 0.7520956993103027,
+              "chunk_length": 2655,
+              "preview": "Transit Service Guidelines 2 1 BACKGROUND This Transit Service Guidelines document guides the provision of VTA\u2019s transit service by establishing: \uf0a7 A framework ",
+              "text": "Transit Service Guidelines \n2 \n1 BACKGROUND \nThis Transit Service Guidelines document guides the provision of VTA\u2019s transit service by establishing: \n\uf0a7 A framework to objectively design, monitor, and evaluate VTA\u2019s transit services. \n\uf0a7 A process to develop service change recommendations for the VTA Board of Directors to \nconsider that are based on best practices in the transit industry. \n\uf0a7 Objective measures to guide service planning decisions that are equitable, systematic, timely, \nand move VTA toward achieving the goal of providing Faster Frequent Reliable Transit from the \nVTA Strategic Plan. \n2 RIDERSHIP AND COVERAGE BALANCE \nVTA\u2019s Next Network, implemented in 2019, adopted a new framework for designing and operating \ntransit service, and that change is reflected in this document. Under this new framework, transit routes \nare classified by their primary purpose: ridership or coverage. These objectives are inherently \ncontradictory. The ridership objective leads agencies to design networks with few routes, but where \nroutes are frequent, direct, and serve transit-supportive areas. The coverage objective leads agencies to \nmaximize access by designing routes that travel to as many places as possible regardless of the level of \ntransit demand. A purely ridership-oriented network would have the highest ridership, while a purely \ncoverage-oriented network would have the lowest ridership. \nWhile the overall transit network is a mix of the two competing goals, each VTA transit route exists \nsomewhere along this ridership-coverage spectrum and is evaluated according to whether it is achieving \nits intended purpose. Ridership-oriented routes are held to ridership-purposed expectations such as \nproductivity, simplicity, and directness, and less to coverage-purposed expectations such as geographic \ncoverage or service to special need facilities. At the same time, coverage-oriented routes are held to \ncoverage-purposed expectations such as geographic coverage, service to vulnerable groups, and service \nfor specific communities, and less to ridership-purposed expectations such as productivity or speed. \nAccordingly, the Transit Service Guidelines policy establishes guidelines to design and evaluate transit \nservice based on each route\u2019s purpose on the ridership-coverage spectrum.  \nBy Board policy beginning with the Next Network, VTA\u2019s transit network allocates 90% of VTA\u2019s \noperating budget to ridership-oriented service and the remaining 10% to coverage-oriented service. \nSubsequent service changes and annual Transit Service Plans will maintain this balance unless otherwise \ndirected by the VTA Board of Directors. "
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 11,
+              "store_score": 0.7634616154902207,
+              "cosine_similarity": 0.6688135266304016,
+              "chunk_length": 1998,
+              "preview": "Transit Service Guidelines 9 Weekdays Begin no later than 5:00 AM 6:00 AM 5:30 AM 6:30 AM * End no earlier than 12:00 AM 11:00 PM 12:00 AM 7:00 PM * Saturdays S",
+              "text": "Transit Service Guidelines \n \n  9 \nWeekdays      \nBegin no later than 5:00 AM 6:00 AM 5:30 AM 6:30 AM * \nEnd no earlier than 12:00 AM 11:00 PM 12:00 AM 7:00 PM * \nSaturdays    \nSaturday service  \nwhere appropriate \n6 SERVICE LEVEL GUIDELINES \nSetting guidelines for the amount of service provided creates structure to guide service planning \ndecisions, helps potential riders understand the transit network, and communicates to stakeholders how \nservice will be provided. Combined with service productivity guidelines, service level guidelines set the \nframework for service investment. Service level guidelines are established for three aspects of service \ndesign: \n1. Service span \n2. Service frequency \n3. Passenger loads \nThe guidelines listed in this section are used to determine minimum service levels for each transit route, \nby route class. They set guidelines for the minimum service span and minimum service frequency, as \nwell as passenger loads. \nGenerally, service levels should be consistent for the entire length of a route to provide consistency and \nimprove service simplicity. However, in cases where ridership demand varies considerably along a \nroute\u2019s length, the service level can change over its length, where different segments of the route have a \ndifferent level of service. In such cases where demand warrants uneven service levels on a route, the \nguidelines in this section apply to the route\u2019s predominant segment with the higher service level. \nSERVICE SPAN \nA route\u2019s start and end time, or span of service, and the days of week that it operates are directly \nrelated to the usefulness for potential riders. Passenger demand and VTA\u2019s financial capacity are key \nconsiderations in setting service spans and days of service. VTA\u2019s service classes provide a consistent \nstructure to establish minimum service spans. \nThe minimum span of service guidelines define the minim um period of time that routes in the different \nservice classes should operate (see Table 3). "
+            }
+          ]
+        },
+        {
+          "id": "Q3",
+          "question": "According to VTA's service frequency guidelines, what is the lowest frequency at which a route should operate?",
+          "expected_answer": "No route should operate less frequently than every 60 minutes, meaning vehicles should arrive at least once every hour.",
+          "expected_source": "vta_transit_service_guidelines_2023.pdf",
+          "expected_keywords": [
+            "60 minutes",
+            "once every hour"
+          ],
+          "found_keywords": [
+            "60 minutes",
+            "once every hour"
+          ],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": true,
+          "latency_ms": 7.343375007621944,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            0.06080462783575058,
+            0.008425368927419186,
+            -0.04623313993215561,
+            -0.023391183465719223,
+            -0.13188929855823517,
+            0.030531486496329308,
+            -0.10838654637336731,
+            0.019805504009127617
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 12,
+              "store_score": 0.7246254250779309,
+              "cosine_similarity": 0.6131125092506409,
+              "chunk_length": 1991,
+              "preview": "Transit Service Guidelines 10 SERVICE FREQUENCY Service frequency, or headway, refers to the time interval between two vehicles traveling in the same direction ",
+              "text": "Transit Service Guidelines \n10 \nSERVICE FREQUENCY \nService frequency, or headway, refers to the time interval between two vehicles traveling in the same \ndirection on the same route. Frequency has a major influence on transit usefulness and its ridership; \nhigh frequency service is a fundamental requirement for attractive service. At the same time, frequency \nhas a significant impact on operating costs, and service resource requirements increase with \nimprovements in service frequency. \nThe frequency on a route is determined by demand and policy. Routes with higher ridership demand \nwarrant higher frequency service (more buses per hour, where vehicles come more often), while routes \nwith lower ridership demand warrant lower frequency service (fewer buses per hour, where vehicles \ncome less often). Also, the delineation of minimum service frequencies is a policy decision that gives \nlong-term consistency to the system and helps riders better understand and use the system. The service \nfrequency minimums are used to balance passenger convenience, resources, and costs (see Table 4). \n\uf0a7 Minimum head way guidelines are often used to specify a minimum level of service that should \nbe operated on low ridership lines or during off-pea k periods. Service frequency could be higher \non heavy ridership lines where the level of service operated is more a function of passenger \ndemand and vehicle loading guidelines. \n\uf0a7 No route sho uld operate at a lower frequency than every 60 minutes at any time (i.e. buses or \nlight rail vehicles should come at least once every hour).  \n\uf0a7 Frequencies between 10 and 60 minutes should operate on clock-face headways. A clock-face \nheadway is any frequency that is evenly divisible into 60 minutes: 10, 12, 15, 20, 30, or 60 \nminutes. Although sometimes necessary due to operational scheduling constraints, 45-minute \nfrequencies should be avoided because they are more complicated and difficult for riders \nmaking trips involving a transfer. \n"
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 12,
+              "store_score": 0.699935010875533,
+              "cosine_similarity": 0.5661016702651978,
+              "chunk_length": 838,
+              "preview": "\uf0a7 For routes with mixed service levels, the service frequency guidelines apply to the route\u2019s predominant segment with the higher service level, though ideally ",
+              "text": "\uf0a7 For routes with mixed service levels, the service frequency guidelines apply to the route\u2019s \npredominant segment with the higher service level, though ideally all segments have consistent \nservice levels for simplicity. \n\uf0a7 Express bus services, due to their unique service design and partnership model, are not held to \nspecific frequency guidelines, however service should operate a minimum of three trips per \ndirection if possible. \nTABLE 4: SERVICE FREQUENCY GUIDELINES \n Light Rail Rapid Frequent Local Express \nWeekday Minimum Headways (minutes between vehicles) \nPeak Periods 15 15 15 60 n/a \nMidday 15 15 15 60 n/a \nSaturday Minimum Headways (minutes between vehicles) Saturday service \nwhere appropriate Daytime 20 15 20 \nSunday Minimum Headways (minutes between vehicles) Sunday service \nwhere appropriate Daytime 20 15 20 \n  "
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 17,
+              "store_score": 0.6985748617432723,
+              "cosine_similarity": 0.5140620470046997,
+              "chunk_length": 260,
+              "preview": "Transit Service Guidelines 15 on several factors, including low/high performance, heightened community interest, development activity, or nonconformance with se",
+              "text": "Transit Service Guidelines \n \n  15 \non several factors, including low/high performance, heightened community interest, development \nactivity, or nonconformance with service guidelines. The goal is to evaluate 2-3 routes per year, \ndepending on staff capacity. "
+            }
+          ]
+        },
+        {
+          "id": "Q4",
+          "question": "On what three bases does Title VI prohibit discrimination in programs and activities receiving federal financial assistance?",
+          "expected_answer": "Title VI prohibits discrimination based on race, color, and national origin.",
+          "expected_source": "vta_title_vi_program_2025.pdf",
+          "expected_keywords": [
+            "race",
+            "color",
+            "national origin"
+          ],
+          "found_keywords": [],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": false,
+          "latency_ms": 6.443790975026786,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            -0.046180129051208496,
+            0.023330416530370712,
+            -0.018283052369952202,
+            -0.03826969489455223,
+            -0.008735468611121178,
+            0.10597796738147736,
+            0.015374715439975262,
+            -0.045602839440107346
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 4,
+              "store_score": 0.6875634851228727,
+              "cosine_similarity": 0.6818934082984924,
+              "chunk_length": 379,
+              "preview": "4 Title VI Applicability to VTA \uf0a7 As clarified by the Civil Rights Restoration Act of 1987, Title VI covers all operations of federal aid recipients without reg",
+              "text": "4\nTitle VI Applicability to VTA\n\uf0a7 As clarified by the Civil Rights Restoration Act of 1987, \nTitle VI covers all operations of federal aid recipients \nwithout regard to whether specific portions of the \nrecipients\u2019 programs or activities are federally funded.\n\uf0a7 As a recipient of federal financial assistance, all VTA \nprograms, services, and activities are subject to Title VI.\n"
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 4,
+              "store_score": 0.6832793449099313,
+              "cosine_similarity": 0.6923344135284424,
+              "chunk_length": 84,
+              "preview": "Non-compliance with Title VI can cause federal funding to be conditioned or withheld",
+              "text": "Non-compliance with Title VI can cause federal funding to be conditioned or withheld"
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 1,
+              "store_score": 0.594385202766136,
+              "cosine_similarity": 0.5829263925552368,
+              "chunk_length": 137,
+              "preview": "Title VI Program Accessibility and Civil Rights September 2025 Administration & Finance Committee October 2025 Board of Directors Meeting",
+              "text": "Title VI Program\nAccessibility and Civil Rights\nSeptember 2025 Administration & Finance Committee\nOctober 2025 Board of Directors Meeting"
+            }
+          ]
+        },
+        {
+          "id": "Q5",
+          "question": "On what date was VTA's 2025 Title VI Program scheduled to be submitted to the Federal Transit Administration?",
+          "expected_answer": "The program was scheduled to be submitted to the FTA on November 28, 2025.",
+          "expected_source": "vta_title_vi_program_2025.pdf",
+          "expected_keywords": [
+            "November 28, 2025",
+            "FTA"
+          ],
+          "found_keywords": [],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": false,
+          "latency_ms": 7.279624987859279,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            -0.03406648710370064,
+            0.020567340776324272,
+            0.08208100497722626,
+            -0.03586110472679138,
+            -0.04769255220890045,
+            0.04921295493841171,
+            -0.12153904139995575,
+            0.0013970650034025311
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 8,
+              "store_score": 0.7689410372702087,
+              "cosine_similarity": 0.6137936115264893,
+              "chunk_length": 196,
+              "preview": "8 Required Board Action \u2013 Adoption and Approval \uf0a7 Results of the Service Monitoring Report \u2013 Requesting Approval in September 2025. \uf0a7 2025 Title VI Program \u2013 Re",
+              "text": "8\nRequired Board Action \u2013 Adoption and Approval\n\uf0a7 Results of the Service Monitoring Report \u2013 Requesting \nApproval in September 2025.\n\uf0a7 2025 Title VI Program \u2013 Requesting Approval in October \n2025."
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 1,
+              "store_score": 0.7133984087306916,
+              "cosine_similarity": 0.5710694789886475,
+              "chunk_length": 80,
+              "preview": "Transit Service Guidelines Rev ised May 2023",
+              "text": " \n \n \nTransit Service Guidelines \n \n \n \n \n \n \n \n \n \n \n \n \n \nRev\nised May 2023 \n "
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 10,
+              "store_score": 0.6853815695852246,
+              "cosine_similarity": 0.5866864919662476,
+              "chunk_length": 319,
+              "preview": "10 Final Thoughts \uf0a7 Three Year Review Period \uf0a7 This program covers VTA's Title VI activities over the last three years, spanning two different presidential admi",
+              "text": "10\nFinal Thoughts\n\uf0a7 Three Year Review Period\n\uf0a7 This program covers VTA's Title VI activities over the last three years, spanning \ntwo different presidential administrations.\n\uf0a7 Moving Forward\n\uf0a7 Continue to prioritize connecting with members of the community to allow them \nto be informed and have meaningful engagement.\n"
+            }
+          ]
+        }
+      ],
+      "confident_false_positive": {
+        "question": "What is VTA's official procedure for investigating a bus collision caused by brake failure?",
+        "supported_by_corpus": false,
+        "retrieved_source": "vta_transit_service_guidelines_2023.pdf",
+        "retrieved_page": 5,
+        "score": 0.46535627717019834,
+        "preview": "2."
+      }
+    },
+    "sentence_window": {
+      "strategy": "sentence_window",
+      "index_type": "VectorStoreIndex",
+      "vector_store_type": "SimpleVectorStore",
+      "metrics": {
+        "chunk_count": 310,
+        "average_chunk_length": 163.5193548387097,
+        "stored_embedding_matrix_shape": [
+          310,
+          384
+        ],
+        "mean_top1_cosine": 0.6850654244422912,
+        "mean_cosine_at_k": 0.6455326437950134,
+        "source_recall_at_k": 1.0,
+        "evidence_recall_at_k": 0.4,
+        "mean_latency_ms": 9.14792501134798
+      },
+      "questions": [
+        {
+          "id": "Q1",
+          "question": "What percentage of VTA's operating budget is allocated to ridership-oriented service and what percentage is allocated to coverage-oriented service?",
+          "expected_answer": "VTA allocates 90 percent of its operating budget to ridership-oriented service and 10 percent to coverage-oriented service.",
+          "expected_source": "vta_transit_service_guidelines_2023.pdf",
+          "expected_keywords": [
+            "90%",
+            "10%",
+            "ridership-oriented",
+            "coverage-oriented"
+          ],
+          "found_keywords": [
+            "90%",
+            "10%",
+            "ridership-oriented",
+            "coverage-oriented"
+          ],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": true,
+          "latency_ms": 10.87666698731482,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            0.051590148359537125,
+            0.046379074454307556,
+            0.002751883352175355,
+            -0.039374470710754395,
+            -0.04194598272442818,
+            0.03236744925379753,
+            -0.03445594012737274,
+            0.04195036739110947
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 4,
+              "store_score": 0.7904823607253092,
+              "cosine_similarity": 0.806394100189209,
+              "chunk_length": 195,
+              "preview": "By Board policy beginning with the Next Network, VTA\u2019s transit network allocates 90% of VTA\u2019s operating budget to ridership-oriented service and the remaining 1",
+              "text": "By Board policy beginning with the Next Network, VTA\u2019s transit network allocates 90% of VTA\u2019s \noperating budget to ridership-oriented service and the remaining 10% to coverage-oriented service. \n"
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 6,
+              "store_score": 0.7718839115054843,
+              "cosine_similarity": 0.6831462383270264,
+              "chunk_length": 204,
+              "preview": "Ridership- oriented services are held to a more strict productivity standard, reflecting their primary objective, while coverage-oriented services are evaluated",
+              "text": "Ridership-\noriented services are held to a more strict productivity standard, reflecting their primary objective, while \ncoverage-oriented services are evaluated by how well they achieve coverage goals. \n"
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 6,
+              "store_score": 0.69314043126712,
+              "cosine_similarity": 0.5427851676940918,
+              "chunk_length": 183,
+              "preview": "\uf0a7 Ridership-oriented services stop less often in order to maximize transit speed and ridership, while coverage-oriented services can stop more often to minimize",
+              "text": "\uf0a7  Ridership-oriented services stop less often in order to maximize transit speed and \nridership, while coverage-oriented services can stop more often to minimize walking distances. \n"
+            }
+          ]
+        },
+        {
+          "id": "Q2",
+          "question": "What three aspects of transit service design are addressed by VTA's service level guidelines?",
+          "expected_answer": "The three aspects are service span, service frequency, and passenger loads.",
+          "expected_source": "vta_transit_service_guidelines_2023.pdf",
+          "expected_keywords": [
+            "service span",
+            "service frequency",
+            "passenger loads"
+          ],
+          "found_keywords": [],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": false,
+          "latency_ms": 8.898375032003969,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            -0.0017714772839099169,
+            -0.0013654620852321386,
+            0.03415226563811302,
+            -0.08381535112857819,
+            -0.06375597417354584,
+            0.06081623584032059,
+            -0.06537351757287979,
+            -0.0023594447411596775
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 11,
+              "store_score": 0.8953680634367971,
+              "cosine_similarity": 0.6864877343177795,
+              "chunk_length": 83,
+              "preview": "Service level guidelines are established for three aspects of service design: 1.",
+              "text": "Service level guidelines are established for three aspects of service \ndesign: \n1. "
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 13,
+              "store_score": 0.8343796158500604,
+              "cosine_similarity": 0.7522391080856323,
+              "chunk_length": 181,
+              "preview": "These guidelines are used for developing service levels that best meet the needs of VTA\u2019s current and future riders and to ensure that riders are not discourage",
+              "text": "These guidelines are used for developing service levels that \nbest meet the needs of VTA\u2019s current and future riders and to ensure that riders are not discouraged by \novercrowding. "
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 7,
+              "store_score": 0.815783041610691,
+              "cosine_similarity": 0.6950636506080627,
+              "chunk_length": 257,
+              "preview": "Provide objective and consistent criteria for making service changes The following service design guidelines are general best practices for all transit types of",
+              "text": "Provide objective and consistent criteria for making service changes \nThe following service design guidelines are general best practices for all transit types of transit services, \nthough they are most critical in the design of ridership-oriented services. "
+            }
+          ]
+        },
+        {
+          "id": "Q3",
+          "question": "According to VTA's service frequency guidelines, what is the lowest frequency at which a route should operate?",
+          "expected_answer": "No route should operate less frequently than every 60 minutes, meaning vehicles should arrive at least once every hour.",
+          "expected_source": "vta_transit_service_guidelines_2023.pdf",
+          "expected_keywords": [
+            "60 minutes",
+            "once every hour"
+          ],
+          "found_keywords": [],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": false,
+          "latency_ms": 8.563500014133751,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            0.06080462783575058,
+            0.008425368927419186,
+            -0.04623313993215561,
+            -0.023391183465719223,
+            -0.13188929855823517,
+            0.030531486496329308,
+            -0.10838654637336731,
+            0.019805504009127617
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 12,
+              "store_score": 0.8042087312582263,
+              "cosine_similarity": 0.6361759305000305,
+              "chunk_length": 61,
+              "preview": "The frequency on a route is determined by demand and policy.",
+              "text": "The frequency on a route is determined by demand and policy. "
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 12,
+              "store_score": 0.7840977448443978,
+              "cosine_similarity": 0.6387687921524048,
+              "chunk_length": 223,
+              "preview": "\uf0a7 For routes with mixed service levels, the service frequency guidelines apply to the route\u2019s predominant segment with the higher service level, though ideally ",
+              "text": "\uf0a7 For routes with mixed service levels, the service frequency guidelines apply to the route\u2019s \npredominant segment with the higher service level, though ideally all segments have consistent \nservice levels for simplicity. \n"
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 11,
+              "store_score": 0.729697588304201,
+              "cosine_similarity": 0.5597172379493713,
+              "chunk_length": 110,
+              "preview": "They set guidelines for the minimum service span and minimum service frequency, as well as passenger loads.",
+              "text": "They set guidelines for the minimum service span and minimum service frequency, as \nwell as passenger loads. \n"
+            }
+          ]
+        },
+        {
+          "id": "Q4",
+          "question": "On what three bases does Title VI prohibit discrimination in programs and activities receiving federal financial assistance?",
+          "expected_answer": "Title VI prohibits discrimination based on race, color, and national origin.",
+          "expected_source": "vta_title_vi_program_2025.pdf",
+          "expected_keywords": [
+            "race",
+            "color",
+            "national origin"
+          ],
+          "found_keywords": [
+            "race",
+            "color",
+            "national origin"
+          ],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": true,
+          "latency_ms": 8.708750014193356,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            -0.046180129051208496,
+            0.023330416530370712,
+            -0.018283052369952202,
+            -0.03826969489455223,
+            -0.008735468611121178,
+            0.10597796738147736,
+            0.015374715439975262,
+            -0.045602839440107346
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 3,
+              "store_score": 0.7185284730191077,
+              "cosine_similarity": 0.6998172402381897,
+              "chunk_length": 146,
+              "preview": "\uf0a7 Prohibits discrimination on the basis of race, color, and national origin in programs and activities receiving federal financial assistance.",
+              "text": "\uf0a7 Prohibits discrimination on the basis of race, color, and \nnational origin in programs and activities receiving \nfederal financial assistance.  "
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 4,
+              "store_score": 0.6832793449099313,
+              "cosine_similarity": 0.6923344135284424,
+              "chunk_length": 84,
+              "preview": "Non-compliance with Title VI can cause federal funding to be conditioned or withheld",
+              "text": "Non-compliance with Title VI can cause federal funding to be conditioned or withheld"
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 4,
+              "store_score": 0.6775652542732706,
+              "cosine_similarity": 0.6907998919487,
+              "chunk_length": 260,
+              "preview": "4 Title VI Applicability to VTA \uf0a7 As clarified by the Civil Rights Restoration Act of 1987, Title VI covers all operations of federal aid recipients without reg",
+              "text": "4\nTitle VI Applicability to VTA\n\uf0a7 As clarified by the Civil Rights Restoration Act of 1987, \nTitle VI covers all operations of federal aid recipients \nwithout regard to whether specific portions of the \nrecipients\u2019 programs or activities are federally funded.\n"
+            }
+          ]
+        },
+        {
+          "id": "Q5",
+          "question": "On what date was VTA's 2025 Title VI Program scheduled to be submitted to the Federal Transit Administration?",
+          "expected_answer": "The program was scheduled to be submitted to the FTA on November 28, 2025.",
+          "expected_source": "vta_title_vi_program_2025.pdf",
+          "expected_keywords": [
+            "November 28, 2025",
+            "FTA"
+          ],
+          "found_keywords": [],
+          "source_recalled_at_k": true,
+          "all_keywords_found_at_k": false,
+          "latency_ms": 8.692333009094,
+          "query_vector_shape": [
+            1,
+            384
+          ],
+          "query_embedding_first_8": [
+            -0.03406648710370064,
+            0.020567340776324272,
+            0.08208100497722626,
+            -0.03586110472679138,
+            -0.04769255220890045,
+            0.04921295493841171,
+            -0.12153904139995575,
+            0.0013970650034025311
+          ],
+          "stacked_document_vector_shape": [
+            3,
+            384
+          ],
+          "retrieved": [
+            {
+              "rank": 1,
+              "source_file": "vta_title_vi_program_2025.pdf",
+              "page_number": 7,
+              "store_score": 0.7700882038829762,
+              "cosine_similarity": 0.5964521169662476,
+              "chunk_length": 78,
+              "preview": "List of Transit-Related Title VI Investigations, Complaints and Lawsuits 5.",
+              "text": "List of Transit-Related Title VI \nInvestigations, Complaints and \nLawsuits\n5. "
+            },
+            {
+              "rank": 2,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 18,
+              "store_score": 0.7312470977651476,
+              "cosine_similarity": 0.43173855543136597,
+              "chunk_length": 118,
+              "preview": "The final Plan includes a full Title VI service equity analysis and a review of feedback received on the draft plan.",
+              "text": "The final Plan includes a \nfull Title VI service equity analysis and a review of feedback received on the draft plan. "
+            },
+            {
+              "rank": 3,
+              "source_file": "vta_transit_service_guidelines_2023.pdf",
+              "page_number": 1,
+              "store_score": 0.7133984087306916,
+              "cosine_similarity": 0.5710694789886475,
+              "chunk_length": 80,
+              "preview": "Transit Service Guidelines Rev ised May 2023",
+              "text": " \n \n \nTransit Service Guidelines \n \n \n \n \n \n \n \n \n \n \n \n \n \nRev\nised May 2023 \n "
+            }
+          ]
+        }
+      ],
+      "confident_false_positive": {
+        "question": "What is VTA's official procedure for investigating a bus collision caused by brake failure?",
+        "supported_by_corpus": false,
+        "retrieved_source": "vta_title_vi_program_2025.pdf",
+        "retrieved_page": 7,
+        "score": 0.5006158399409655,
+        "preview": "List of Transit-Related Title VI Investigations, Complaints and Lawsuits 5."
+      }
+    }
+  }
+}

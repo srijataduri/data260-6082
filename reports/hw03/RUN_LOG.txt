@@ -1,0 +1,312 @@
+DATA 260 HW3 RUN LOG
+
+Branch: hw3-work
+Pre-results commit: 4b12c12d3de0ce032d0f9e009efdcd63e7f7c542
+Experiment output timestamp: 2026-09-18T22:28:11.629644-07:00
+Run-log generation timestamp: 2026-09-18T22:33:13.816304-07:00
+Command:
+caffeinate -i python code/hw3_retrieval/run_comparison.py 2>&1 | tee reports/hw03/raw/retrieval_console.txt
+
+Index type: LlamaIndex VectorStoreIndex
+Vector store: In-memory SimpleVectorStore
+The questions were committed before this experiment was executed.
+
+================ CONSOLE OUTPUT ================
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading embedding model...
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 7576.92it/s]
+Loaded PDF-page documents: 30
+Loaded committed questions: 5
+Top K: 3
+
+======================================================================
+STRATEGY: token
+======================================================================
+Chunks created: 63
+Building LlamaIndex VectorStoreIndex...
+
+Generating embeddings:   0%|          | 0/63 [00:00<?, ?it/s]
+Generating embeddings:  16%|█▌        | 10/63 [00:00<00:04, 12.61it/s]
+Generating embeddings:  48%|████▊     | 30/63 [00:00<00:00, 41.20it/s]
+Generating embeddings:  95%|█████████▌| 60/63 [00:01<00:00, 80.16it/s]
+Generating embeddings: 100%|██████████| 63/63 [00:01<00:00, 59.04it/s]
+Index type: VectorStoreIndex
+Vector store type: SimpleVectorStore
+Vectors stored: 63
+
+Q1: What percentage of VTA's operating budget is allocated to ridership-oriented service and what percentage is allocated to coverage-oriented service?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [0.05159, 0.046379, 0.002752, -0.039374, -0.041946, 0.032367, -0.034456, 0.04195]
+Rank 1 | store_score=0.746610 | cosine_sim=0.731085 | chunk_len=657 | source=vta_transit_service_guidelines_2023.pdf | page=4
+Preview: and less to ridership-purposed expectations such as productivity or speed. Accordingly, the Transit Service Guidelines policy establishes guidelines to design a
+Rank 2 | store_score=0.710996 | cosine_sim=0.554165 | chunk_len=778 | source=vta_transit_service_guidelines_2023.pdf | page=6
+Preview: Light Rail Rapid Frequent Local Express Primary Purpose ridership ridership ridership varies coverage Color Brand Typical Frequency 15 min 15 min 15 min 30-60 m
+Rank 3 | store_score=0.695361 | cosine_sim=0.629868 | chunk_len=1228 | source=vta_transit_service_guidelines_2023.pdf | page=4
+Preview: with few routes, but where routes are frequent, direct, and serve transit-supportive areas. The coverage objective leads agencies to maximize access by designin
+Stacked retrieved document vector shape: (3, 384)
+
+Q2: What three aspects of transit service design are addressed by VTA's service level guidelines?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [-0.001771, -0.001365, 0.034152, -0.083815, -0.063756, 0.060816, -0.065374, -0.002359]
+Rank 1 | store_score=0.794607 | cosine_sim=0.677119 | chunk_len=1062 | source=vta_transit_service_guidelines_2023.pdf | page=11
+Preview: Transit Service Guidelines 9 Weekdays Begin no later than 5:00 AM 6:00 AM 5:30 AM 6:30 AM * End no earlier than 12:00 AM 11:00 PM 12:00 AM 7:00 PM * Saturdays S
+Rank 2 | store_score=0.793066 | cosine_sim=0.765927 | chunk_len=1084 | source=vta_transit_service_guidelines_2023.pdf | page=7
+Preview: 3. Provide objective and consistent criteria for making service changes The following service design guidelines are general best practices for all transit types
+Rank 3 | store_score=0.789242 | cosine_sim=0.618070 | chunk_len=614 | source=vta_transit_service_guidelines_2023.pdf | page=18
+Preview: meet any of the above criteria  Proposed changes that are anticipated to be controversial with a particular community or interested parties based on public fee
+Stacked retrieved document vector shape: (3, 384)
+
+Q3: According to VTA's service frequency guidelines, what is the lowest frequency at which a route should operate?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [0.060805, 0.008425, -0.046233, -0.023391, -0.131889, 0.030531, -0.108387, 0.019806]
+Rank 1 | store_score=0.722251 | cosine_sim=0.616951 | chunk_len=1212 | source=vta_transit_service_guidelines_2023.pdf | page=12
+Preview: Transit Service Guidelines 10 SERVICE FREQUENCY Service frequency, or headway, refers to the time interval between two vehicles traveling in the same direction
+Rank 2 | store_score=0.717965 | cosine_sim=0.597682 | chunk_len=1057 | source=vta_transit_service_guidelines_2023.pdf | page=12
+Preview: and costs (see Table 4).  Minimum head way guidelines are often used to specify a minimum level of service that should be operated on low ridership lines or du
+Rank 3 | store_score=0.683221 | cosine_sim=0.544831 | chunk_len=857 | source=vta_transit_service_guidelines_2023.pdf | page=12
+Preview: involving a transfer.  For routes with mixed service levels, the service frequency guidelines apply to the route’s predominant segment with the higher service
+Stacked retrieved document vector shape: (3, 384)
+
+Q4: On what three bases does Title VI prohibit discrimination in programs and activities receiving federal financial assistance?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [-0.04618, 0.02333, -0.018283, -0.03827, -0.008735, 0.105978, 0.015375, -0.045603]
+Rank 1 | store_score=0.724149 | cosine_sim=0.725996 | chunk_len=463 | source=vta_title_vi_program_2025.pdf | page=4
+Preview: 4 Title VI Applicability to VTA  As clarified by the Civil Rights Restoration Act of 1987, Title VI covers all operations of federal aid recipients without reg
+Rank 2 | store_score=0.665767 | cosine_sim=0.599723 | chunk_len=314 | source=vta_title_vi_program_2025.pdf | page=3
+Preview: 3 What is Title VI?  Title VI (codified 42 U.S.C. §2000d et seq.) was enacted as part of the landmark Civil Rights Act of 1964 signed by President Lyndon B. Jo
+Rank 3 | store_score=0.594385 | cosine_sim=0.582926 | chunk_len=137 | source=vta_title_vi_program_2025.pdf | page=1
+Preview: Title VI Program Accessibility and Civil Rights September 2025 Administration & Finance Committee October 2025 Board of Directors Meeting
+Stacked retrieved document vector shape: (3, 384)
+
+Q5: On what date was VTA's 2025 Title VI Program scheduled to be submitted to the Federal Transit Administration?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [-0.034066, 0.020567, 0.082081, -0.035861, -0.047693, 0.049213, -0.121539, 0.001397]
+Rank 1 | store_score=0.768941 | cosine_sim=0.613794 | chunk_len=196 | source=vta_title_vi_program_2025.pdf | page=8
+Preview: 8 Required Board Action – Adoption and Approval  Results of the Service Monitoring Report – Requesting Approval in September 2025.  2025 Title VI Program – Re
+Rank 2 | store_score=0.713398 | cosine_sim=0.571069 | chunk_len=71 | source=vta_transit_service_guidelines_2023.pdf | page=1
+Preview: Transit Service Guidelines Rev ised May 2023
+Rank 3 | store_score=0.700752 | cosine_sim=0.625975 | chunk_len=541 | source=vta_title_vi_program_2025.pdf | page=10
+Preview: 10 Final Thoughts  Three Year Review Period  This program covers VTA's Title VI activities over the last three years, spanning two different presidential admi
+Stacked retrieved document vector shape: (3, 384)
+
+Metrics for token:
+{
+  "chunk_count": 63,
+  "average_chunk_length": 884.0793650793651,
+  "stored_embedding_matrix_shape": [
+    63,
+    384
+  ],
+  "mean_top1_cosine": 0.6729889631271362,
+  "mean_cosine_at_k": 0.6303454001744588,
+  "source_recall_at_k": 1.0,
+  "evidence_recall_at_k": 0.8,
+  "mean_latency_ms": 7.531566824764013
+}
+
+Unsupported-question retrieval:
+{
+  "question": "What is VTA's official procedure for investigating a bus collision caused by brake failure?",
+  "supported_by_corpus": false,
+  "retrieved_source": "vta_transit_service_guidelines_2023.pdf",
+  "retrieved_page": 16,
+  "score": 0.4578291397753729,
+  "preview": "Rider feedback \uf0a7 Transit vehicle location and on-time performance data \uf0a7 Staff ride-alongs and audits \uf0a7 Incident reports \uf0a7 Operator and front-line worker feedback \uf0a7 Bus stop, rail station, and transit"
+}
+
+======================================================================
+STRATEGY: semantic
+======================================================================
+Chunks created: 56
+Building LlamaIndex VectorStoreIndex...
+
+Generating embeddings:   0%|          | 0/56 [00:00<?, ?it/s]
+Generating embeddings:  54%|█████▎    | 30/56 [00:00<00:00, 268.79it/s]
+Generating embeddings: 100%|██████████| 56/56 [00:00<00:00, 230.45it/s]
+Index type: VectorStoreIndex
+Vector store type: SimpleVectorStore
+Vectors stored: 56
+
+Q1: What percentage of VTA's operating budget is allocated to ridership-oriented service and what percentage is allocated to coverage-oriented service?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [0.05159, 0.046379, 0.002752, -0.039374, -0.041946, 0.032367, -0.034456, 0.04195]
+Rank 1 | store_score=0.730603 | cosine_sim=0.708297 | chunk_len=1138 | source=vta_transit_service_guidelines_2023.pdf | page=6
+Preview: Capital Investments. In alignment with VTA’s Transit Passenger Environment Plan, ridership- oriented services receive more significant investments such as upgra
+Rank 2 | store_score=0.638607 | cosine_sim=0.622830 | chunk_len=2655 | source=vta_transit_service_guidelines_2023.pdf | page=4
+Preview: Transit Service Guidelines 2 1 BACKGROUND This Transit Service Guidelines document guides the provision of VTA’s transit service by establishing:  A framework
+Rank 3 | store_score=0.631074 | cosine_sim=0.619915 | chunk_len=1584 | source=vta_transit_service_guidelines_2023.pdf | page=6
+Preview: Transit Service Guidelines 4 VTA’s Next Network adopted a hierarchy of transit services, where routes are classified into five classes of service that reflect a
+Stacked retrieved document vector shape: (3, 384)
+
+Q2: What three aspects of transit service design are addressed by VTA's service level guidelines?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [-0.001771, -0.001365, 0.034152, -0.083815, -0.063756, 0.060816, -0.065374, -0.002359]
+Rank 1 | store_score=0.776848 | cosine_sim=0.681376 | chunk_len=260 | source=vta_transit_service_guidelines_2023.pdf | page=17
+Preview: Transit Service Guidelines 15 on several factors, including low/high performance, heightened community interest, development activity, or nonconformance with se
+Rank 2 | store_score=0.765780 | cosine_sim=0.752096 | chunk_len=2655 | source=vta_transit_service_guidelines_2023.pdf | page=4
+Preview: Transit Service Guidelines 2 1 BACKGROUND This Transit Service Guidelines document guides the provision of VTA’s transit service by establishing:  A framework
+Rank 3 | store_score=0.763462 | cosine_sim=0.668814 | chunk_len=1998 | source=vta_transit_service_guidelines_2023.pdf | page=11
+Preview: Transit Service Guidelines 9 Weekdays Begin no later than 5:00 AM 6:00 AM 5:30 AM 6:30 AM * End no earlier than 12:00 AM 11:00 PM 12:00 AM 7:00 PM * Saturdays S
+Stacked retrieved document vector shape: (3, 384)
+
+Q3: According to VTA's service frequency guidelines, what is the lowest frequency at which a route should operate?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [0.060805, 0.008425, -0.046233, -0.023391, -0.131889, 0.030531, -0.108387, 0.019806]
+Rank 1 | store_score=0.724625 | cosine_sim=0.613113 | chunk_len=1991 | source=vta_transit_service_guidelines_2023.pdf | page=12
+Preview: Transit Service Guidelines 10 SERVICE FREQUENCY Service frequency, or headway, refers to the time interval between two vehicles traveling in the same direction
+Rank 2 | store_score=0.699935 | cosine_sim=0.566102 | chunk_len=838 | source=vta_transit_service_guidelines_2023.pdf | page=12
+Preview:  For routes with mixed service levels, the service frequency guidelines apply to the route’s predominant segment with the higher service level, though ideally
+Rank 3 | store_score=0.698575 | cosine_sim=0.514062 | chunk_len=260 | source=vta_transit_service_guidelines_2023.pdf | page=17
+Preview: Transit Service Guidelines 15 on several factors, including low/high performance, heightened community interest, development activity, or nonconformance with se
+Stacked retrieved document vector shape: (3, 384)
+
+Q4: On what three bases does Title VI prohibit discrimination in programs and activities receiving federal financial assistance?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [-0.04618, 0.02333, -0.018283, -0.03827, -0.008735, 0.105978, 0.015375, -0.045603]
+Rank 1 | store_score=0.687563 | cosine_sim=0.681893 | chunk_len=379 | source=vta_title_vi_program_2025.pdf | page=4
+Preview: 4 Title VI Applicability to VTA  As clarified by the Civil Rights Restoration Act of 1987, Title VI covers all operations of federal aid recipients without reg
+Rank 2 | store_score=0.683279 | cosine_sim=0.692334 | chunk_len=84 | source=vta_title_vi_program_2025.pdf | page=4
+Preview: Non-compliance with Title VI can cause federal funding to be conditioned or withheld
+Rank 3 | store_score=0.594385 | cosine_sim=0.582926 | chunk_len=137 | source=vta_title_vi_program_2025.pdf | page=1
+Preview: Title VI Program Accessibility and Civil Rights September 2025 Administration & Finance Committee October 2025 Board of Directors Meeting
+Stacked retrieved document vector shape: (3, 384)
+
+Q5: On what date was VTA's 2025 Title VI Program scheduled to be submitted to the Federal Transit Administration?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [-0.034066, 0.020567, 0.082081, -0.035861, -0.047693, 0.049213, -0.121539, 0.001397]
+Rank 1 | store_score=0.768941 | cosine_sim=0.613794 | chunk_len=196 | source=vta_title_vi_program_2025.pdf | page=8
+Preview: 8 Required Board Action – Adoption and Approval  Results of the Service Monitoring Report – Requesting Approval in September 2025.  2025 Title VI Program – Re
+Rank 2 | store_score=0.713398 | cosine_sim=0.571069 | chunk_len=80 | source=vta_transit_service_guidelines_2023.pdf | page=1
+Preview: Transit Service Guidelines Rev ised May 2023
+Rank 3 | store_score=0.685382 | cosine_sim=0.586686 | chunk_len=319 | source=vta_title_vi_program_2025.pdf | page=10
+Preview: 10 Final Thoughts  Three Year Review Period  This program covers VTA's Title VI activities over the last three years, spanning two different presidential admi
+Stacked retrieved document vector shape: (3, 384)
+
+Metrics for semantic:
+{
+  "chunk_count": 56,
+  "average_chunk_length": 905.1964285714286,
+  "stored_embedding_matrix_shape": [
+    56,
+    384
+  ],
+  "mean_top1_cosine": 0.6596945881843567,
+  "mean_cosine_at_k": 0.6316871523857117,
+  "source_recall_at_k": 1.0,
+  "evidence_recall_at_k": 0.6,
+  "mean_latency_ms": 7.594133191742003
+}
+
+Unsupported-question retrieval:
+{
+  "question": "What is VTA's official procedure for investigating a bus collision caused by brake failure?",
+  "supported_by_corpus": false,
+  "retrieved_source": "vta_transit_service_guidelines_2023.pdf",
+  "retrieved_page": 5,
+  "score": 0.46535627717019834,
+  "preview": "2."
+}
+
+======================================================================
+STRATEGY: sentence_window
+======================================================================
+Chunks created: 310
+Building LlamaIndex VectorStoreIndex...
+
+Generating embeddings:   0%|          | 0/310 [00:00<?, ?it/s]
+Generating embeddings:  16%|█▌        | 50/310 [00:00<00:00, 484.95it/s]
+Generating embeddings:  32%|███▏      | 100/310 [00:00<00:00, 470.34it/s]
+Generating embeddings:  52%|█████▏    | 160/310 [00:00<00:00, 470.72it/s]
+Generating embeddings:  68%|██████▊   | 210/310 [00:00<00:00, 471.25it/s]
+Generating embeddings:  84%|████████▍ | 260/310 [00:00<00:00, 453.45it/s]
+Generating embeddings:  99%|█████████▊| 306/310 [00:00<00:00, 401.85it/s]
+Generating embeddings: 100%|██████████| 310/310 [00:00<00:00, 409.94it/s]
+Index type: VectorStoreIndex
+Vector store type: SimpleVectorStore
+Vectors stored: 310
+
+Q1: What percentage of VTA's operating budget is allocated to ridership-oriented service and what percentage is allocated to coverage-oriented service?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [0.05159, 0.046379, 0.002752, -0.039374, -0.041946, 0.032367, -0.034456, 0.04195]
+Rank 1 | store_score=0.790482 | cosine_sim=0.806394 | chunk_len=195 | source=vta_transit_service_guidelines_2023.pdf | page=4
+Preview: By Board policy beginning with the Next Network, VTA’s transit network allocates 90% of VTA’s operating budget to ridership-oriented service and the remaining 1
+Rank 2 | store_score=0.771884 | cosine_sim=0.683146 | chunk_len=204 | source=vta_transit_service_guidelines_2023.pdf | page=6
+Preview: Ridership- oriented services are held to a more strict productivity standard, reflecting their primary objective, while coverage-oriented services are evaluated
+Rank 3 | store_score=0.693140 | cosine_sim=0.542785 | chunk_len=183 | source=vta_transit_service_guidelines_2023.pdf | page=6
+Preview:  Ridership-oriented services stop less often in order to maximize transit speed and ridership, while coverage-oriented services can stop more often to minimize
+Stacked retrieved document vector shape: (3, 384)
+
+Q2: What three aspects of transit service design are addressed by VTA's service level guidelines?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [-0.001771, -0.001365, 0.034152, -0.083815, -0.063756, 0.060816, -0.065374, -0.002359]
+Rank 1 | store_score=0.895368 | cosine_sim=0.686488 | chunk_len=83 | source=vta_transit_service_guidelines_2023.pdf | page=11
+Preview: Service level guidelines are established for three aspects of service design: 1.
+Rank 2 | store_score=0.834380 | cosine_sim=0.752239 | chunk_len=181 | source=vta_transit_service_guidelines_2023.pdf | page=13
+Preview: These guidelines are used for developing service levels that best meet the needs of VTA’s current and future riders and to ensure that riders are not discourage
+Rank 3 | store_score=0.815783 | cosine_sim=0.695064 | chunk_len=257 | source=vta_transit_service_guidelines_2023.pdf | page=7
+Preview: Provide objective and consistent criteria for making service changes The following service design guidelines are general best practices for all transit types of
+Stacked retrieved document vector shape: (3, 384)
+
+Q3: According to VTA's service frequency guidelines, what is the lowest frequency at which a route should operate?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [0.060805, 0.008425, -0.046233, -0.023391, -0.131889, 0.030531, -0.108387, 0.019806]
+Rank 1 | store_score=0.804209 | cosine_sim=0.636176 | chunk_len=61 | source=vta_transit_service_guidelines_2023.pdf | page=12
+Preview: The frequency on a route is determined by demand and policy.
+Rank 2 | store_score=0.784098 | cosine_sim=0.638769 | chunk_len=223 | source=vta_transit_service_guidelines_2023.pdf | page=12
+Preview:  For routes with mixed service levels, the service frequency guidelines apply to the route’s predominant segment with the higher service level, though ideally
+Rank 3 | store_score=0.729698 | cosine_sim=0.559717 | chunk_len=110 | source=vta_transit_service_guidelines_2023.pdf | page=11
+Preview: They set guidelines for the minimum service span and minimum service frequency, as well as passenger loads.
+Stacked retrieved document vector shape: (3, 384)
+
+Q4: On what three bases does Title VI prohibit discrimination in programs and activities receiving federal financial assistance?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [-0.04618, 0.02333, -0.018283, -0.03827, -0.008735, 0.105978, 0.015375, -0.045603]
+Rank 1 | store_score=0.718528 | cosine_sim=0.699817 | chunk_len=146 | source=vta_title_vi_program_2025.pdf | page=3
+Preview:  Prohibits discrimination on the basis of race, color, and national origin in programs and activities receiving federal financial assistance.
+Rank 2 | store_score=0.683279 | cosine_sim=0.692334 | chunk_len=84 | source=vta_title_vi_program_2025.pdf | page=4
+Preview: Non-compliance with Title VI can cause federal funding to be conditioned or withheld
+Rank 3 | store_score=0.677565 | cosine_sim=0.690800 | chunk_len=260 | source=vta_title_vi_program_2025.pdf | page=4
+Preview: 4 Title VI Applicability to VTA  As clarified by the Civil Rights Restoration Act of 1987, Title VI covers all operations of federal aid recipients without reg
+Stacked retrieved document vector shape: (3, 384)
+
+Q5: On what date was VTA's 2025 Title VI Program scheduled to be submitted to the Federal Transit Administration?
+Query vector shape: (1, 384)
+Query embedding first 8 values: [-0.034066, 0.020567, 0.082081, -0.035861, -0.047693, 0.049213, -0.121539, 0.001397]
+Rank 1 | store_score=0.770088 | cosine_sim=0.596452 | chunk_len=78 | source=vta_title_vi_program_2025.pdf | page=7
+Preview: List of Transit-Related Title VI Investigations, Complaints and Lawsuits 5.
+Rank 2 | store_score=0.731247 | cosine_sim=0.431739 | chunk_len=118 | source=vta_transit_service_guidelines_2023.pdf | page=18
+Preview: The final Plan includes a full Title VI service equity analysis and a review of feedback received on the draft plan.
+Rank 3 | store_score=0.713398 | cosine_sim=0.571069 | chunk_len=80 | source=vta_transit_service_guidelines_2023.pdf | page=1
+Preview: Transit Service Guidelines Rev ised May 2023
+Stacked retrieved document vector shape: (3, 384)
+
+Metrics for sentence_window:
+{
+  "chunk_count": 310,
+  "average_chunk_length": 163.5193548387097,
+  "stored_embedding_matrix_shape": [
+    310,
+    384
+  ],
+  "mean_top1_cosine": 0.6850654244422912,
+  "mean_cosine_at_k": 0.6455326437950134,
+  "source_recall_at_k": 1.0,
+  "evidence_recall_at_k": 0.4,
+  "mean_latency_ms": 9.14792501134798
+}
+
+Unsupported-question retrieval:
+{
+  "question": "What is VTA's official procedure for investigating a bus collision caused by brake failure?",
+  "supported_by_corpus": false,
+  "retrieved_source": "vta_title_vi_program_2025.pdf",
+  "retrieved_page": 7,
+  "score": 0.5006158399409655,
+  "preview": "List of Transit-Related Title VI Investigations, Complaints and Lawsuits 5."
+}
+
+Saved machine-readable results to:
+reports/hw03/raw/retrieval_comparison.json
