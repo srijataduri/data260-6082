@@ -161,3 +161,47 @@ Completed experiment records are saved in `reports/hw02/raw/`. If an experiment 
 | Adversarial input          |             1/5 |             20% |            2 | 263,936.25 ms |
 
 Two adversarial runs timed out after exceeding the local model’s 300-second request limit. The observed results are reported without alteration.
+
+# Homework 3
+
+Homework 3 extends the municipal transit incident application with authentication, session management, and a retrieval-only RAG comparison.
+
+## Homework 3 Components
+
+* FastAPI login and logout routes
+* Protected dashboard requiring an authenticated session
+* Starlette session middleware
+* Secure, HttpOnly, and SameSite session-cookie attributes
+* Two-minute idle-session timeout
+* Jinja2 templates for the home, login, and dashboard pages
+* Municipal-transit PDF corpus exceeding 200 KB
+* Token, semantic, and sentence-window chunking strategies
+* LlamaIndex `VectorStoreIndex` and in-memory `SimpleVectorStore`
+* Sentence-transformer embeddings with 384 dimensions
+* Top-three retrieval comparison using five committed questions
+* Source recall, evidence recall, cosine similarity, chunk-size, and latency measurements
+* Confident false-positive analysis
+* Retrieval-only evaluation with no answer-generation model
+
+## Homework 3 Repository Layout
+
+```text
+code/main.py                         FastAPI application
+code/routers/auth.py                 Authentication and session routes
+code/templates/                      Home, login, and dashboard templates
+code/hw3_retrieval/warmup.py         Tiny Shakespeare chunking warm-up
+code/hw3_retrieval/build_manifest.py Corpus manifest generator
+code/hw3_retrieval/run_comparison.py Retrieval comparison experiment
+code/verify_hw03.py                  Homework 3 verification script
+reports/hw03/corpus/                 Municipal-transit PDF corpus
+reports/hw03/raw/                    Machine-readable retrieval results
+reports/hw03/screenshots/            Authentication and retrieval screenshots
+reports/hw03/report.pdf              Homework 3 final report
+reports/hw03/METRICS.md              Retrieval metrics and analysis
+reports/hw03/RUN_LOG.txt             Recorded experiment output
+reports/hw03/AI_USE.md               AI-use disclosure
+reports/hw03/questions.yaml          Committed evaluation questions
+reports/hw03/SOURCES.md              Corpus source information
+reports/hw03/reproducible_run_instructions.md
+                                     Reproduction instructions
+reports/hw03/verification.json       Homework 3 verification results
