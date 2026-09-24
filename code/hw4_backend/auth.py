@@ -131,6 +131,7 @@ def login(
     stored_session = UserSession(
         session_token=token,
         user_id=user.id,
+        created_at=created_at,
         expires_at=expires_at,
     )
 
