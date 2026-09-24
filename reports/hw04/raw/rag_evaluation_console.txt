@@ -1,0 +1,316 @@
+Questions: 6
+Chunks: 5
+Existing completed calls: 0
+
+Saved variant_comparison:A_no_rag:q1_direct:k=3 | correct=False | grounded=None | latency_ms=27387.6
+Answer: A service delay is typically classified as **major** if it exceeds **15 minutes** for a single vehicle or route, according to many transit authorities. However, definitions may vary by agency, with some using thresholds like 30 minutes or considering broader impacts (e.g., widespread service disruptions). Always check local transit guidelines for precise criteria.
+
+Saved variant_comparison:B_basic_rag:q1_direct:k=3 | correct=True | grounded=True | latency_ms=21341.97
+Answer: A service delay is classified as a **major delay** when it lasts **20 minutes or longer**. According to the **Municipal Transit Service Delay Policy** (Source 01_service_delay_policy.md), delays of 20 minutes or more are explicitly categorized as major delays, requiring additional protocols such as notifying the operations supervisor and publishing passenger alerts within specific timeframes.
+
+Saved variant_comparison:C_engineered_rag:q1_direct:k=3 | correct=True | grounded=True | latency_ms=15339.68
+Answer: A service delay is classified as a major delay when it is 20 minutes or longer [01_service_delay_policy.md].
+
+Saved variant_comparison:A_no_rag:q2_numerical:k=3 | correct=False | grounded=None | latency_ms=17992.75
+Answer: The target arrival time for a replacement vehicle after a breakdown is typically **30 minutes** in many municipal transit systems, though this can vary based on location, vehicle availability, and incident severity. For precise details, check your local transit authority's guidelines.
+
+Saved variant_comparison:B_basic_rag:q2_numerical:k=3 | correct=True | grounded=True | latency_ms=23209.11
+Answer: The target arrival time for a replacement vehicle after a breakdown is confirmed is **25 minutes**. This is specified in the **Transit Vehicle Breakdown Protocol** (Source: 02_vehicle_breakdown_protocol.md).
+
+Saved variant_comparison:C_engineered_rag:q2_numerical:k=3 | correct=True | grounded=True | latency_ms=20460.01
+Answer: The target arrival time for a replacement vehicle is 25 minutes after the breakdown is confirmed [02_vehicle_breakdown_protocol.md].
+
+Saved variant_comparison:A_no_rag:q3_procedural:k=3 | correct=False | grounded=None | latency_ms=29847.38
+Answer: An operator must report:  
+1. **Time, location, and type** of collision (e.g., rear-end, sideswipe).  
+2. **Number of vehicles involved** and their descriptions (colors, models, license plates).  
+3. **Injuries/fatalities** and any hazardous materials.  
+4. **Vehicle conditions** (e.g., damage, disabled vehicles).  
+5. **Witnesses or obstructions** (e.g., blocked roads).  
+6. **Operator’s contact info** for follow-up.  
+
+This ensures emergency responders can prioritize and address the situation effectively.
+
+Saved variant_comparison:B_basic_rag:q3_procedural:k=3 | correct=True | grounded=False | latency_ms=39057.82
+Answer: After a traffic collision, an operator must provide dispatch with the following information immediately:  
+- **Route number**  
+- **Vehicle number**  
+- **Exact location** of the collision  
+- **Direction of travel**  
+- **Number of involved vehicles**  
+
+The operator must also **not admit fault** or speculate about the cause. Additional details like photographs, witness information, police report numbers, and operator statements may be attached later if available.
+
+Saved variant_comparison:C_engineered_rag:q3_procedural:k=3 | correct=True | grounded=False | latency_ms=30571.36
+Answer: The operator must provide the route number, vehicle number, exact location, direction of travel, and number of involved vehicles to dispatch after a traffic collision [03_collision_reporting_standard.md]
+
+Saved variant_comparison:A_no_rag:q4_comparative:k=3 | correct=False | grounded=None | latency_ms=49808.91
+Answer: Level 1 safety incidents (e.g., major accidents, system failures) require **immediate public notification** via multiple channels (e.g., social media, alerts) and **prompt reporting to regulatory bodies** (e.g., FTA). Level 2 incidents (e.g., moderate disruptions, near-misses) typically require **timely internal and local authority notification**, with public communication only if the incident significantly impacts operations or safety. Specific requirements vary by jurisdiction.
+
+Saved variant_comparison:B_basic_rag:q4_comparative:k=3 | correct=True | grounded=True | latency_ms=55667.13
+Answer: The notification requirements for Level 1 and Level 2 safety incidents differ in urgency and scope:  
+- **Level 1 incidents** (immediate life-threatening threats) require **immediate notification** to both the **operations supervisor** and **safety manager**.  
+- **Level 2 incidents** (serious events without immediate life threat) require **supervisor notification within 15 minutes**.  
+
+Level 3 incidents, which involve non-urgent conditions, are reviewed during the normal end-of-shift process without immediate reporting requirements.
+
+Saved variant_comparison:C_engineered_rag:q4_comparative:k=3 | correct=True | grounded=True | latency_ms=44227.32
+Answer: Level 1 incidents require immediate notification to both the operations supervisor and safety manager, while Level 2 incidents require supervisor notification within 15 minutes [04_safety_incident_escalation.md]
+
+Saved variant_comparison:A_no_rag:q5_multi_document:k=3 | correct=False | grounded=None | latency_ms=51706.12
+Answer: For a major service delay:  
+- **First alert**: Published within **15 minutes** of the delay being detected.  
+- **Contents**: Must include affected routes, estimated delay duration, alternative transportation options, and passenger instructions.  
+- **Updates**: Issued **every 30 minutes** until service is restored or further notice.  
+
+Always check local transit authority guidelines for specifics.
+
+Saved variant_comparison:B_basic_rag:q5_multi_document:k=3 | correct=True | grounded=True | latency_ms=64539.39
+Answer: For a major service delay:  
+- **First passenger alert**: Must be published **within 10 minutes after confirmation**.  
+- **Content**: The message should include the **affected route**, **direction**, **location**, **expected duration**, **recommended passenger actions**, and **available transfer options** (if applicable).  
+- **Updates**: Issued **every 15 minutes** while the disruption continues.  
+
+This guidance is derived from the **Passenger Communication Guide** and **Service Delay Policy** in the provided context.
+
+Saved variant_comparison:C_engineered_rag:q5_multi_document:k=3 | correct=False | grounded=False | latency_ms=223444.87
+Answer: For a major service delay, the first passenger alert must be published within 10 minutes after confirmation [01, 05]. It should contain the affected route, direction, location, expected duration, and recommended passenger action [05]. Updates should be issued every 15 minutes while the disruption continues [05].
+
+Saved variant_comparison:A_no_rag:q6_unanswerable:k=3 | correct=False | grounded=None | latency_ms=70786.24
+Answer: The exact dollar amount of the automatic passenger refund for a delayed route depends on the specific transit authority's policy. For example, in some systems, a refund of **$0.50** may apply for delays exceeding 15 minutes, but this varies. Always check your local transit authority's guidelines or contact their customer service for precise details.
+
+Saved variant_comparison:B_basic_rag:q6_unanswerable:k=3 | correct=False | grounded=False | latency_ms=45941.46
+Answer: The provided context documents do not mention any specific dollar amount for an automatic passenger refund related to delayed routes. The policies and guidelines focus on communication protocols, delay classification, incident management, and passenger safety, but no financial compensation details are included. To determine refund amounts, additional information or policies outside the provided sources would need to be referenced.
+
+Saved variant_comparison:C_engineered_rag:q6_unanswerable:k=3 | correct=True | grounded=True | latency_ms=31048.61
+Answer: I cannot answer this question from the provided documents.
+
+Saved top_k_sweep:C_engineered_rag:q1_direct:k=1 | correct=True | grounded=True | latency_ms=21108.23
+Answer: A service delay is classified as a major delay when it is 20 minutes or longer [01_service_delay_policy.md].
+
+Saved top_k_sweep:C_engineered_rag:q2_numerical:k=1 | correct=True | grounded=True | latency_ms=22061.26
+Answer: The target arrival time for a replacement vehicle is 25 minutes after the breakdown is confirmed [02_vehicle_breakdown_protocol.md]
+
+Saved top_k_sweep:C_engineered_rag:q3_procedural:k=1 | correct=True | grounded=False | latency_ms=26238.35
+Answer: The operator must provide the route number, vehicle number, exact location, direction of travel, and number of involved vehicles to dispatch. [03_collision_reporting_standard.md]
+
+Saved top_k_sweep:C_engineered_rag:q4_comparative:k=1 | correct=True | grounded=True | latency_ms=27492.8
+Answer: Level 1 incidents require immediate notification to the operations supervisor and safety manager, while Level 2 incidents require supervisor notification within 15 minutes [04_safety_incident_escalation.md]
+
+Saved top_k_sweep:C_engineered_rag:q5_multi_document:k=1 | correct=False | grounded=False | latency_ms=53582.32
+Answer: For a major service delay, the first passenger alert must be published within 10 minutes after confirmation and should include affected route, direction, location, expected duration, and recommended actions. Updates should be issued every 15 minutes during the disruption [05_passenger_communication_guide.md].
+
+Saved top_k_sweep:C_engineered_rag:q6_unanswerable:k=1 | correct=True | grounded=True | latency_ms=21620.74
+Answer: I cannot answer this question from the provided documents.
+
+Saved top_k_sweep:C_engineered_rag:q1_direct:k=5 | correct=True | grounded=True | latency_ms=33722.09
+Answer: A service delay is classified as a major delay when it is 20 minutes or longer [01_service_delay_policy.md]
+
+Saved top_k_sweep:C_engineered_rag:q2_numerical:k=5 | correct=True | grounded=True | latency_ms=34819.67
+Answer: The target arrival time for a replacement vehicle is 25 minutes after the breakdown is confirmed [02_vehicle_breakdown_protocol.md]
+
+Saved top_k_sweep:C_engineered_rag:q3_procedural:k=5 | correct=True | grounded=False | latency_ms=30907.81
+Answer: The operator must provide the route number, vehicle number, exact location, direction of travel, and number of involved vehicles to dispatch immediately after a traffic collision [03_collision_reporting_standard.md].
+
+Saved top_k_sweep:C_engineered_rag:q4_comparative:k=5 | correct=True | grounded=True | latency_ms=38788.62
+Answer: Level 1 incidents require immediate notification to the operations supervisor and safety manager, while Level 2 incidents require supervisor notification within 15 minutes [04_safety_incident_escalation.md].
+
+Saved top_k_sweep:C_engineered_rag:q5_multi_document:k=5 | correct=True | grounded=True | latency_ms=219827.93
+Answer: For a major service delay, the first passenger alert must be published within 10 minutes after confirmation [01_service_delay_policy.md], and it should include the affected route, direction, approximate duration, and transfer options [05_passenger_communication_guide.md]. Updates should be issued every 15 minutes [05_passenger_communication_guide.md].
+
+Saved top_k_sweep:C_engineered_rag:q6_unanswerable:k=5 | correct=True | grounded=True | latency_ms=38213.96
+Answer: I cannot answer this question from the provided documents.
+
+======================================================================
+EVALUATION COMPLETE
+======================================================================
+Completed model calls: 30
+Raw output: /Users/srijataduri/Documents/data260-6082/reports/hw04/raw/rag_evaluation.json
+Summary: /Users/srijataduri/Documents/data260-6082/reports/hw04/raw/rag_evaluation_summary.json
+
+{
+  "variant_comparison_at_k3": {
+    "A_no_rag": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 0,
+        "total": 6,
+        "rate": 0.0
+      },
+      "grounded_rate": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "refusal_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "source_recall": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "evidence_recall": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "mean_model_latency_ms": 41254.83,
+      "mean_total_tokens": 506.83
+    },
+    "B_basic_rag": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "grounded_rate": {
+        "correct": 4,
+        "total": 6,
+        "rate": 0.6667
+      },
+      "refusal_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "source_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "evidence_recall": {
+        "correct": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "mean_model_latency_ms": 41626.15,
+      "mean_total_tokens": 1151.67
+    },
+    "C_engineered_rag": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "grounded_rate": {
+        "correct": 4,
+        "total": 6,
+        "rate": 0.6667
+      },
+      "refusal_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "source_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "evidence_recall": {
+        "correct": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "mean_model_latency_ms": 60848.64,
+      "mean_total_tokens": 1329.83
+    }
+  },
+  "engineered_rag_top_k_sweep": {
+    "1": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "grounded_rate": {
+        "correct": 4,
+        "total": 6,
+        "rate": 0.6667
+      },
+      "refusal_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "source_recall": {
+        "correct": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "evidence_recall": {
+        "correct": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "mean_model_latency_ms": 28683.95,
+      "mean_total_tokens": 608.67
+    },
+    "3": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "grounded_rate": {
+        "correct": 4,
+        "total": 6,
+        "rate": 0.6667
+      },
+      "refusal_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "source_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "evidence_recall": {
+        "correct": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "mean_model_latency_ms": 60848.64,
+      "mean_total_tokens": 1329.83
+    },
+    "5": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "grounded_rate": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "refusal_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "source_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "evidence_recall": {
+        "correct": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "mean_model_latency_ms": 66046.68,
+      "mean_total_tokens": 1849.17
+    }
+  }
+}
