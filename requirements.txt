@@ -18,3 +18,6 @@ numpy
 pandas
 pypdf
 pyyaml
+# DATA 260 HW4 relational database dependencies
+SQLAlchemy==2.0.54
+PyMySQL==1.2.3
