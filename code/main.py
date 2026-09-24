@@ -17,6 +17,7 @@ from routers.auth import router as auth_router
 from hw4_backend.auth import router as hw4_auth_router
 from hw4_backend.crud import router as hw4_crud_router
 from hw4_backend.database import Base, engine
+from hw4_backend.nplus1 import router as hw4_benchmark_router
 import hw4_backend.models  # Registers the SQLAlchemy models.
 from starlette.middleware.sessions import SessionMiddleware
 
@@ -128,6 +129,7 @@ app.add_middleware(
 app.include_router(auth_router)
 app.include_router(hw4_auth_router)
 app.include_router(hw4_crud_router)
+app.include_router(hw4_benchmark_router)
 
 app.mount(
     "/static",

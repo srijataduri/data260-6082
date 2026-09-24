@@ -1,0 +1,1626 @@
+{
+  "seed": 6082,
+  "total_requests": 180,
+  "measurements": [
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 1,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 5.2911,
+      "request_latency_ms": 11.8768
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 2,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.894,
+      "request_latency_ms": 8.307
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 3,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.8472,
+      "request_latency_ms": 7.9461
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 4,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 4.1255,
+      "request_latency_ms": 8.5614
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 5,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 2.7053,
+      "request_latency_ms": 6.2932
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 6,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.081,
+      "request_latency_ms": 7.6417
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 7,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 2.5465,
+      "request_latency_ms": 5.6889
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 8,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.3509,
+      "request_latency_ms": 7.3975
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 9,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 2.4935,
+      "request_latency_ms": 6.7911
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 10,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.3015,
+      "request_latency_ms": 6.8754
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 11,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.6824,
+      "request_latency_ms": 7.3534
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 12,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.1151,
+      "request_latency_ms": 6.2046
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 13,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.7651,
+      "request_latency_ms": 7.9722
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 14,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 2.6283,
+      "request_latency_ms": 6.47
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 15,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.9183,
+      "request_latency_ms": 7.952
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 16,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 2.8304,
+      "request_latency_ms": 7.3558
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 17,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.5735,
+      "request_latency_ms": 7.4531
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 18,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.4219,
+      "request_latency_ms": 7.6939
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 19,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.2981,
+      "request_latency_ms": 7.0079
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 20,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.452,
+      "request_latency_ms": 7.4703
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 21,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 2.9235,
+      "request_latency_ms": 6.123
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 22,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.1772,
+      "request_latency_ms": 7.6637
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 23,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 2.8011,
+      "request_latency_ms": 7.1616
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 24,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.5272,
+      "request_latency_ms": 7.8965
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 25,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 2.8124,
+      "request_latency_ms": 7.0351
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 26,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.4604,
+      "request_latency_ms": 7.3103
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 27,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.5249,
+      "request_latency_ms": 7.3917
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 28,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.2012,
+      "request_latency_ms": 6.4416
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 29,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 3.3436,
+      "request_latency_ms": 6.8218
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "run_number": 30,
+      "record_count": 10,
+      "sql_statements": 11,
+      "database_latency_ms": 2.7778,
+      "request_latency_ms": 6.5778
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 1,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 14.232,
+      "request_latency_ms": 18.8807
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 2,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 13.5858,
+      "request_latency_ms": 17.9237
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 3,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.9544,
+      "request_latency_ms": 16.1051
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 4,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.3473,
+      "request_latency_ms": 14.8341
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 5,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 12.2832,
+      "request_latency_ms": 16.344
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 6,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.6111,
+      "request_latency_ms": 16.0351
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 7,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.1303,
+      "request_latency_ms": 14.4135
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 8,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.373,
+      "request_latency_ms": 15.1418
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 9,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.4507,
+      "request_latency_ms": 15.191
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 10,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.1875,
+      "request_latency_ms": 14.7682
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 11,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.6097,
+      "request_latency_ms": 15.7593
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 12,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 12.4675,
+      "request_latency_ms": 16.73
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 13,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.5388,
+      "request_latency_ms": 16.0384
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 14,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 11.2716,
+      "request_latency_ms": 15.4177
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 15,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 9.6803,
+      "request_latency_ms": 13.4593
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 16,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 10.0778,
+      "request_latency_ms": 13.3731
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 17,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.6189,
+      "request_latency_ms": 12.2671
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 18,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.4769,
+      "request_latency_ms": 11.9312
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 19,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.2755,
+      "request_latency_ms": 12.3592
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 20,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.1493,
+      "request_latency_ms": 11.9159
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 21,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.3934,
+      "request_latency_ms": 11.9028
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 22,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.7341,
+      "request_latency_ms": 12.3852
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 23,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.1391,
+      "request_latency_ms": 12.2447
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 24,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 7.9951,
+      "request_latency_ms": 12.0778
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 25,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.4337,
+      "request_latency_ms": 12.0167
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 26,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.1539,
+      "request_latency_ms": 12.1243
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 27,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 7.9323,
+      "request_latency_ms": 11.8325
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 28,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.3985,
+      "request_latency_ms": 12.2718
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 29,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.4714,
+      "request_latency_ms": 11.7389
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "run_number": 30,
+      "record_count": 50,
+      "sql_statements": 51,
+      "database_latency_ms": 8.1004,
+      "request_latency_ms": 11.8083
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 1,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.5117,
+      "request_latency_ms": 35.24
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 2,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.6835,
+      "request_latency_ms": 35.2308
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 3,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 61.1896,
+      "request_latency_ms": 65.65
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 4,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.7384,
+      "request_latency_ms": 35.5738
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 5,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.3959,
+      "request_latency_ms": 35.0852
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 6,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.6476,
+      "request_latency_ms": 35.2004
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 7,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.5277,
+      "request_latency_ms": 35.0484
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 8,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.2442,
+      "request_latency_ms": 34.7895
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 9,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.1516,
+      "request_latency_ms": 34.7293
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 10,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 33.0163,
+      "request_latency_ms": 37.9389
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 11,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 49.9058,
+      "request_latency_ms": 54.9442
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 12,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 31.04,
+      "request_latency_ms": 35.6107
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 13,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.807,
+      "request_latency_ms": 35.1983
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 14,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.9179,
+      "request_latency_ms": 35.6291
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 15,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 31.1532,
+      "request_latency_ms": 35.1187
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 16,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.8327,
+      "request_latency_ms": 35.7758
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 17,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 31.557,
+      "request_latency_ms": 35.9869
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 18,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 31.084,
+      "request_latency_ms": 35.8583
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 19,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.8668,
+      "request_latency_ms": 35.5447
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 20,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.8946,
+      "request_latency_ms": 35.6526
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 21,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.6845,
+      "request_latency_ms": 34.6422
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 22,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.2784,
+      "request_latency_ms": 34.4995
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 23,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.3304,
+      "request_latency_ms": 35.0767
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 24,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.2681,
+      "request_latency_ms": 35.0337
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 25,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.1598,
+      "request_latency_ms": 34.7063
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 26,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.5785,
+      "request_latency_ms": 34.9059
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 27,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.6337,
+      "request_latency_ms": 35.2072
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 28,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.6742,
+      "request_latency_ms": 35.3261
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 29,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.6377,
+      "request_latency_ms": 35.2191
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "run_number": 30,
+      "record_count": 200,
+      "sql_statements": 201,
+      "database_latency_ms": 30.7461,
+      "request_latency_ms": 34.9446
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 1,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 1.9332,
+      "request_latency_ms": 5.3879
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 2,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.531,
+      "request_latency_ms": 4.085
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 3,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.5241,
+      "request_latency_ms": 3.6617
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 4,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4238,
+      "request_latency_ms": 3.3568
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 5,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.5528,
+      "request_latency_ms": 3.3837
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 6,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4633,
+      "request_latency_ms": 2.9339
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 7,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4942,
+      "request_latency_ms": 3.9242
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 8,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4129,
+      "request_latency_ms": 3.558
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 9,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.5588,
+      "request_latency_ms": 3.1226
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 10,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4518,
+      "request_latency_ms": 3.2078
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 11,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.5204,
+      "request_latency_ms": 3.3026
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 12,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.433,
+      "request_latency_ms": 3.2839
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 13,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4183,
+      "request_latency_ms": 3.054
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 14,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4415,
+      "request_latency_ms": 2.971
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 15,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.467,
+      "request_latency_ms": 23.8488
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 16,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.624,
+      "request_latency_ms": 6.4079
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 17,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4755,
+      "request_latency_ms": 3.897
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 18,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.5067,
+      "request_latency_ms": 4.004
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 19,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.594,
+      "request_latency_ms": 4.0488
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 20,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.5689,
+      "request_latency_ms": 3.8198
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 21,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.6651,
+      "request_latency_ms": 3.6462
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 22,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.5014,
+      "request_latency_ms": 4.1999
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 23,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4737,
+      "request_latency_ms": 4.3388
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 24,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4876,
+      "request_latency_ms": 3.1118
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 25,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.472,
+      "request_latency_ms": 3.3995
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 26,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4867,
+      "request_latency_ms": 3.2414
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 27,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.3935,
+      "request_latency_ms": 3.32
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 28,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.897,
+      "request_latency_ms": 3.8675
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 29,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4355,
+      "request_latency_ms": 3.32
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "run_number": 30,
+      "record_count": 10,
+      "sql_statements": 1,
+      "database_latency_ms": 0.4724,
+      "request_latency_ms": 3.4737
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 1,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9436,
+      "request_latency_ms": 3.6499
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 2,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.0211,
+      "request_latency_ms": 4.071
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 3,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9221,
+      "request_latency_ms": 4.0966
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 4,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.959,
+      "request_latency_ms": 3.9463
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 5,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9575,
+      "request_latency_ms": 4.3346
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 6,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9987,
+      "request_latency_ms": 4.0145
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 7,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9136,
+      "request_latency_ms": 3.8783
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 8,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9654,
+      "request_latency_ms": 4.0782
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 9,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.8705,
+      "request_latency_ms": 3.6891
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 10,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9108,
+      "request_latency_ms": 3.9481
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 11,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.0671,
+      "request_latency_ms": 4.2433
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 12,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9356,
+      "request_latency_ms": 3.9346
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 13,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.8793,
+      "request_latency_ms": 3.5152
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 14,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.8985,
+      "request_latency_ms": 3.9381
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 15,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.2336,
+      "request_latency_ms": 4.3237
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 16,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9398,
+      "request_latency_ms": 3.8796
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 17,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.8665,
+      "request_latency_ms": 4.1866
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 18,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9101,
+      "request_latency_ms": 3.8683
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 19,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.5293,
+      "request_latency_ms": 5.1111
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 20,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.8949,
+      "request_latency_ms": 3.8726
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 21,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9772,
+      "request_latency_ms": 3.9257
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 22,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 0.9514,
+      "request_latency_ms": 3.9859
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 23,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.3649,
+      "request_latency_ms": 4.3945
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 24,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.1554,
+      "request_latency_ms": 4.6622
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 25,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.248,
+      "request_latency_ms": 4.4259
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 26,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.2588,
+      "request_latency_ms": 4.758
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 27,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.2428,
+      "request_latency_ms": 5.3089
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 28,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.2002,
+      "request_latency_ms": 4.4745
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 29,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.3976,
+      "request_latency_ms": 4.9043
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "run_number": 30,
+      "record_count": 50,
+      "sql_statements": 1,
+      "database_latency_ms": 1.5762,
+      "request_latency_ms": 4.861
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 1,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.6065,
+      "request_latency_ms": 8.1399
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 2,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.75,
+      "request_latency_ms": 8.4742
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 3,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.7065,
+      "request_latency_ms": 8.7438
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 4,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.8723,
+      "request_latency_ms": 8.6054
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 5,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.3975,
+      "request_latency_ms": 8.5776
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 6,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.6277,
+      "request_latency_ms": 8.2278
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 7,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.0564,
+      "request_latency_ms": 7.6156
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 8,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.9657,
+      "request_latency_ms": 8.6615
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 9,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.5868,
+      "request_latency_ms": 8.1464
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 10,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.9095,
+      "request_latency_ms": 8.2722
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 11,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.3447,
+      "request_latency_ms": 8.2581
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 12,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 4.2739,
+      "request_latency_ms": 8.8159
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 13,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.313,
+      "request_latency_ms": 7.8708
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 14,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 16.0487,
+      "request_latency_ms": 20.6558
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 15,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 2.9844,
+      "request_latency_ms": 7.8394
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 16,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.2897,
+      "request_latency_ms": 7.401
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 17,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.0768,
+      "request_latency_ms": 7.643
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 18,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 2.8769,
+      "request_latency_ms": 7.0783
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 19,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 4.0013,
+      "request_latency_ms": 8.3208
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 20,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.1258,
+      "request_latency_ms": 7.8001
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 21,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.9781,
+      "request_latency_ms": 9.52
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 22,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.4851,
+      "request_latency_ms": 8.2916
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 23,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.227,
+      "request_latency_ms": 8.0269
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 24,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.5555,
+      "request_latency_ms": 8.9543
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 25,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.2184,
+      "request_latency_ms": 8.6547
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 26,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.8302,
+      "request_latency_ms": 8.6875
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 27,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.2803,
+      "request_latency_ms": 8.5019
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 28,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.3204,
+      "request_latency_ms": 7.6845
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 29,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.694,
+      "request_latency_ms": 8.9
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "run_number": 30,
+      "record_count": 200,
+      "sql_statements": 1,
+      "database_latency_ms": 3.4997,
+      "request_latency_ms": 8.8032
+    }
+  ]
+}

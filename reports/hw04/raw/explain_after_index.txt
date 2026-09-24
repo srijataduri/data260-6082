@@ -1,0 +1,2 @@
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	incidents	NULL	ref	idx_incidents_category	idx_incidents_category	202	const	1249	100.00	NULL

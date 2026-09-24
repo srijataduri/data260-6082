@@ -1,0 +1,102 @@
+{
+  "seed": 6082,
+  "total_requests": 180,
+  "summaries": [
+    {
+      "version": "n_plus_one",
+      "page_size": 10,
+      "request_count": 30,
+      "sql_statements_per_request": 11,
+      "request_latency_ms": {
+        "p50": 7.3546,
+        "p95": 8.4469,
+        "p99": 10.9153
+      },
+      "database_latency_ms": {
+        "p50": 3.3225,
+        "p95": 4.0323,
+        "p99": 4.9531
+      }
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 50,
+      "request_count": 30,
+      "sql_statements_per_request": 51,
+      "request_latency_ms": {
+        "p50": 13.4162,
+        "p95": 17.3865,
+        "p99": 18.6032
+      },
+      "database_latency_ms": {
+        "p50": 9.879,
+        "p95": 13.0826,
+        "p99": 14.0446
+      }
+    },
+    {
+      "version": "n_plus_one",
+      "page_size": 200,
+      "request_count": 30,
+      "sql_statements_per_request": 201,
+      "request_latency_ms": {
+        "p50": 35.2131,
+        "p95": 47.2918,
+        "p99": 62.5453
+      },
+      "database_latency_ms": {
+        "p50": 30.684,
+        "p95": 42.3055,
+        "p99": 57.9173
+      }
+    },
+    {
+      "version": "optimized",
+      "page_size": 10,
+      "request_count": 30,
+      "sql_statements_per_request": 1,
+      "request_latency_ms": {
+        "p50": 3.5158,
+        "p95": 5.9489,
+        "p99": 18.7909
+      },
+      "database_latency_ms": {
+        "p50": 0.4871,
+        "p95": 0.7926,
+        "p99": 1.6327
+      }
+    },
+    {
+      "version": "optimized",
+      "page_size": 50,
+      "request_count": 30,
+      "sql_statements_per_request": 1,
+      "request_latency_ms": {
+        "p50": 4.0746,
+        "p95": 5.018,
+        "p99": 5.2515
+      },
+      "database_latency_ms": {
+        "p50": 0.9622,
+        "p95": 1.47,
+        "p99": 1.5626
+      }
+    },
+    {
+      "version": "optimized",
+      "page_size": 200,
+      "request_count": 30,
+      "sql_statements_per_request": 1,
+      "request_latency_ms": {
+        "p50": 8.3062,
+        "p95": 9.2654,
+        "p99": 17.4264
+      },
+      "database_latency_ms": {
+        "p50": 3.5276,
+        "p95": 4.1512,
+        "p99": 12.634
+      }
+    }
+  ]
+}

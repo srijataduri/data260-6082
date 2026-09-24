@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 from typing import Optional
 
-from sqlalchemy import DateTime, ForeignKey, String, Text, func
+from sqlalchemy import DateTime, ForeignKey, Index, String, Text, func
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from hw4_backend.database import Base
@@ -77,6 +77,9 @@ class Incident(Base):
     """Primary municipal-transit incident entity."""
 
     __tablename__ = "incidents"
+    __table_args__ = (
+        Index("idx_incidents_category", "category"),
+    )
 
     id: Mapped[int] = mapped_column(
         primary_key=True,
