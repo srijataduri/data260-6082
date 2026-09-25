@@ -1,0 +1,54 @@
+{
+  "assignment": "DATA 260 HW4",
+  "sid4": 6082,
+  "port_base": 8682,
+  "prefix": "s6082",
+  "seed": 6082,
+  "verify_seed": 266082,
+  "timestamp_utc": "2026-09-25T01:37:39.862410+00:00",
+  "all_passed": true,
+  "passed_checks": 8,
+  "total_checks": 8,
+  "checks": [
+    {
+      "name": "python_compilation",
+      "passed": true,
+      "details": "16 Python files compiled"
+    },
+    {
+      "name": "required_routes",
+      "passed": true,
+      "details": "All authentication, CRUD, and benchmark routes exist"
+    },
+    {
+      "name": "mysql_database",
+      "passed": true,
+      "details": "users=1, incidents=5000, notes=200, category_index=True"
+    },
+    {
+      "name": "n_plus_one_benchmark",
+      "passed": true,
+      "details": "measurements=180, configurations=6, SQL counts={('n_plus_one', 10): 11, ('n_plus_one', 50): 51, ('n_plus_one', 200): 201, ('optimized', 10): 1, ('optimized', 50): 1, ('optimized', 200): 1}"
+    },
+    {
+      "name": "index_experiment",
+      "passed": true,
+      "details": "Before used ALL; after used idx_incidents_category with ref"
+    },
+    {
+      "name": "rag_corpus_and_questions",
+      "passed": true,
+      "details": "corpus_files=5, questions=6, types=['comparative', 'direct_factual', 'multi_document', 'numerical', 'procedural', 'unanswerable']"
+    },
+    {
+      "name": "rag_evaluation",
+      "passed": true,
+      "details": "records=30, variants=['A_no_rag', 'B_basic_rag', 'C_engineered_rag'], top_k=['1', '3', '5'], refusal_records=3"
+    },
+    {
+      "name": "supporting_files",
+      "passed": true,
+      "details": "All supporting files exist"
+    }
+  ]
+}
