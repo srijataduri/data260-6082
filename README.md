@@ -206,3 +206,66 @@ reports/hw03/reproducible_run_instructions.md
                                      Reproduction instructions
 reports/hw03/verification.json       Homework 3 verification results
 
+```
+
+# Homework 4
+
+Homework 4 extends the municipal transit incident application with protected relational CRUD operations, database performance experiments, and generated-answer RAG evaluation.
+
+## Homework 4 Components
+
+* React interface for authenticated incident management
+* FastAPI and SQLAlchemy integration with MySQL
+* Protected create, read, update, and delete operations
+* Deterministic database containing 5,000 incidents and 200 incident notes
+* N+1 query comparison at page sizes 10, 50, and 200
+* Optimized loading using one SQL statement per request
+* Category-index experiment using MySQL `EXPLAIN`
+* Five-document municipal-transit RAG corpus
+* No-RAG, basic-RAG, and engineered-RAG variants
+* Six evaluation question types, including an unanswerable question
+* Engineered-RAG `top_k` comparison using values 1, 3, and 5
+* Answer accuracy, grounded rate, refusal accuracy, latency, token usage, and source-recall measurements
+* Automated verification covering eight implementation areas
+
+## Homework 4 Repository Layout
+
+```text
+code/hw4_backend/                    Authentication, CRUD, database, and benchmark code
+code/verify_hw04.py                  Homework 4 verification script
+frontend/                            React incident-management interface
+reports/hw04/corpus/                 Municipal-transit RAG documents
+reports/hw04/raw/                    Machine-readable experiment results
+reports/hw04/screenshots/            Application and experiment evidence
+reports/hw04/report.pdf              Homework 4 final report
+reports/hw04/METRICS.md              Experiment metrics and analysis
+reports/hw04/RUN_LOG.txt             Commands and recorded results
+reports/hw04/AI_USE.md               AI-use disclosure
+reports/hw04/questions.yaml          Committed evaluation questions
+reports/hw04/reproducible_run_instructions.md
+                                     Reproduction instructions
+reports/hw04/verification.json       Homework 4 verification results
+```
+
+## Homework 4 Results
+
+* Database seed: 5,000 incidents and 200 incident notes
+* N+1 SQL statements: 11, 51, and 201 for page sizes 10, 50, and 200
+* Optimized SQL statements: 1 for every tested page size
+* Benchmark measurements: 180
+* Index access type improved from `ALL` to `ref`
+* Estimated examined rows decreased from 4,996 to 1,249
+* RAG evaluation records: 30
+* Engineered-RAG refusal accuracy at `top_k = 3`: 100%
+* Automated verification: 8/8 checks passed
+
+## Verify Homework 4
+
+```bash
+PYTHONPATH=.:code python code/verify_hw04.py
+npm --prefix frontend run lint
+npm --prefix frontend run build
+git diff --check
+```
+
+The final Homework 4 report is available at [`reports/hw04/report.pdf`](reports/hw04/report.pdf).
