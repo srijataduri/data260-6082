@@ -205,6 +205,7 @@ reports/hw03/SOURCES.md              Corpus source information
 reports/hw03/reproducible_run_instructions.md
                                      Reproduction instructions
 reports/hw03/verification.json       Homework 3 verification results
+```
 
 # Homework 4
 
