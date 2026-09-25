@@ -1,0 +1,187 @@
+======================================================================
+ANSWERABLE QUESTION
+======================================================================
+Question: When is a service delay classified as a major delay?
+top_k: 3
+Retrieval latency: 203.9671 ms
+
+Rank 1 | source=01_service_delay_policy.md | score=0.596904 | characters=1101
+# Municipal Transit Service Delay Policy
+
+A service delay is recorded when a scheduled transit vehicle
+reaches a timing point at least 10 minutes later than its
+published schedule. Dispatchers classify delays from 10 through
+19 minutes as moderate delays. Delays of 20 minutes or longer
+are classified as major delays.
+
+For a moderate delay, the dispatcher records the route number,
+direction, location, estimated delay, and suspected cause in the
+incident system. The dispatcher then monitors the route until
+normal service resumes.
+
+For a major delay, the dispatcher must notify the operations
+supervisor within 5 minutes of confirming the delay. A passenger
+alert must be published within 10 minutes of confirmation. The
+alert should identify the affected route, direction, approximate
+duration, and available transfer options.
+
+When service returns to normal, the dispatcher records the
+restoration time and closes the incident. Road construction,
+traffic congestion, vehicle problems, and emergency activity
+should be recorded as separate causes rather than combined into
+one general description.
+
+Rank 2 | source=05_passenger_communication_guide.md | score=0.389695 | characters=1194
+# Passenger Communication Guide
+
+Transit messages should be brief, specific, and written in plain
+language. A message should state the affected route, direction,
+location, expected duration, and recommended passenger action.
+
+For a major service delay, the initial passenger alert must be
+published within 10 minutes after confirmation. Updates should
+be issued every 15 minutes while the disruption continues. A
+final message should be published when normal service resumes.
+
+Employees must not publish passenger names, medical details,
+personal telephone numbers, or unconfirmed causes. Collision and
+safety messages may describe service impacts but must not
+identify injured passengers.
+
+When a replacement vehicle is arranged after a breakdown, the
+passenger message should state the expected replacement arrival
+time and a safe waiting location. If no reliable estimate is
+available, the message must say that the arrival time is still
+being determined instead of inventing an estimate.
+
+Messages should provide an alternate route or transfer option
+whenever one is available. Accessibility impacts, including
+elevator outages or unavailable accessible vehicles, must be
+stated explicitly.
+
+Rank 3 | source=02_vehicle_breakdown_protocol.md | score=0.276792 | characters=1070
+# Transit Vehicle Breakdown Protocol
+
+When a transit vehicle cannot safely continue service, the
+operator must stop in a secure location, activate hazard lights,
+and contact dispatch. The operator reports the vehicle number,
+route number, location, passenger count, and visible symptoms.
+
+Dispatch assigns a maintenance response and creates a Vehicle
+Breakdown incident. If passengers are present, dispatch should
+arrange a replacement vehicle. The target arrival time for a
+replacement vehicle is 25 minutes after the breakdown is
+confirmed.
+
+Passengers should remain on the disabled vehicle only when the
+location is safe and the operator determines that remaining
+onboard presents less risk than unloading. Passengers must not
+stand in an active traffic lane.
+
+A maintenance employee records the suspected mechanical system,
+arrival time, and disposition of the vehicle. A vehicle that
+cannot return to service must be transported to the maintenance
+facility. Dispatch closes the incident only after passenger
+transfer is complete and the disabled vehicle is secured.
+
+A_no_rag:
+A service delay is typically classified as **major** if it exceeds **15 minutes** for a single vehicle or route, according to many transit authorities. However, definitions may vary by agency, with some using thresholds like 30 minutes or considering broader impacts (e.g., widespread service disruptions). Always check local transit guidelines for precise criteria.
+tokens=442 latency_ms=54998.32
+
+B_basic_rag:
+A service delay is classified as a **major delay** when it lasts **20 minutes or longer**. According to the **Municipal Transit Service Delay Policy** (Source 01_service_delay_policy.md), delays of 20 minutes or more are explicitly categorized as major delays, requiring additional protocols such as notifying the operations supervisor and publishing passenger alerts within specific timeframes.
+tokens=1073 latency_ms=26200.98
+
+C_engineered_rag:
+A service delay is classified as a major delay when it is 20 minutes or longer [01_service_delay_policy.md].
+tokens=1068 latency_ms=21400.84
+
+======================================================================
+UNANSWERABLE QUESTION
+======================================================================
+Question: What is the exact dollar amount of the automatic passenger refund for a delayed route?
+top_k: 3
+Retrieval latency: 423.3581 ms
+
+Rank 1 | source=01_service_delay_policy.md | score=0.441939 | characters=1101
+# Municipal Transit Service Delay Policy
+
+A service delay is recorded when a scheduled transit vehicle
+reaches a timing point at least 10 minutes later than its
+published schedule. Dispatchers classify delays from 10 through
+19 minutes as moderate delays. Delays of 20 minutes or longer
+are classified as major delays.
+
+For a moderate delay, the dispatcher records the route number,
+direction, location, estimated delay, and suspected cause in the
+incident system. The dispatcher then monitors the route until
+normal service resumes.
+
+For a major delay, the dispatcher must notify the operations
+supervisor within 5 minutes of confirming the delay. A passenger
+alert must be published within 10 minutes of confirmation. The
+alert should identify the affected route, direction, approximate
+duration, and available transfer options.
+
+When service returns to normal, the dispatcher records the
+restoration time and closes the incident. Road construction,
+traffic congestion, vehicle problems, and emergency activity
+should be recorded as separate causes rather than combined into
+one general description.
+
+Rank 2 | source=05_passenger_communication_guide.md | score=0.339907 | characters=1194
+# Passenger Communication Guide
+
+Transit messages should be brief, specific, and written in plain
+language. A message should state the affected route, direction,
+location, expected duration, and recommended passenger action.
+
+For a major service delay, the initial passenger alert must be
+published within 10 minutes after confirmation. Updates should
+be issued every 15 minutes while the disruption continues. A
+final message should be published when normal service resumes.
+
+Employees must not publish passenger names, medical details,
+personal telephone numbers, or unconfirmed causes. Collision and
+safety messages may describe service impacts but must not
+identify injured passengers.
+
+When a replacement vehicle is arranged after a breakdown, the
+passenger message should state the expected replacement arrival
+time and a safe waiting location. If no reliable estimate is
+available, the message must say that the arrival time is still
+being determined instead of inventing an estimate.
+
+Messages should provide an alternate route or transfer option
+whenever one is available. Accessibility impacts, including
+elevator outages or unavailable accessible vehicles, must be
+stated explicitly.
+
+Rank 3 | source=02_vehicle_breakdown_protocol.md | score=0.221600 | characters=1070
+# Transit Vehicle Breakdown Protocol
+
+When a transit vehicle cannot safely continue service, the
+operator must stop in a secure location, activate hazard lights,
+and contact dispatch. The operator reports the vehicle number,
+route number, location, passenger count, and visible symptoms.
+
+Dispatch assigns a maintenance response and creates a Vehicle
+Breakdown incident. If passengers are present, dispatch should
+arrange a replacement vehicle. The target arrival time for a
+replacement vehicle is 25 minutes after the breakdown is
+confirmed.
+
+Passengers should remain on the disabled vehicle only when the
+location is safe and the operator determines that remaining
+onboard presents less risk than unloading. Passengers must not
+stand in an active traffic lane.
+
+A maintenance employee records the suspected mechanical system,
+arrival time, and disposition of the vehicle. A vehicle that
+cannot return to service must be transported to the maintenance
+facility. Dispatch closes the incident only after passenger
+transfer is complete and the disabled vehicle is secured.
+
+C_engineered_rag:
+I cannot answer this question from the provided documents.
+supported: False

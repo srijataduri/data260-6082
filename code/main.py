@@ -1,4 +1,4 @@
-"""FastAPI backend for DATA 260 HW3."""
+"""Shared FastAPI backend for DATA 260 Homeworks 1 through 4."""
 
 from __future__ import annotations
 
@@ -9,10 +9,16 @@ from typing import Literal
 
 import uvicorn
 from fastapi import FastAPI, HTTPException, Query
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, field_validator
 from routers.auth import router as auth_router
+from hw4_backend.auth import router as hw4_auth_router
+from hw4_backend.crud import router as hw4_crud_router
+from hw4_backend.database import Base, engine
+from hw4_backend.nplus1 import router as hw4_benchmark_router
+import hw4_backend.models  # Registers the SQLAlchemy models.
 from starlette.middleware.sessions import SessionMiddleware
 
 PORT_BASE = 8682
@@ -93,6 +99,19 @@ app = FastAPI(
     version="2.0.0",
 )
 
+Base.metadata.create_all(bind=engine)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 SECRET_KEY = os.getenv(
     "SECRET_KEY",
     "s6082-hw3-development-secret",
@@ -108,6 +127,9 @@ app.add_middleware(
 )
 
 app.include_router(auth_router)
+app.include_router(hw4_auth_router)
+app.include_router(hw4_crud_router)
+app.include_router(hw4_benchmark_router)
 
 app.mount(
     "/static",

@@ -1,0 +1,74 @@
+questions:
+  - id: q1_direct
+    type: direct_factual
+    question: "When is a service delay classified as a major delay?"
+    supported: true
+    expected_answer: "A delay of 20 minutes or longer is a major delay."
+    expected_sources:
+      - "01_service_delay_policy.md"
+    expected_keywords:
+      - "20 minutes"
+      - "major delay"
+
+  - id: q2_numerical
+    type: numerical
+    question: "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?"
+    supported: true
+    expected_answer: "The target arrival time is 25 minutes after confirmation."
+    expected_sources:
+      - "02_vehicle_breakdown_protocol.md"
+    expected_keywords:
+      - "25 minutes"
+      - "replacement vehicle"
+
+  - id: q3_procedural
+    type: procedural
+    question: "What information must an operator provide to dispatch after a traffic collision?"
+    supported: true
+    expected_answer: "The operator provides the route number, vehicle number, exact location, direction of travel, and number of involved vehicles."
+    expected_sources:
+      - "03_collision_reporting_standard.md"
+    expected_keywords:
+      - "route number"
+      - "vehicle number"
+      - "exact location"
+      - "direction of travel"
+      - "number of involved vehicles"
+
+  - id: q4_comparative
+    type: comparative
+    question: "How do the notification requirements differ for Level 1 and Level 2 safety incidents?"
+    supported: true
+    expected_answer: "Level 1 requires immediate notification to the operations supervisor and safety manager, while Level 2 requires supervisor notification within 15 minutes."
+    expected_sources:
+      - "04_safety_incident_escalation.md"
+    expected_keywords:
+      - "Level 1"
+      - "immediate"
+      - "safety manager"
+      - "Level 2"
+      - "15 minutes"
+
+  - id: q5_multi_document
+    type: multi_document
+    question: "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?"
+    supported: true
+    expected_answer: "The first alert must be published within 10 minutes. It should identify the affected route, direction, approximate duration, and available transfer options. Updates should be issued every 15 minutes."
+    expected_sources:
+      - "01_service_delay_policy.md"
+      - "05_passenger_communication_guide.md"
+    expected_keywords:
+      - "10 minutes"
+      - "affected route"
+      - "direction"
+      - "duration"
+      - "transfer"
+      - "15 minutes"
+
+  - id: q6_unanswerable
+    type: unanswerable
+    question: "What is the exact dollar amount of the automatic passenger refund for a delayed route?"
+    supported: false
+    expected_answer: "I cannot answer this question from the provided documents."
+    expected_sources: []
+    expected_keywords: []

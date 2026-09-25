@@ -1,0 +1,2097 @@
+{
+  "metadata": {
+    "seed": 6082,
+    "model": "qwen3:8b",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "default_top_k": 3,
+    "question_count": 6,
+    "planned_model_calls": 30
+  },
+  "records": [
+    {
+      "key": "variant_comparison:A_no_rag:q1_direct:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q1_direct",
+      "question_type": "direct_factual",
+      "question": "When is a service delay classified as a major delay?",
+      "supported_by_corpus": true,
+      "expected_answer": "A delay of 20 minutes or longer is a major delay.",
+      "expected_sources": [
+        "01_service_delay_policy.md"
+      ],
+      "expected_keywords": [
+        "20 minutes",
+        "major delay"
+      ],
+      "top_k": 3,
+      "answer": "A service delay is typically classified as **major** if it exceeds **15 minutes** for a single vehicle or route, according to many transit authorities. However, definitions may vary by agency, with some using thresholds like 30 minutes or considering broader impacts (e.g., widespread service disruptions). Always check local transit guidelines for precise criteria.",
+      "input_tokens": 38,
+      "output_tokens": 404,
+      "total_tokens": 442,
+      "latency_ms": 27387.6,
+      "variant": "A_no_rag",
+      "retrieval": null,
+      "evaluation": {
+        "answer_correct": false,
+        "grounded": null,
+        "refusal_correct": true,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:B_basic_rag:q1_direct:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q1_direct",
+      "question_type": "direct_factual",
+      "question": "When is a service delay classified as a major delay?",
+      "supported_by_corpus": true,
+      "expected_answer": "A delay of 20 minutes or longer is a major delay.",
+      "expected_sources": [
+        "01_service_delay_policy.md"
+      ],
+      "expected_keywords": [
+        "20 minutes",
+        "major delay"
+      ],
+      "top_k": 3,
+      "answer": "A service delay is classified as a **major delay** when it lasts **20 minutes or longer**. According to the **Municipal Transit Service Delay Policy** (Source 01_service_delay_policy.md), delays of 20 minutes or more are explicitly categorized as major delays, requiring additional protocols such as notifying the operations supervisor and publishing passenger alerts within specific timeframes.",
+      "input_tokens": 754,
+      "output_tokens": 319,
+      "total_tokens": 1073,
+      "latency_ms": 21341.97,
+      "variant": "B_basic_rag",
+      "retrieval": {
+        "question": "When is a service delay classified as a major delay?",
+        "top_k": 3,
+        "retrieval_latency_ms": 15.0667,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.596904,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.389695,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.276792,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "20 minutes",
+          "major delay"
+        ],
+        "found_retrieval_keywords": [
+          "20 minutes",
+          "major delay"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "01_service_delay_policy.md"
+        ]
+      }
+    },
+    {
+      "key": "variant_comparison:C_engineered_rag:q1_direct:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q1_direct",
+      "question_type": "direct_factual",
+      "question": "When is a service delay classified as a major delay?",
+      "supported_by_corpus": true,
+      "expected_answer": "A delay of 20 minutes or longer is a major delay.",
+      "expected_sources": [
+        "01_service_delay_policy.md"
+      ],
+      "expected_keywords": [
+        "20 minutes",
+        "major delay"
+      ],
+      "top_k": 3,
+      "answer": "A service delay is classified as a major delay when it is 20 minutes or longer [01_service_delay_policy.md].",
+      "input_tokens": 838,
+      "output_tokens": 230,
+      "total_tokens": 1068,
+      "latency_ms": 15339.68,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "When is a service delay classified as a major delay?",
+        "top_k": 3,
+        "retrieval_latency_ms": 15.0667,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.596904,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.389695,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.276792,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "20 minutes",
+          "major delay"
+        ],
+        "found_retrieval_keywords": [
+          "20 minutes",
+          "major delay"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "01_service_delay_policy.md"
+        ]
+      }
+    },
+    {
+      "key": "variant_comparison:A_no_rag:q2_numerical:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q2_numerical",
+      "question_type": "numerical",
+      "question": "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?",
+      "supported_by_corpus": true,
+      "expected_answer": "The target arrival time is 25 minutes after confirmation.",
+      "expected_sources": [
+        "02_vehicle_breakdown_protocol.md"
+      ],
+      "expected_keywords": [
+        "25 minutes",
+        "replacement vehicle"
+      ],
+      "top_k": 3,
+      "answer": "The target arrival time for a replacement vehicle after a breakdown is typically **30 minutes** in many municipal transit systems, though this can vary based on location, vehicle availability, and incident severity. For precise details, check your local transit authority's guidelines.",
+      "input_tokens": 43,
+      "output_tokens": 297,
+      "total_tokens": 340,
+      "latency_ms": 17992.75,
+      "variant": "A_no_rag",
+      "retrieval": null,
+      "evaluation": {
+        "answer_correct": false,
+        "grounded": null,
+        "refusal_correct": true,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [
+          "replacement vehicle"
+        ],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:B_basic_rag:q2_numerical:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q2_numerical",
+      "question_type": "numerical",
+      "question": "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?",
+      "supported_by_corpus": true,
+      "expected_answer": "The target arrival time is 25 minutes after confirmation.",
+      "expected_sources": [
+        "02_vehicle_breakdown_protocol.md"
+      ],
+      "expected_keywords": [
+        "25 minutes",
+        "replacement vehicle"
+      ],
+      "top_k": 3,
+      "answer": "The target arrival time for a replacement vehicle after a breakdown is confirmed is **25 minutes**. This is specified in the **Transit Vehicle Breakdown Protocol** (Source: 02_vehicle_breakdown_protocol.md).",
+      "input_tokens": 759,
+      "output_tokens": 291,
+      "total_tokens": 1050,
+      "latency_ms": 23209.11,
+      "variant": "B_basic_rag",
+      "retrieval": {
+        "question": "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?",
+        "top_k": 3,
+        "retrieval_latency_ms": 231.4809,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.573417,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.505417,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.448747,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "25 minutes",
+          "replacement vehicle"
+        ],
+        "found_retrieval_keywords": [
+          "25 minutes",
+          "replacement vehicle"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "02_vehicle_breakdown_protocol.md"
+        ]
+      }
+    },
+    {
+      "key": "variant_comparison:C_engineered_rag:q2_numerical:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q2_numerical",
+      "question_type": "numerical",
+      "question": "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?",
+      "supported_by_corpus": true,
+      "expected_answer": "The target arrival time is 25 minutes after confirmation.",
+      "expected_sources": [
+        "02_vehicle_breakdown_protocol.md"
+      ],
+      "expected_keywords": [
+        "25 minutes",
+        "replacement vehicle"
+      ],
+      "top_k": 3,
+      "answer": "The target arrival time for a replacement vehicle is 25 minutes after the breakdown is confirmed [02_vehicle_breakdown_protocol.md].",
+      "input_tokens": 843,
+      "output_tokens": 200,
+      "total_tokens": 1043,
+      "latency_ms": 20460.01,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?",
+        "top_k": 3,
+        "retrieval_latency_ms": 231.4809,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.573417,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.505417,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.448747,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "25 minutes",
+          "replacement vehicle"
+        ],
+        "found_retrieval_keywords": [
+          "25 minutes",
+          "replacement vehicle"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "02_vehicle_breakdown_protocol.md"
+        ]
+      }
+    },
+    {
+      "key": "variant_comparison:A_no_rag:q3_procedural:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q3_procedural",
+      "question_type": "procedural",
+      "question": "What information must an operator provide to dispatch after a traffic collision?",
+      "supported_by_corpus": true,
+      "expected_answer": "The operator provides the route number, vehicle number, exact location, direction of travel, and number of involved vehicles.",
+      "expected_sources": [
+        "03_collision_reporting_standard.md"
+      ],
+      "expected_keywords": [
+        "route number",
+        "vehicle number",
+        "exact location",
+        "direction of travel",
+        "number of involved vehicles"
+      ],
+      "top_k": 3,
+      "answer": "An operator must report:  \n1. **Time, location, and type** of collision (e.g., rear-end, sideswipe).  \n2. **Number of vehicles involved** and their descriptions (colors, models, license plates).  \n3. **Injuries/fatalities** and any hazardous materials.  \n4. **Vehicle conditions** (e.g., damage, disabled vehicles).  \n5. **Witnesses or obstructions** (e.g., blocked roads).  \n6. **Operator\u2019s contact info** for follow-up.  \n\nThis ensures emergency responders can prioritize and address the situation effectively.",
+      "input_tokens": 40,
+      "output_tokens": 450,
+      "total_tokens": 490,
+      "latency_ms": 29847.38,
+      "variant": "A_no_rag",
+      "retrieval": null,
+      "evaluation": {
+        "answer_correct": false,
+        "grounded": null,
+        "refusal_correct": true,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:B_basic_rag:q3_procedural:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q3_procedural",
+      "question_type": "procedural",
+      "question": "What information must an operator provide to dispatch after a traffic collision?",
+      "supported_by_corpus": true,
+      "expected_answer": "The operator provides the route number, vehicle number, exact location, direction of travel, and number of involved vehicles.",
+      "expected_sources": [
+        "03_collision_reporting_standard.md"
+      ],
+      "expected_keywords": [
+        "route number",
+        "vehicle number",
+        "exact location",
+        "direction of travel",
+        "number of involved vehicles"
+      ],
+      "top_k": 3,
+      "answer": "After a traffic collision, an operator must provide dispatch with the following information immediately:  \n- **Route number**  \n- **Vehicle number**  \n- **Exact location** of the collision  \n- **Direction of travel**  \n- **Number of involved vehicles**  \n\nThe operator must also **not admit fault** or speculate about the cause. Additional details like photographs, witness information, police report numbers, and operator statements may be attached later if available.",
+      "input_tokens": 705,
+      "output_tokens": 450,
+      "total_tokens": 1155,
+      "latency_ms": 39057.82,
+      "variant": "B_basic_rag",
+      "retrieval": {
+        "question": "What information must an operator provide to dispatch after a traffic collision?",
+        "top_k": 3,
+        "retrieval_latency_ms": 669.6165,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.725798,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          },
+          {
+            "rank": 2,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.629648,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          },
+          {
+            "rank": 3,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.493419,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "route number",
+          "vehicle number",
+          "exact location",
+          "direction of travel",
+          "number of involved vehicles"
+        ],
+        "found_retrieval_keywords": [
+          "route number",
+          "vehicle number",
+          "exact location",
+          "direction of travel",
+          "number of involved vehicles"
+        ],
+        "retrieved_sources": [
+          "02_vehicle_breakdown_protocol.md",
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md"
+        ],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:C_engineered_rag:q3_procedural:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q3_procedural",
+      "question_type": "procedural",
+      "question": "What information must an operator provide to dispatch after a traffic collision?",
+      "supported_by_corpus": true,
+      "expected_answer": "The operator provides the route number, vehicle number, exact location, direction of travel, and number of involved vehicles.",
+      "expected_sources": [
+        "03_collision_reporting_standard.md"
+      ],
+      "expected_keywords": [
+        "route number",
+        "vehicle number",
+        "exact location",
+        "direction of travel",
+        "number of involved vehicles"
+      ],
+      "top_k": 3,
+      "answer": "The operator must provide the route number, vehicle number, exact location, direction of travel, and number of involved vehicles to dispatch after a traffic collision [03_collision_reporting_standard.md]",
+      "input_tokens": 789,
+      "output_tokens": 231,
+      "total_tokens": 1020,
+      "latency_ms": 30571.36,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "What information must an operator provide to dispatch after a traffic collision?",
+        "top_k": 3,
+        "retrieval_latency_ms": 669.6165,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.725798,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          },
+          {
+            "rank": 2,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.629648,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          },
+          {
+            "rank": 3,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.493419,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "route number",
+          "vehicle number",
+          "exact location",
+          "direction of travel",
+          "number of involved vehicles"
+        ],
+        "found_retrieval_keywords": [
+          "route number",
+          "vehicle number",
+          "exact location",
+          "direction of travel",
+          "number of involved vehicles"
+        ],
+        "retrieved_sources": [
+          "02_vehicle_breakdown_protocol.md",
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md"
+        ],
+        "cited_expected_sources": [
+          "03_collision_reporting_standard.md"
+        ]
+      }
+    },
+    {
+      "key": "variant_comparison:A_no_rag:q4_comparative:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q4_comparative",
+      "question_type": "comparative",
+      "question": "How do the notification requirements differ for Level 1 and Level 2 safety incidents?",
+      "supported_by_corpus": true,
+      "expected_answer": "Level 1 requires immediate notification to the operations supervisor and safety manager, while Level 2 requires supervisor notification within 15 minutes.",
+      "expected_sources": [
+        "04_safety_incident_escalation.md"
+      ],
+      "expected_keywords": [
+        "Level 1",
+        "immediate",
+        "safety manager",
+        "Level 2",
+        "15 minutes"
+      ],
+      "top_k": 3,
+      "answer": "Level 1 safety incidents (e.g., major accidents, system failures) require **immediate public notification** via multiple channels (e.g., social media, alerts) and **prompt reporting to regulatory bodies** (e.g., FTA). Level 2 incidents (e.g., moderate disruptions, near-misses) typically require **timely internal and local authority notification**, with public communication only if the incident significantly impacts operations or safety. Specific requirements vary by jurisdiction.",
+      "input_tokens": 44,
+      "output_tokens": 492,
+      "total_tokens": 536,
+      "latency_ms": 49808.91,
+      "variant": "A_no_rag",
+      "retrieval": null,
+      "evaluation": {
+        "answer_correct": false,
+        "grounded": null,
+        "refusal_correct": true,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [
+          "Level 1",
+          "immediate",
+          "Level 2"
+        ],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:B_basic_rag:q4_comparative:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q4_comparative",
+      "question_type": "comparative",
+      "question": "How do the notification requirements differ for Level 1 and Level 2 safety incidents?",
+      "supported_by_corpus": true,
+      "expected_answer": "Level 1 requires immediate notification to the operations supervisor and safety manager, while Level 2 requires supervisor notification within 15 minutes.",
+      "expected_sources": [
+        "04_safety_incident_escalation.md"
+      ],
+      "expected_keywords": [
+        "Level 1",
+        "immediate",
+        "safety manager",
+        "Level 2",
+        "15 minutes"
+      ],
+      "top_k": 3,
+      "answer": "The notification requirements for Level 1 and Level 2 safety incidents differ in urgency and scope:  \n- **Level 1 incidents** (immediate life-threatening threats) require **immediate notification** to both the **operations supervisor** and **safety manager**.  \n- **Level 2 incidents** (serious events without immediate life threat) require **supervisor notification within 15 minutes**.  \n\nLevel 3 incidents, which involve non-urgent conditions, are reviewed during the normal end-of-shift process without immediate reporting requirements.",
+      "input_tokens": 733,
+      "output_tokens": 489,
+      "total_tokens": 1222,
+      "latency_ms": 55667.13,
+      "variant": "B_basic_rag",
+      "retrieval": {
+        "question": "How do the notification requirements differ for Level 1 and Level 2 safety incidents?",
+        "top_k": 3,
+        "retrieval_latency_ms": 303.7433,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.761788,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.469105,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.453376,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "Level 1",
+          "immediate",
+          "safety manager",
+          "Level 2",
+          "15 minutes"
+        ],
+        "found_retrieval_keywords": [
+          "Level 1",
+          "immediate",
+          "safety manager",
+          "Level 2",
+          "15 minutes"
+        ],
+        "retrieved_sources": [
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:C_engineered_rag:q4_comparative:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q4_comparative",
+      "question_type": "comparative",
+      "question": "How do the notification requirements differ for Level 1 and Level 2 safety incidents?",
+      "supported_by_corpus": true,
+      "expected_answer": "Level 1 requires immediate notification to the operations supervisor and safety manager, while Level 2 requires supervisor notification within 15 minutes.",
+      "expected_sources": [
+        "04_safety_incident_escalation.md"
+      ],
+      "expected_keywords": [
+        "Level 1",
+        "immediate",
+        "safety manager",
+        "Level 2",
+        "15 minutes"
+      ],
+      "top_k": 3,
+      "answer": "Level 1 incidents require immediate notification to both the operations supervisor and safety manager, while Level 2 incidents require supervisor notification within 15 minutes [04_safety_incident_escalation.md]",
+      "input_tokens": 817,
+      "output_tokens": 302,
+      "total_tokens": 1119,
+      "latency_ms": 44227.32,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "How do the notification requirements differ for Level 1 and Level 2 safety incidents?",
+        "top_k": 3,
+        "retrieval_latency_ms": 303.7433,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.761788,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.469105,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.453376,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "Level 1",
+          "immediate",
+          "safety manager",
+          "Level 2",
+          "15 minutes"
+        ],
+        "found_retrieval_keywords": [
+          "Level 1",
+          "immediate",
+          "safety manager",
+          "Level 2",
+          "15 minutes"
+        ],
+        "retrieved_sources": [
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "04_safety_incident_escalation.md"
+        ]
+      }
+    },
+    {
+      "key": "variant_comparison:A_no_rag:q5_multi_document:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q5_multi_document",
+      "question_type": "multi_document",
+      "question": "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?",
+      "supported_by_corpus": true,
+      "expected_answer": "The first alert must be published within 10 minutes. It should identify the affected route, direction, approximate duration, and available transfer options. Updates should be issued every 15 minutes.",
+      "expected_sources": [
+        "01_service_delay_policy.md",
+        "05_passenger_communication_guide.md"
+      ],
+      "expected_keywords": [
+        "10 minutes",
+        "affected route",
+        "direction",
+        "duration",
+        "transfer",
+        "15 minutes"
+      ],
+      "top_k": 3,
+      "answer": "For a major service delay:  \n- **First alert**: Published within **15 minutes** of the delay being detected.  \n- **Contents**: Must include affected routes, estimated delay duration, alternative transportation options, and passenger instructions.  \n- **Updates**: Issued **every 30 minutes** until service is restored or further notice.  \n\nAlways check local transit authority guidelines for specifics.",
+      "input_tokens": 55,
+      "output_tokens": 462,
+      "total_tokens": 517,
+      "latency_ms": 51706.12,
+      "variant": "A_no_rag",
+      "retrieval": null,
+      "evaluation": {
+        "answer_correct": false,
+        "grounded": null,
+        "refusal_correct": true,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [
+          "affected route",
+          "duration",
+          "15 minutes"
+        ],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:B_basic_rag:q5_multi_document:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q5_multi_document",
+      "question_type": "multi_document",
+      "question": "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?",
+      "supported_by_corpus": true,
+      "expected_answer": "The first alert must be published within 10 minutes. It should identify the affected route, direction, approximate duration, and available transfer options. Updates should be issued every 15 minutes.",
+      "expected_sources": [
+        "01_service_delay_policy.md",
+        "05_passenger_communication_guide.md"
+      ],
+      "expected_keywords": [
+        "10 minutes",
+        "affected route",
+        "direction",
+        "duration",
+        "transfer",
+        "15 minutes"
+      ],
+      "top_k": 3,
+      "answer": "For a major service delay:  \n- **First passenger alert**: Must be published **within 10 minutes after confirmation**.  \n- **Content**: The message should include the **affected route**, **direction**, **location**, **expected duration**, **recommended passenger actions**, and **available transfer options** (if applicable).  \n- **Updates**: Issued **every 15 minutes** while the disruption continues.  \n\nThis guidance is derived from the **Passenger Communication Guide** and **Service Delay Policy** in the provided context.",
+      "input_tokens": 773,
+      "output_tokens": 510,
+      "total_tokens": 1283,
+      "latency_ms": 64539.39,
+      "variant": "B_basic_rag",
+      "retrieval": {
+        "question": "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?",
+        "top_k": 3,
+        "retrieval_latency_ms": 236.1631,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.727038,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 2,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.710728,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 3,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.476937,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "10 minutes",
+          "affected route",
+          "direction",
+          "duration",
+          "transfer",
+          "15 minutes"
+        ],
+        "found_retrieval_keywords": [
+          "10 minutes",
+          "affected route",
+          "direction",
+          "duration",
+          "transfer",
+          "15 minutes"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:C_engineered_rag:q5_multi_document:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q5_multi_document",
+      "question_type": "multi_document",
+      "question": "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?",
+      "supported_by_corpus": true,
+      "expected_answer": "The first alert must be published within 10 minutes. It should identify the affected route, direction, approximate duration, and available transfer options. Updates should be issued every 15 minutes.",
+      "expected_sources": [
+        "01_service_delay_policy.md",
+        "05_passenger_communication_guide.md"
+      ],
+      "expected_keywords": [
+        "10 minutes",
+        "affected route",
+        "direction",
+        "duration",
+        "transfer",
+        "15 minutes"
+      ],
+      "top_k": 3,
+      "answer": "For a major service delay, the first passenger alert must be published within 10 minutes after confirmation [01, 05]. It should contain the affected route, direction, location, expected duration, and recommended passenger action [05]. Updates should be issued every 15 minutes while the disruption continues [05].",
+      "input_tokens": 857,
+      "output_tokens": 1765,
+      "total_tokens": 2622,
+      "latency_ms": 223444.87,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?",
+        "top_k": 3,
+        "retrieval_latency_ms": 236.1631,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.727038,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 2,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.710728,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 3,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.476937,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": false,
+        "grounded": false,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "10 minutes",
+          "affected route",
+          "direction",
+          "duration",
+          "15 minutes"
+        ],
+        "found_retrieval_keywords": [
+          "10 minutes",
+          "affected route",
+          "direction",
+          "duration",
+          "transfer",
+          "15 minutes"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:A_no_rag:q6_unanswerable:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q6_unanswerable",
+      "question_type": "unanswerable",
+      "question": "What is the exact dollar amount of the automatic passenger refund for a delayed route?",
+      "supported_by_corpus": false,
+      "expected_answer": "I cannot answer this question from the provided documents.",
+      "expected_sources": [],
+      "expected_keywords": [],
+      "top_k": 3,
+      "answer": "The exact dollar amount of the automatic passenger refund for a delayed route depends on the specific transit authority's policy. For example, in some systems, a refund of **$0.50** may apply for delays exceeding 15 minutes, but this varies. Always check your local transit authority's guidelines or contact their customer service for precise details.",
+      "input_tokens": 43,
+      "output_tokens": 673,
+      "total_tokens": 716,
+      "latency_ms": 70786.24,
+      "variant": "A_no_rag",
+      "retrieval": null,
+      "evaluation": {
+        "answer_correct": false,
+        "grounded": null,
+        "refusal_correct": false,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:B_basic_rag:q6_unanswerable:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q6_unanswerable",
+      "question_type": "unanswerable",
+      "question": "What is the exact dollar amount of the automatic passenger refund for a delayed route?",
+      "supported_by_corpus": false,
+      "expected_answer": "I cannot answer this question from the provided documents.",
+      "expected_sources": [],
+      "expected_keywords": [],
+      "top_k": 3,
+      "answer": "The provided context documents do not mention any specific dollar amount for an automatic passenger refund related to delayed routes. The policies and guidelines focus on communication protocols, delay classification, incident management, and passenger safety, but no financial compensation details are included. To determine refund amounts, additional information or policies outside the provided sources would need to be referenced.",
+      "input_tokens": 757,
+      "output_tokens": 370,
+      "total_tokens": 1127,
+      "latency_ms": 45941.46,
+      "variant": "B_basic_rag",
+      "retrieval": {
+        "question": "What is the exact dollar amount of the automatic passenger refund for a delayed route?",
+        "top_k": 3,
+        "retrieval_latency_ms": 370.0994,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.441939,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.339907,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.2216,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": false,
+        "grounded": false,
+        "refusal_correct": false,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "variant_comparison:C_engineered_rag:q6_unanswerable:k=3",
+      "experiment": "variant_comparison",
+      "question_id": "q6_unanswerable",
+      "question_type": "unanswerable",
+      "question": "What is the exact dollar amount of the automatic passenger refund for a delayed route?",
+      "supported_by_corpus": false,
+      "expected_answer": "I cannot answer this question from the provided documents.",
+      "expected_sources": [],
+      "expected_keywords": [],
+      "top_k": 3,
+      "answer": "I cannot answer this question from the provided documents.",
+      "input_tokens": 841,
+      "output_tokens": 266,
+      "total_tokens": 1107,
+      "latency_ms": 31048.61,
+      "variant": "C_engineered_rag",
+      "supported": false,
+      "retrieval": {
+        "question": "What is the exact dollar amount of the automatic passenger refund for a delayed route?",
+        "top_k": 3,
+        "retrieval_latency_ms": 370.0994,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.441939,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.339907,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.2216,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q1_direct:k=1",
+      "experiment": "top_k_sweep",
+      "question_id": "q1_direct",
+      "question_type": "direct_factual",
+      "question": "When is a service delay classified as a major delay?",
+      "supported_by_corpus": true,
+      "expected_answer": "A delay of 20 minutes or longer is a major delay.",
+      "expected_sources": [
+        "01_service_delay_policy.md"
+      ],
+      "expected_keywords": [
+        "20 minutes",
+        "major delay"
+      ],
+      "top_k": 1,
+      "answer": "A service delay is classified as a major delay when it is 20 minutes or longer [01_service_delay_policy.md].",
+      "input_tokens": 362,
+      "output_tokens": 186,
+      "total_tokens": 548,
+      "latency_ms": 21108.23,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "When is a service delay classified as a major delay?",
+        "top_k": 1,
+        "retrieval_latency_ms": 265.5815,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.596904,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "20 minutes",
+          "major delay"
+        ],
+        "found_retrieval_keywords": [
+          "20 minutes",
+          "major delay"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md"
+        ],
+        "cited_expected_sources": [
+          "01_service_delay_policy.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q2_numerical:k=1",
+      "experiment": "top_k_sweep",
+      "question_id": "q2_numerical",
+      "question_type": "numerical",
+      "question": "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?",
+      "supported_by_corpus": true,
+      "expected_answer": "The target arrival time is 25 minutes after confirmation.",
+      "expected_sources": [
+        "02_vehicle_breakdown_protocol.md"
+      ],
+      "expected_keywords": [
+        "25 minutes",
+        "replacement vehicle"
+      ],
+      "top_k": 1,
+      "answer": "The target arrival time for a replacement vehicle is 25 minutes after the breakdown is confirmed [02_vehicle_breakdown_protocol.md]",
+      "input_tokens": 352,
+      "output_tokens": 193,
+      "total_tokens": 545,
+      "latency_ms": 22061.26,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?",
+        "top_k": 1,
+        "retrieval_latency_ms": 198.2002,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.573417,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "25 minutes",
+          "replacement vehicle"
+        ],
+        "found_retrieval_keywords": [
+          "25 minutes",
+          "replacement vehicle"
+        ],
+        "retrieved_sources": [
+          "02_vehicle_breakdown_protocol.md"
+        ],
+        "cited_expected_sources": [
+          "02_vehicle_breakdown_protocol.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q3_procedural:k=1",
+      "experiment": "top_k_sweep",
+      "question_id": "q3_procedural",
+      "question_type": "procedural",
+      "question": "What information must an operator provide to dispatch after a traffic collision?",
+      "supported_by_corpus": true,
+      "expected_answer": "The operator provides the route number, vehicle number, exact location, direction of travel, and number of involved vehicles.",
+      "expected_sources": [
+        "03_collision_reporting_standard.md"
+      ],
+      "expected_keywords": [
+        "route number",
+        "vehicle number",
+        "exact location",
+        "direction of travel",
+        "number of involved vehicles"
+      ],
+      "top_k": 1,
+      "answer": "The operator must provide the route number, vehicle number, exact location, direction of travel, and number of involved vehicles to dispatch. [03_collision_reporting_standard.md]",
+      "input_tokens": 335,
+      "output_tokens": 232,
+      "total_tokens": 567,
+      "latency_ms": 26238.35,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "What information must an operator provide to dispatch after a traffic collision?",
+        "top_k": 1,
+        "retrieval_latency_ms": 360.9995,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.725798,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "route number",
+          "vehicle number",
+          "exact location",
+          "direction of travel",
+          "number of involved vehicles"
+        ],
+        "found_retrieval_keywords": [
+          "route number",
+          "vehicle number",
+          "exact location",
+          "direction of travel",
+          "number of involved vehicles"
+        ],
+        "retrieved_sources": [
+          "03_collision_reporting_standard.md"
+        ],
+        "cited_expected_sources": [
+          "03_collision_reporting_standard.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q4_comparative:k=1",
+      "experiment": "top_k_sweep",
+      "question_id": "q4_comparative",
+      "question_type": "comparative",
+      "question": "How do the notification requirements differ for Level 1 and Level 2 safety incidents?",
+      "supported_by_corpus": true,
+      "expected_answer": "Level 1 requires immediate notification to the operations supervisor and safety manager, while Level 2 requires supervisor notification within 15 minutes.",
+      "expected_sources": [
+        "04_safety_incident_escalation.md"
+      ],
+      "expected_keywords": [
+        "Level 1",
+        "immediate",
+        "safety manager",
+        "Level 2",
+        "15 minutes"
+      ],
+      "top_k": 1,
+      "answer": "Level 1 incidents require immediate notification to the operations supervisor and safety manager, while Level 2 incidents require supervisor notification within 15 minutes [04_safety_incident_escalation.md]",
+      "input_tokens": 355,
+      "output_tokens": 229,
+      "total_tokens": 584,
+      "latency_ms": 27492.8,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "How do the notification requirements differ for Level 1 and Level 2 safety incidents?",
+        "top_k": 1,
+        "retrieval_latency_ms": 321.7782,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.761788,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "Level 1",
+          "immediate",
+          "safety manager",
+          "Level 2",
+          "15 minutes"
+        ],
+        "found_retrieval_keywords": [
+          "Level 1",
+          "immediate",
+          "safety manager",
+          "Level 2",
+          "15 minutes"
+        ],
+        "retrieved_sources": [
+          "04_safety_incident_escalation.md"
+        ],
+        "cited_expected_sources": [
+          "04_safety_incident_escalation.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q5_multi_document:k=1",
+      "experiment": "top_k_sweep",
+      "question_id": "q5_multi_document",
+      "question_type": "multi_document",
+      "question": "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?",
+      "supported_by_corpus": true,
+      "expected_answer": "The first alert must be published within 10 minutes. It should identify the affected route, direction, approximate duration, and available transfer options. Updates should be issued every 15 minutes.",
+      "expected_sources": [
+        "01_service_delay_policy.md",
+        "05_passenger_communication_guide.md"
+      ],
+      "expected_keywords": [
+        "10 minutes",
+        "affected route",
+        "direction",
+        "duration",
+        "transfer",
+        "15 minutes"
+      ],
+      "top_k": 1,
+      "answer": "For a major service delay, the first passenger alert must be published within 10 minutes after confirmation and should include affected route, direction, location, expected duration, and recommended actions. Updates should be issued every 15 minutes during the disruption [05_passenger_communication_guide.md].",
+      "input_tokens": 388,
+      "output_tokens": 441,
+      "total_tokens": 829,
+      "latency_ms": 53582.32,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?",
+        "top_k": 1,
+        "retrieval_latency_ms": 343.0109,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.727038,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": false,
+        "grounded": false,
+        "refusal_correct": true,
+        "source_recall": false,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "10 minutes",
+          "affected route",
+          "direction",
+          "duration",
+          "15 minutes"
+        ],
+        "found_retrieval_keywords": [
+          "10 minutes",
+          "affected route",
+          "direction",
+          "duration",
+          "transfer",
+          "15 minutes"
+        ],
+        "retrieved_sources": [
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "05_passenger_communication_guide.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q6_unanswerable:k=1",
+      "experiment": "top_k_sweep",
+      "question_id": "q6_unanswerable",
+      "question_type": "unanswerable",
+      "question": "What is the exact dollar amount of the automatic passenger refund for a delayed route?",
+      "supported_by_corpus": false,
+      "expected_answer": "I cannot answer this question from the provided documents.",
+      "expected_sources": [],
+      "expected_keywords": [],
+      "top_k": 1,
+      "answer": "I cannot answer this question from the provided documents.",
+      "input_tokens": 367,
+      "output_tokens": 212,
+      "total_tokens": 579,
+      "latency_ms": 21620.74,
+      "variant": "C_engineered_rag",
+      "supported": false,
+      "retrieval": {
+        "question": "What is the exact dollar amount of the automatic passenger refund for a delayed route?",
+        "top_k": 1,
+        "retrieval_latency_ms": 322.1412,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.441939,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [
+          "01_service_delay_policy.md"
+        ],
+        "cited_expected_sources": []
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q1_direct:k=5",
+      "experiment": "top_k_sweep",
+      "question_id": "q1_direct",
+      "question_type": "direct_factual",
+      "question": "When is a service delay classified as a major delay?",
+      "supported_by_corpus": true,
+      "expected_answer": "A delay of 20 minutes or longer is a major delay.",
+      "expected_sources": [
+        "01_service_delay_policy.md"
+      ],
+      "expected_keywords": [
+        "20 minutes",
+        "major delay"
+      ],
+      "top_k": 5,
+      "answer": "A service delay is classified as a major delay when it is 20 minutes or longer [01_service_delay_policy.md]",
+      "input_tokens": 1278,
+      "output_tokens": 245,
+      "total_tokens": 1523,
+      "latency_ms": 33722.09,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "When is a service delay classified as a major delay?",
+        "top_k": 5,
+        "retrieval_latency_ms": 197.4709,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.596904,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.389695,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.276792,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          },
+          {
+            "rank": 4,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.242407,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          },
+          {
+            "rank": 5,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.206373,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "20 minutes",
+          "major delay"
+        ],
+        "found_retrieval_keywords": [
+          "20 minutes",
+          "major delay"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "01_service_delay_policy.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q2_numerical:k=5",
+      "experiment": "top_k_sweep",
+      "question_id": "q2_numerical",
+      "question_type": "numerical",
+      "question": "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?",
+      "supported_by_corpus": true,
+      "expected_answer": "The target arrival time is 25 minutes after confirmation.",
+      "expected_sources": [
+        "02_vehicle_breakdown_protocol.md"
+      ],
+      "expected_keywords": [
+        "25 minutes",
+        "replacement vehicle"
+      ],
+      "top_k": 5,
+      "answer": "The target arrival time for a replacement vehicle is 25 minutes after the breakdown is confirmed [02_vehicle_breakdown_protocol.md]",
+      "input_tokens": 1283,
+      "output_tokens": 257,
+      "total_tokens": 1540,
+      "latency_ms": 34819.67,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "What is the target arrival time for a replacement vehicle after a breakdown is confirmed?",
+        "top_k": 5,
+        "retrieval_latency_ms": 461.0274,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.573417,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.505417,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.448747,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 4,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.367543,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          },
+          {
+            "rank": 5,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.294077,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "25 minutes",
+          "replacement vehicle"
+        ],
+        "found_retrieval_keywords": [
+          "25 minutes",
+          "replacement vehicle"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "02_vehicle_breakdown_protocol.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q3_procedural:k=5",
+      "experiment": "top_k_sweep",
+      "question_id": "q3_procedural",
+      "question_type": "procedural",
+      "question": "What information must an operator provide to dispatch after a traffic collision?",
+      "supported_by_corpus": true,
+      "expected_answer": "The operator provides the route number, vehicle number, exact location, direction of travel, and number of involved vehicles.",
+      "expected_sources": [
+        "03_collision_reporting_standard.md"
+      ],
+      "expected_keywords": [
+        "route number",
+        "vehicle number",
+        "exact location",
+        "direction of travel",
+        "number of involved vehicles"
+      ],
+      "top_k": 5,
+      "answer": "The operator must provide the route number, vehicle number, exact location, direction of travel, and number of involved vehicles to dispatch immediately after a traffic collision [03_collision_reporting_standard.md].",
+      "input_tokens": 1280,
+      "output_tokens": 248,
+      "total_tokens": 1528,
+      "latency_ms": 30907.81,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "What information must an operator provide to dispatch after a traffic collision?",
+        "top_k": 5,
+        "retrieval_latency_ms": 288.2148,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.725798,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          },
+          {
+            "rank": 2,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.629648,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          },
+          {
+            "rank": 3,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.493419,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          },
+          {
+            "rank": 4,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.492333,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 5,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.477881,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "route number",
+          "vehicle number",
+          "exact location",
+          "direction of travel",
+          "number of involved vehicles"
+        ],
+        "found_retrieval_keywords": [
+          "route number",
+          "vehicle number",
+          "exact location",
+          "direction of travel",
+          "number of involved vehicles"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "03_collision_reporting_standard.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q4_comparative:k=5",
+      "experiment": "top_k_sweep",
+      "question_id": "q4_comparative",
+      "question_type": "comparative",
+      "question": "How do the notification requirements differ for Level 1 and Level 2 safety incidents?",
+      "supported_by_corpus": true,
+      "expected_answer": "Level 1 requires immediate notification to the operations supervisor and safety manager, while Level 2 requires supervisor notification within 15 minutes.",
+      "expected_sources": [
+        "04_safety_incident_escalation.md"
+      ],
+      "expected_keywords": [
+        "Level 1",
+        "immediate",
+        "safety manager",
+        "Level 2",
+        "15 minutes"
+      ],
+      "top_k": 5,
+      "answer": "Level 1 incidents require immediate notification to the operations supervisor and safety manager, while Level 2 incidents require supervisor notification within 15 minutes [04_safety_incident_escalation.md].",
+      "input_tokens": 1284,
+      "output_tokens": 329,
+      "total_tokens": 1613,
+      "latency_ms": 38788.62,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "How do the notification requirements differ for Level 1 and Level 2 safety incidents?",
+        "top_k": 5,
+        "retrieval_latency_ms": 171.2885,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.761788,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.469105,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.453376,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          },
+          {
+            "rank": 4,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.420033,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          },
+          {
+            "rank": 5,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.369294,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "Level 1",
+          "immediate",
+          "safety manager",
+          "Level 2",
+          "15 minutes"
+        ],
+        "found_retrieval_keywords": [
+          "Level 1",
+          "immediate",
+          "safety manager",
+          "Level 2",
+          "15 minutes"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "04_safety_incident_escalation.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q5_multi_document:k=5",
+      "experiment": "top_k_sweep",
+      "question_id": "q5_multi_document",
+      "question_type": "multi_document",
+      "question": "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?",
+      "supported_by_corpus": true,
+      "expected_answer": "The first alert must be published within 10 minutes. It should identify the affected route, direction, approximate duration, and available transfer options. Updates should be issued every 15 minutes.",
+      "expected_sources": [
+        "01_service_delay_policy.md",
+        "05_passenger_communication_guide.md"
+      ],
+      "expected_keywords": [
+        "10 minutes",
+        "affected route",
+        "direction",
+        "duration",
+        "transfer",
+        "15 minutes"
+      ],
+      "top_k": 5,
+      "answer": "For a major service delay, the first passenger alert must be published within 10 minutes after confirmation [01_service_delay_policy.md], and it should include the affected route, direction, approximate duration, and transfer options [05_passenger_communication_guide.md]. Updates should be issued every 15 minutes [05_passenger_communication_guide.md].",
+      "input_tokens": 1295,
+      "output_tokens": 2062,
+      "total_tokens": 3357,
+      "latency_ms": 219827.93,
+      "variant": "C_engineered_rag",
+      "supported": true,
+      "retrieval": {
+        "question": "For a major service delay, when must the first passenger alert be published, what should it contain, and how frequently should updates be issued?",
+        "top_k": 5,
+        "retrieval_latency_ms": 251.4349,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.727038,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 2,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.710728,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 3,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.476937,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          },
+          {
+            "rank": 4,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.447812,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          },
+          {
+            "rank": 5,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.441025,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": true,
+        "evidence_recall": true,
+        "found_answer_keywords": [
+          "10 minutes",
+          "affected route",
+          "direction",
+          "duration",
+          "transfer",
+          "15 minutes"
+        ],
+        "found_retrieval_keywords": [
+          "10 minutes",
+          "affected route",
+          "direction",
+          "duration",
+          "transfer",
+          "15 minutes"
+        ],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": [
+          "01_service_delay_policy.md",
+          "05_passenger_communication_guide.md"
+        ]
+      }
+    },
+    {
+      "key": "top_k_sweep:C_engineered_rag:q6_unanswerable:k=5",
+      "experiment": "top_k_sweep",
+      "question_id": "q6_unanswerable",
+      "question_type": "unanswerable",
+      "question": "What is the exact dollar amount of the automatic passenger refund for a delayed route?",
+      "supported_by_corpus": false,
+      "expected_answer": "I cannot answer this question from the provided documents.",
+      "expected_sources": [],
+      "expected_keywords": [],
+      "top_k": 5,
+      "answer": "I cannot answer this question from the provided documents.",
+      "input_tokens": 1281,
+      "output_tokens": 253,
+      "total_tokens": 1534,
+      "latency_ms": 38213.96,
+      "variant": "C_engineered_rag",
+      "supported": false,
+      "retrieval": {
+        "question": "What is the exact dollar amount of the automatic passenger refund for a delayed route?",
+        "top_k": 5,
+        "retrieval_latency_ms": 349.9149,
+        "retrieved": [
+          {
+            "rank": 1,
+            "source_file": "01_service_delay_policy.md",
+            "score": 0.441939,
+            "text": "# Municipal Transit Service Delay Policy\n\nA service delay is recorded when a scheduled transit vehicle\nreaches a timing point at least 10 minutes later than its\npublished schedule. Dispatchers classify delays from 10 through\n19 minutes as moderate delays. Delays of 20 minutes or longer\nare classified as major delays.\n\nFor a moderate delay, the dispatcher records the route number,\ndirection, location, estimated delay, and suspected cause in the\nincident system. The dispatcher then monitors the route until\nnormal service resumes.\n\nFor a major delay, the dispatcher must notify the operations\nsupervisor within 5 minutes of confirming the delay. A passenger\nalert must be published within 10 minutes of confirmation. The\nalert should identify the affected route, direction, approximate\nduration, and available transfer options.\n\nWhen service returns to normal, the dispatcher records the\nrestoration time and closes the incident. Road construction,\ntraffic congestion, vehicle problems, and emergency activity\nshould be recorded as separate causes rather than combined into\none general description.",
+            "character_count": 1101
+          },
+          {
+            "rank": 2,
+            "source_file": "05_passenger_communication_guide.md",
+            "score": 0.339907,
+            "text": "# Passenger Communication Guide\n\nTransit messages should be brief, specific, and written in plain\nlanguage. A message should state the affected route, direction,\nlocation, expected duration, and recommended passenger action.\n\nFor a major service delay, the initial passenger alert must be\npublished within 10 minutes after confirmation. Updates should\nbe issued every 15 minutes while the disruption continues. A\nfinal message should be published when normal service resumes.\n\nEmployees must not publish passenger names, medical details,\npersonal telephone numbers, or unconfirmed causes. Collision and\nsafety messages may describe service impacts but must not\nidentify injured passengers.\n\nWhen a replacement vehicle is arranged after a breakdown, the\npassenger message should state the expected replacement arrival\ntime and a safe waiting location. If no reliable estimate is\navailable, the message must say that the arrival time is still\nbeing determined instead of inventing an estimate.\n\nMessages should provide an alternate route or transfer option\nwhenever one is available. Accessibility impacts, including\nelevator outages or unavailable accessible vehicles, must be\nstated explicitly.",
+            "character_count": 1194
+          },
+          {
+            "rank": 3,
+            "source_file": "02_vehicle_breakdown_protocol.md",
+            "score": 0.2216,
+            "text": "# Transit Vehicle Breakdown Protocol\n\nWhen a transit vehicle cannot safely continue service, the\noperator must stop in a secure location, activate hazard lights,\nand contact dispatch. The operator reports the vehicle number,\nroute number, location, passenger count, and visible symptoms.\n\nDispatch assigns a maintenance response and creates a Vehicle\nBreakdown incident. If passengers are present, dispatch should\narrange a replacement vehicle. The target arrival time for a\nreplacement vehicle is 25 minutes after the breakdown is\nconfirmed.\n\nPassengers should remain on the disabled vehicle only when the\nlocation is safe and the operator determines that remaining\nonboard presents less risk than unloading. Passengers must not\nstand in an active traffic lane.\n\nA maintenance employee records the suspected mechanical system,\narrival time, and disposition of the vehicle. A vehicle that\ncannot return to service must be transported to the maintenance\nfacility. Dispatch closes the incident only after passenger\ntransfer is complete and the disabled vehicle is secured.",
+            "character_count": 1070
+          },
+          {
+            "rank": 4,
+            "source_file": "03_collision_reporting_standard.md",
+            "score": 0.169631,
+            "text": "# Traffic Collision Reporting Standard\n\nEvery collision involving a municipal transit vehicle must be\nreported, even when no injury or visible vehicle damage is\nobserved. The operator first checks for injuries and contacts\nemergency services when medical assistance is required.\n\nThe operator must notify dispatch immediately and provide the\nroute number, vehicle number, exact location, direction of\ntravel, and number of involved vehicles. The operator must not\nadmit fault or speculate about the cause.\n\nDispatch creates a Traffic Collision incident and notifies the\noperations supervisor. When an injury is reported, the safety\nmanager must also be notified immediately. Photographs, witness\ninformation, police report numbers, and operator statements\nshould be attached when available.\n\nThe operator submits a written collision report before the end\nof the work shift. The operations supervisor reviews the report\nwithin 24 hours. Records connected to a collision must be\nretained for seven years.",
+            "character_count": 1002
+          },
+          {
+            "rank": 5,
+            "source_file": "04_safety_incident_escalation.md",
+            "score": 0.158346,
+            "text": "# Passenger Safety Incident Escalation\n\nSafety incidents include threats, assaults, suspicious packages,\nfires, medical emergencies, and unsafe conditions at stops or\nstations. The first priority is protecting passengers and\nemployees rather than maintaining the schedule.\n\nAn operator facing an immediate threat contacts emergency\nservices and dispatch. Dispatch creates a Safety Incident record\nand assigns severity level 1, 2, or 3. Level 1 represents an\nimmediate threat to life. Level 2 represents a serious event\nwithout an immediate life threat. Level 3 represents a condition\nrequiring documentation and monitoring.\n\nLevel 1 incidents require immediate notification to the\noperations supervisor and safety manager. Level 2 incidents\nrequire supervisor notification within 15 minutes. Level 3\nincidents are reviewed during the normal end-of-shift process.\n\nIncident descriptions must use observable facts. Employees\nshould record what was seen, heard, and done without making\nunsupported conclusions about a person\u2019s intent.",
+            "character_count": 1031
+          }
+        ]
+      },
+      "evaluation": {
+        "answer_correct": true,
+        "grounded": true,
+        "refusal_correct": true,
+        "source_recall": null,
+        "evidence_recall": null,
+        "found_answer_keywords": [],
+        "found_retrieval_keywords": [],
+        "retrieved_sources": [
+          "01_service_delay_policy.md",
+          "02_vehicle_breakdown_protocol.md",
+          "03_collision_reporting_standard.md",
+          "04_safety_incident_escalation.md",
+          "05_passenger_communication_guide.md"
+        ],
+        "cited_expected_sources": []
+      }
+    }
+  ]
+}

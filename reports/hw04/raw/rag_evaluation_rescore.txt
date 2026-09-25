@@ -1,0 +1,227 @@
+Questions: 6
+Chunks: 5
+Existing completed calls: 30
+
+Skipping completed variant_comparison:A_no_rag:q1_direct:k=3
+Skipping completed variant_comparison:B_basic_rag:q1_direct:k=3
+Skipping completed variant_comparison:C_engineered_rag:q1_direct:k=3
+Skipping completed variant_comparison:A_no_rag:q2_numerical:k=3
+Skipping completed variant_comparison:B_basic_rag:q2_numerical:k=3
+Skipping completed variant_comparison:C_engineered_rag:q2_numerical:k=3
+Skipping completed variant_comparison:A_no_rag:q3_procedural:k=3
+Skipping completed variant_comparison:B_basic_rag:q3_procedural:k=3
+Skipping completed variant_comparison:C_engineered_rag:q3_procedural:k=3
+Skipping completed variant_comparison:A_no_rag:q4_comparative:k=3
+Skipping completed variant_comparison:B_basic_rag:q4_comparative:k=3
+Skipping completed variant_comparison:C_engineered_rag:q4_comparative:k=3
+Skipping completed variant_comparison:A_no_rag:q5_multi_document:k=3
+Skipping completed variant_comparison:B_basic_rag:q5_multi_document:k=3
+Skipping completed variant_comparison:C_engineered_rag:q5_multi_document:k=3
+Skipping completed variant_comparison:A_no_rag:q6_unanswerable:k=3
+Skipping completed variant_comparison:B_basic_rag:q6_unanswerable:k=3
+Skipping completed variant_comparison:C_engineered_rag:q6_unanswerable:k=3
+Skipping completed top_k_sweep:C_engineered_rag:q1_direct:k=1
+Skipping completed top_k_sweep:C_engineered_rag:q2_numerical:k=1
+Skipping completed top_k_sweep:C_engineered_rag:q3_procedural:k=1
+Skipping completed top_k_sweep:C_engineered_rag:q4_comparative:k=1
+Skipping completed top_k_sweep:C_engineered_rag:q5_multi_document:k=1
+Skipping completed top_k_sweep:C_engineered_rag:q6_unanswerable:k=1
+Skipping completed top_k_sweep:C_engineered_rag:q1_direct:k=5
+Skipping completed top_k_sweep:C_engineered_rag:q2_numerical:k=5
+Skipping completed top_k_sweep:C_engineered_rag:q3_procedural:k=5
+Skipping completed top_k_sweep:C_engineered_rag:q4_comparative:k=5
+Skipping completed top_k_sweep:C_engineered_rag:q5_multi_document:k=5
+Skipping completed top_k_sweep:C_engineered_rag:q6_unanswerable:k=5
+======================================================================
+EVALUATION COMPLETE
+======================================================================
+Completed model calls: 30
+Raw output: /Users/srijataduri/Documents/data260-6082/reports/hw04/raw/rag_evaluation.json
+Summary: /Users/srijataduri/Documents/data260-6082/reports/hw04/raw/rag_evaluation_summary.json
+
+{
+  "variant_comparison_at_k3": {
+    "A_no_rag": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 0,
+        "total": 6,
+        "rate": 0.0
+      },
+      "grounded_rate": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "refusal_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "source_recall": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "evidence_recall": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "mean_model_latency_ms": 41254.83,
+      "mean_total_tokens": 506.83
+    },
+    "B_basic_rag": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "grounded_rate": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "refusal_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "source_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "evidence_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "mean_model_latency_ms": 41626.15,
+      "mean_total_tokens": 1151.67
+    },
+    "C_engineered_rag": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "grounded_rate": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "refusal_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "source_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "evidence_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "mean_model_latency_ms": 60848.64,
+      "mean_total_tokens": 1329.83
+    }
+  },
+  "engineered_rag_top_k_sweep": {
+    "1": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "grounded_rate": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "refusal_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "source_recall": {
+        "correct": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "evidence_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "mean_model_latency_ms": 28683.95,
+      "mean_total_tokens": 608.67
+    },
+    "3": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "grounded_rate": {
+        "correct": 5,
+        "total": 6,
+        "rate": 0.8333
+      },
+      "refusal_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "source_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "evidence_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "mean_model_latency_ms": 60848.64,
+      "mean_total_tokens": 1329.83
+    },
+    "5": {
+      "record_count": 6,
+      "answer_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "grounded_rate": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "refusal_accuracy": {
+        "correct": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "source_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "evidence_recall": {
+        "correct": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "mean_model_latency_ms": 66046.68,
+      "mean_total_tokens": 1849.17
+    }
+  }
+}

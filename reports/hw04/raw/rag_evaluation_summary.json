@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "seed": 6082,
+    "model": "qwen3:8b",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "default_top_k": 3,
+    "question_count": 6,
+    "planned_model_calls": 30
+  },
+  "summary": {
+    "variant_comparison_at_k3": {
+      "A_no_rag": {
+        "record_count": 6,
+        "answer_accuracy": {
+          "correct": 0,
+          "total": 6,
+          "rate": 0.0
+        },
+        "grounded_rate": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "refusal_accuracy": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "source_recall": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "evidence_recall": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "mean_model_latency_ms": 41254.83,
+        "mean_total_tokens": 506.83
+      },
+      "B_basic_rag": {
+        "record_count": 6,
+        "answer_accuracy": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "grounded_rate": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "refusal_accuracy": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "source_recall": {
+          "correct": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "evidence_recall": {
+          "correct": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "mean_model_latency_ms": 41626.15,
+        "mean_total_tokens": 1151.67
+      },
+      "C_engineered_rag": {
+        "record_count": 6,
+        "answer_accuracy": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "grounded_rate": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "refusal_accuracy": {
+          "correct": 6,
+          "total": 6,
+          "rate": 1.0
+        },
+        "source_recall": {
+          "correct": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "evidence_recall": {
+          "correct": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "mean_model_latency_ms": 60848.64,
+        "mean_total_tokens": 1329.83
+      }
+    },
+    "engineered_rag_top_k_sweep": {
+      "1": {
+        "record_count": 6,
+        "answer_accuracy": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "grounded_rate": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "refusal_accuracy": {
+          "correct": 6,
+          "total": 6,
+          "rate": 1.0
+        },
+        "source_recall": {
+          "correct": 4,
+          "total": 5,
+          "rate": 0.8
+        },
+        "evidence_recall": {
+          "correct": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "mean_model_latency_ms": 28683.95,
+        "mean_total_tokens": 608.67
+      },
+      "3": {
+        "record_count": 6,
+        "answer_accuracy": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "grounded_rate": {
+          "correct": 5,
+          "total": 6,
+          "rate": 0.8333
+        },
+        "refusal_accuracy": {
+          "correct": 6,
+          "total": 6,
+          "rate": 1.0
+        },
+        "source_recall": {
+          "correct": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "evidence_recall": {
+          "correct": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "mean_model_latency_ms": 60848.64,
+        "mean_total_tokens": 1329.83
+      },
+      "5": {
+        "record_count": 6,
+        "answer_accuracy": {
+          "correct": 6,
+          "total": 6,
+          "rate": 1.0
+        },
+        "grounded_rate": {
+          "correct": 6,
+          "total": 6,
+          "rate": 1.0
+        },
+        "refusal_accuracy": {
+          "correct": 6,
+          "total": 6,
+          "rate": 1.0
+        },
+        "source_recall": {
+          "correct": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "evidence_recall": {
+          "correct": 5,
+          "total": 5,
+          "rate": 1.0
+        },
+        "mean_model_latency_ms": 66046.68,
+        "mean_total_tokens": 1849.17
+      }
+    }
+  }
+}
