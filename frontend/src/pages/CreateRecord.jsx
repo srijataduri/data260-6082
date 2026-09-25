@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
 
 import Navigation from "../components/Navigation";
 
@@ -16,10 +15,9 @@ function CreateRecord({
   onCreate,
   onLogout,
 }) {
-  const navigate = useNavigate();
-
   const [form, setForm] = useState(INITIAL_FORM);
   const [error, setError] = useState("");
+  const [success, setSuccess] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
   function updateField(event) {
@@ -34,12 +32,16 @@ function CreateRecord({
   async function handleSubmit(event) {
     event.preventDefault();
     setError("");
+    setSuccess("");
     setSubmitting(true);
 
     try {
-      await onCreate(form);
+      const createdIncident = await onCreate(form);
+
+      setSuccess(
+        `Incident ${createdIncident.id} was created successfully.`,
+      );
       setForm(INITIAL_FORM);
-      navigate("/");
     } catch (requestError) {
       setError(requestError.message);
     } finally {
@@ -60,6 +62,15 @@ function CreateRecord({
             This form sends a protected POST request to FastAPI
             and stores the resulting record in MySQL.
           </p>
+
+          {success && (
+            <div
+              className="message success-message"
+              role="status"
+            >
+              {success}
+            </div>
+          )}
 
           {error && (
             <div className="message error-message" role="alert">

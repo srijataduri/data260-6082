@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
 
 import Navigation from "../components/Navigation";
 
@@ -10,10 +9,9 @@ function DeleteRecord({
   onDelete,
   onLogout,
 }) {
-  const navigate = useNavigate();
-
   const [selectedId, setSelectedId] = useState("");
   const [error, setError] = useState("");
+  const [success, setSuccess] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
@@ -25,13 +23,13 @@ function DeleteRecord({
   const effectiveSelectedId =
     selectedId ||
     (incidents.length > 0
-        ? String(incidents[0].id)
-        : "");
+      ? String(incidents[0].id)
+      : "");
 
   const selectedIncident = incidents.find(
     (incident) =>
-       String(incident.id) === effectiveSelectedId,
-    );
+      String(incident.id) === effectiveSelectedId,
+  );
 
   async function handleSubmit(event) {
     event.preventDefault();
@@ -40,9 +38,11 @@ function DeleteRecord({
       return;
     }
 
+    const deletedId = selectedIncident.id;
+    const deletedTitle = selectedIncident.incident_title;
+
     const confirmed = window.confirm(
-      `Delete incident ID ${selectedIncident.id}: ` +
-        `${selectedIncident.incident_title}?`,
+      `Delete incident ID ${deletedId}: ${deletedTitle}?`,
     );
 
     if (!confirmed) {
@@ -50,11 +50,15 @@ function DeleteRecord({
     }
 
     setError("");
+    setSuccess("");
     setSubmitting(true);
 
     try {
-      await onDelete(selectedIncident.id);
-      navigate("/");
+      await onDelete(deletedId);
+      setSelectedId("");
+      setSuccess(
+        `Incident ${deletedId} was deleted successfully.`,
+      );
     } catch (requestError) {
       setError(requestError.message);
     } finally {
@@ -74,6 +78,15 @@ function DeleteRecord({
           <p className="muted">
             Deleting an incident also deletes its related notes.
           </p>
+
+          {success && (
+            <div
+              className="message success-message"
+              role="status"
+            >
+              {success}
+            </div>
+          )}
 
           {error && (
             <div className="message error-message" role="alert">
@@ -96,6 +109,8 @@ function DeleteRecord({
                 value={effectiveSelectedId}
                 onChange={(event) => {
                   setSelectedId(event.target.value);
+                  setSuccess("");
+                  setError("");
                 }}
                 required
               >

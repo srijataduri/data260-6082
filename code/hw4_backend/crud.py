@@ -40,7 +40,7 @@ def list_incidents(
     statement = (
         select(Incident)
         .options(selectinload(Incident.notes))
-        .order_by(Incident.id)
+        .order_by(Incident.id.desc())
     )
 
     cleaned_search = search.strip()

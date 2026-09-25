@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
 
 import Navigation from "../components/Navigation";
 
@@ -10,12 +9,11 @@ function UpdateRecord({
   onUpdate,
   onLogout,
 }) {
-  const navigate = useNavigate();
-
   const [selectedId, setSelectedId] = useState("");
   const [incidentTitle, setIncidentTitle] = useState(null);
   const [routeNumber, setRouteNumber] = useState(null);
   const [error, setError] = useState("");
+  const [success, setSuccess] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
@@ -24,53 +22,63 @@ function UpdateRecord({
     });
   }, [refreshIncidents]);
 
-const effectiveSelectedId =
-  selectedId ||
-  (incidents.length > 0
-    ? String(incidents[0].id)
-    : "");
+  const effectiveSelectedId =
+    selectedId ||
+    (incidents.length > 0
+      ? String(incidents[0].id)
+      : "");
 
-const selectedIncident = incidents.find(
-  (incident) =>
-    String(incident.id) === effectiveSelectedId,
-);
+  const selectedIncident = incidents.find(
+    (incident) =>
+      String(incident.id) === effectiveSelectedId,
+  );
 
-const displayedTitle =
-  incidentTitle ??
-  selectedIncident?.incident_title ??
-  "";
+  const displayedTitle =
+    incidentTitle ??
+    selectedIncident?.incident_title ??
+    "";
 
-const displayedRoute =
-  routeNumber ??
-  selectedIncident?.route_number ??
-  "";
+  const displayedRoute =
+    routeNumber ??
+    selectedIncident?.route_number ??
+    "";
 
   function handleIncidentSelection(event) {
     const newId = event.target.value;
-    const selectedIncident = incidents.find(
+    const newIncident = incidents.find(
       (incident) => String(incident.id) === newId,
     );
 
     setSelectedId(newId);
+    setSuccess("");
+    setError("");
 
-    if (selectedIncident) {
-      setIncidentTitle(selectedIncident.incident_title);
-      setRouteNumber(selectedIncident.route_number);
+    if (newIncident) {
+      setIncidentTitle(newIncident.incident_title);
+      setRouteNumber(newIncident.route_number);
     }
   }
 
   async function handleSubmit(event) {
     event.preventDefault();
     setError("");
+    setSuccess("");
     setSubmitting(true);
 
     try {
-      await onUpdate(Number(effectiveSelectedId), {
-        incident_title: displayedTitle,
-        route_number: displayedRoute,
-      });
+      const updatedIncident = await onUpdate(
+        Number(effectiveSelectedId),
+        {
+          incident_title: displayedTitle,
+          route_number: displayedRoute,
+        },
+      );
 
-      navigate("/");
+      setIncidentTitle(updatedIncident.incident_title);
+      setRouteNumber(updatedIncident.route_number);
+      setSuccess(
+        `Incident ${updatedIncident.id} was updated successfully.`,
+      );
     } catch (requestError) {
       setError(requestError.message);
     } finally {
@@ -91,6 +99,15 @@ const displayedRoute =
             Select a record and update its primary and secondary
             fields.
           </p>
+
+          {success && (
+            <div
+              className="message success-message"
+              role="status"
+            >
+              {success}
+            </div>
+          )}
 
           {error && (
             <div className="message error-message" role="alert">
@@ -132,6 +149,7 @@ const displayedRoute =
                 value={displayedTitle}
                 onChange={(event) => {
                   setIncidentTitle(event.target.value);
+                  setSuccess("");
                 }}
                 maxLength="200"
                 required
@@ -145,6 +163,7 @@ const displayedRoute =
                 value={displayedRoute}
                 onChange={(event) => {
                   setRouteNumber(event.target.value);
+                  setSuccess("");
                 }}
                 maxLength="20"
                 required
