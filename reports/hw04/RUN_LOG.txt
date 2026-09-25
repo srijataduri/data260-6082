@@ -1,0 +1,222 @@
+DATA 260 Homework 4 Run Log
+===========================
+
+Student configuration
+---------------------
+SID4: 6082
+PORT_BASE: 8682
+PREFIX: s6082
+SEED: 6082
+VERIFY_SEED: 266082
+DOMAIN_ID: 2
+Domain: Municipal transit incidents
+Python: 3.12.14
+Node: 26.9.0
+npm: 11.19.1
+MySQL: 8.4.11
+Local model: qwen3:8b
+Hardware: Apple Silicon MacBook Air, 16 GB RAM
+Branch: hw4-work
+
+Environment setup
+-----------------
+conda activate data260
+python --version
+node --version
+npm --version
+mysql --version
+python -m pip install -r requirements.txt
+npm --prefix frontend install
+
+MySQL connection
+----------------
+The HW4 MySQL server used TCP port 3307.
+
+mysql -h 127.0.0.1 -P 3307 -u root \
+  -e "CREATE DATABASE IF NOT EXISTS s6082_rel
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+
+Result:
+Database s6082_rel created with utf8mb4 and utf8mb4_unicode_ci.
+
+Database tables
+---------------
+PYTHONPATH=code python -c "
+from hw4_backend.database import Base, engine
+import hw4_backend.models
+Base.metadata.create_all(engine)
+print(sorted(Base.metadata.tables.keys()))
+"
+
+Result:
+['incident_notes', 'incidents', 'sessions', 'users']
+
+User creation
+-------------
+PYTHONPATH=code python code/hw4_backend/create_user.py
+
+Result:
+One user was created with a bcrypt password hash. The plaintext
+password was entered privately and was not stored in this run log.
+
+Backend start
+-------------
+PYTHONPATH=code python code/main.py
+
+Backend URL:
+http://localhost:8682
+
+Frontend checks and start
+-------------------------
+npm --prefix frontend run lint
+npm --prefix frontend run build
+npm --prefix frontend run dev
+
+Results:
+Oxlint completed with 0 warnings and 0 errors.
+The Vite production build completed successfully.
+Frontend URL: http://localhost:5173
+
+Authentication and CRUD verification
+------------------------------------
+An unauthenticated GET request to /api/hw4/incidents returned HTTP 401.
+
+A valid POST request to /api/auth/login returned HTTP 200 and created
+an opaque HTTP-only session cookie.
+
+Authenticated CRUD tests completed successfully:
+- POST /api/hw4/incidents created a record.
+- GET /api/hw4/incidents returned stored records.
+- PUT /api/hw4/incidents/{id} updated a record.
+- DELETE /api/hw4/incidents/{id} deleted a record.
+- POST /api/auth/logout removed the server-side session.
+
+The React interface was also used to create, display, update, and
+delete a municipal-transit incident.
+
+Deterministic database seed
+---------------------------
+PYTHONPATH=code python code/hw4_backend/seed_data.py
+
+Result:
+Seed: 6082
+Incidents created: 5000
+Related notes created: 200
+
+N+1 benchmark
+-------------
+PYTHONPATH=code python code/hw4_backend/run_benchmark.py
+
+Result:
+Total measured requests: 180
+
+Request distribution:
+- N+1, page size 10: 30
+- N+1, page size 50: 30
+- N+1, page size 200: 30
+- Optimized, page size 10: 30
+- Optimized, page size 50: 30
+- Optimized, page size 200: 30
+
+SQL statements per request:
+- N+1, page size 10: 11
+- N+1, page size 50: 51
+- N+1, page size 200: 201
+- Optimized, all page sizes: 1
+
+Raw benchmark results:
+reports/hw04/raw/nplus1_benchmark.json
+reports/hw04/raw/nplus1_summary.json
+
+Database index experiment
+-------------------------
+Before index:
+
+EXPLAIN SELECT *
+FROM incidents
+WHERE category = 'Service Delay';
+
+Result:
+Access type ALL, no selected index, estimated rows 4996.
+
+Index creation:
+
+PYTHONPATH=code python code/hw4_backend/add_category_index.py
+
+Result:
+Index created: idx_incidents_category
+
+After index:
+Access type ref, selected index idx_incidents_category,
+estimated rows 1249.
+
+RAG corpus
+----------
+PYTHONPATH=code python code/hw4_backend/build_rag_corpus.py
+
+Result:
+Five municipal-transit Markdown documents created.
+Total corpus word count: 777.
+
+RAG retrieval
+-------------
+PYTHONPATH=code python code/hw4_backend/rag_pipeline.py
+
+Configuration:
+- Chunk size: 500 tokens
+- Chunk overlap: 50 tokens
+- Default top_k: 3
+- Embedding model: sentence-transformers/all-MiniLM-L6-v2
+- Embedding dimension: 384
+- Chunks created: 5
+
+The service-delay test retrieved:
+1. 01_service_delay_policy.md
+2. 05_passenger_communication_guide.md
+3. 02_vehicle_breakdown_protocol.md
+
+RAG variants
+------------
+PYTHONPATH=.:code python code/hw4_backend/rag_variants.py
+
+Observed results:
+- Variant A hallucinated a 15-minute major-delay threshold.
+- Variant B correctly answered 20 minutes using retrieved context.
+- Variant C correctly answered 20 minutes and cited the source.
+- Variant C returned the required exact refusal for the unsupported
+  passenger-refund question.
+
+Complete RAG evaluation
+-----------------------
+caffeinate -i env PYTHONPATH=.:code \
+  python code/hw4_backend/run_rag_evaluation.py
+
+Result:
+Questions: 6
+Completed model calls: 30
+Variant groups: A_no_rag, B_basic_rag, C_engineered_rag
+Top-k groups: 1, 3, 5
+
+The stored results were rescored after normalizing whitespace. This
+corrected an evaluation false negative caused by a line break between
+the words "direction of" and "travel." No model calls or generated
+answers were changed during rescoring.
+
+Raw RAG results:
+reports/hw04/raw/rag_evaluation.json
+reports/hw04/raw/rag_evaluation_summary.json
+reports/hw04/raw/rag_evaluation_console.txt
+reports/hw04/raw/rag_evaluation_rescore.txt
+
+Final code checks
+-----------------
+python -m py_compile code/main.py code/hw4_backend/*.py
+npm --prefix frontend run lint
+npm --prefix frontend run build
+git diff --check
+
+Expected results:
+- Python compilation completes without errors.
+- Oxlint reports 0 warnings and 0 errors.
+- Vite production build completes successfully.
+- git diff --check produces no output.
