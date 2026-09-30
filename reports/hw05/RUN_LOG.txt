@@ -58,3 +58,26 @@ Database records aggregated: 5000
 Inspector screenshots verified: 10
 Raw results: reports/hw05/raw/part2_mcp_results.json
 PASS: HW5 Part 2 MCP verification succeeded.
+
+===== HW5 Part 3 Retry Verification =====
+Wed Sep 30 13:18:21 PDT 2026
+
+VERIFY_SEED: 266082
+Maximum attempts: 3
+Timeout per attempt: 0.25 seconds
+Backoff delays: 0.01 and 0.02 seconds
+
+Required demonstrations:
+- PASS: Success on first attempt
+- PASS: Failure followed by retry success
+- PASS: Clean failure after all retries
+
+Experiment:
+- 0% failure: 100.00% success, mean 0.003 ms, p99 0.025 ms
+- 20% failure: 100.00% success, mean 2.854 ms, p99 32.241 ms
+- 50% failure: 88.00% success, mean 11.165 ms, p99 33.029 ms
+- Total calls: 150
+- Calls per failure rate: 50
+
+PASS: All failure sequences reproduced with seed 266082.
+PASS: HW5 Part 3 retry verification succeeded.

@@ -1,0 +1,32 @@
+[
+  {
+    "verify_seed": 266082,
+    "failure_rate": 0.0,
+    "calls": 50,
+    "successful_calls": 50,
+    "failed_calls": 0,
+    "success_rate_percent": 100.0,
+    "mean_latency_ms": 0.003,
+    "p99_latency_ms": 0.025
+  },
+  {
+    "verify_seed": 266082,
+    "failure_rate": 0.2,
+    "calls": 50,
+    "successful_calls": 50,
+    "failed_calls": 0,
+    "success_rate_percent": 100.0,
+    "mean_latency_ms": 2.854,
+    "p99_latency_ms": 32.241
+  },
+  {
+    "verify_seed": 266082,
+    "failure_rate": 0.5,
+    "calls": 50,
+    "successful_calls": 44,
+    "failed_calls": 6,
+    "success_rate_percent": 88.0,
+    "mean_latency_ms": 11.165,
+    "p99_latency_ms": 33.029
+  }
+]

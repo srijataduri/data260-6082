@@ -1,0 +1,46 @@
+2026-09-30 13:04:11,160 INFO success_first_attempt succeeded on attempt 1
+2026-09-30 13:04:11,160 WARNING success_after_retry attempt 1 failed: attempt 1 failed: simulated temporary storage failure
+2026-09-30 13:04:11,160 INFO success_after_retry retrying after 0.010 seconds
+2026-09-30 13:04:11,171 INFO success_after_retry succeeded on attempt 2
+2026-09-30 13:04:11,171 WARNING failure_after_all_retries attempt 1 failed: attempt 1 failed: simulated persistent storage failure
+2026-09-30 13:04:11,171 INFO failure_after_all_retries retrying after 0.010 seconds
+2026-09-30 13:04:11,182 WARNING failure_after_all_retries attempt 2 failed: attempt 2 failed: simulated persistent storage failure
+2026-09-30 13:04:11,182 INFO failure_after_all_retries retrying after 0.020 seconds
+2026-09-30 13:04:11,203 WARNING failure_after_all_retries attempt 3 failed: attempt 3 failed: simulated persistent storage failure
+{
+  "success_on_first_attempt": {
+    "ok": true,
+    "data": {
+      "value": {
+        "status": "storage operation succeeded"
+      },
+      "attempts": 1,
+      "latency_ms": 0.022
+    },
+    "error": null
+  },
+  "failure_then_success": {
+    "ok": true,
+    "data": {
+      "value": {
+        "status": "storage operation recovered"
+      },
+      "attempts": 2,
+      "latency_ms": 11.192
+    },
+    "error": null
+  },
+  "failure_after_all_retries": {
+    "ok": false,
+    "data": {
+      "attempts": 3,
+      "latency_ms": 32.327
+    },
+    "error": "failure_after_all_retries failed after 3 attempts: attempt 1 failed: simulated persistent storage failure; attempt 2 failed: simulated persistent storage failure; attempt 3 failed: simulated persistent storage failure"
+  }
+}
+
+PASS: Success on the first attempt used 1 attempt.
+PASS: Temporary failure recovered on attempt 2.
+PASS: Persistent failure returned a clean error after 3 attempts.
+PASS: Retry demonstrations completed 3/3.

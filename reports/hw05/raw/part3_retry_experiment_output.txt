@@ -1,0 +1,14 @@
+HW5 Part 3 Retry Experiment
+VERIFY_SEED: 266082
+Calls per rate: 50
+Total calls: 150
+
+Failure rate | Success rate | Mean latency (ms) | p99 latency (ms)
+--------------------------------------------------------------------
+          0% |      100.00% |             0.003 |            0.025
+         20% |      100.00% |             2.854 |           32.241
+         50% |       88.00% |            11.165 |           33.029
+
+Raw calls saved to: reports/hw05/raw/part3_retry_calls.json
+Metrics saved to: reports/hw05/raw/part3_retry_metrics.json
+PASS: Saved 150 reproducible retry calls.
