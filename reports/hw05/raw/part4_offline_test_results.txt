@@ -1,0 +1,12 @@
+PASS 1: valid incident search
+PASS 2: invalid incident search
+PASS 3: valid incident detail
+PASS 4: invalid incident detail
+PASS 5: valid incident aggregation
+PASS 6: invalid incident aggregation
+PASS 7: unknown tool is blocked
+PASS 8: missing required input
+PASS 9: tool exception is caught
+
+FINAL SUMMARY: 9/9 tests passed
+PASS: Safe dispatcher offline verification succeeded.

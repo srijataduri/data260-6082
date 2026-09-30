@@ -81,3 +81,22 @@ Experiment:
 
 PASS: All failure sequences reproduced with seed 266082.
 PASS: HW5 Part 3 retry verification succeeded.
+
+===== HW5 Part 4 Safe Dispatcher Verification =====
+Wed Sep 30 13:25:36 PDT 2026
+
+Approved tool allowlist:
+- search_incidents
+- incident_detail
+- aggregate_incidents
+
+Offline tests:
+- Valid and invalid search
+- Valid and invalid detail
+- Valid and invalid aggregation
+- Unknown tool blocked
+- Missing input handled
+- Tool exception handled safely
+
+FINAL SUMMARY: 9/9 tests passed
+PASS: HW5 Part 4 safe dispatcher verification succeeded.
