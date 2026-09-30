@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 
 import Navigation from "../components/Navigation";
 
+
 function Home({
   user,
   incidents,
@@ -28,6 +29,19 @@ function Home({
     loadRecords();
   }, [refreshIncidents]);
 
+  async function handleRefresh() {
+    setError("");
+    setLoading(true);
+
+    try {
+      await refreshIncidents();
+    } catch (requestError) {
+      setError(requestError.message);
+    } finally {
+      setLoading(false);
+    }
+  }
+
   return (
     <>
       <Navigation user={user} onLogout={onLogout} />
@@ -35,25 +49,27 @@ function Home({
       <main className="page-shell">
         <section className="page-heading">
           <div>
-            <p className="eyebrow">Protected database records</p>
+            <p className="eyebrow">
+              Protected Redux database records
+            </p>
             <h2>Transit Incidents</h2>
           </div>
 
           <button
             className="secondary-button"
             type="button"
-            onClick={() => {
-              refreshIncidents().catch((requestError) => {
-                setError(requestError.message);
-              });
-            }}
+            onClick={handleRefresh}
+            disabled={loading}
           >
-            Refresh
+            {loading ? "Loading..." : "Refresh"}
           </button>
         </section>
 
         {error && (
-          <div className="message error-message" role="alert">
+          <div
+            className="message error-message"
+            role="alert"
+          >
             {error}
           </div>
         )}
@@ -66,21 +82,30 @@ function Home({
           <section className="card empty-state">
             <h3>No incidents are currently stored</h3>
             <p>
-              Use the Create page to add the first MySQL record.
+              Use the Create page to add the first MySQL
+              record.
             </p>
           </section>
         ) : (
           <section className="record-grid">
             {incidents.map((incident) => (
-              <article className="card record-card" key={incident.id}>
+              <article
+                className="card record-card"
+                key={incident.id}
+              >
                 <div className="record-header">
                   <span className="record-id">
                     ID {incident.id}
                   </span>
+
                   <span className="category-badge">
                     {incident.category}
                   </span>
                 </div>
+
+                <p className="eyebrow">
+                  {incident.incident_code}
+                </p>
 
                 <h3>{incident.incident_title}</h3>
 
@@ -89,10 +114,35 @@ function Home({
                     <dt>Route</dt>
                     <dd>{incident.route_number}</dd>
                   </div>
+
+                  <div>
+                    <dt>Transit agency</dt>
+                    <dd>
+                      {incident.agency?.agency_name ||
+                        "Not assigned"}
+                    </dd>
+                  </div>
+
+                  <div>
+                    <dt>Service area</dt>
+                    <dd>
+                      {incident.agency?.service_area ||
+                        "Not available"}
+                    </dd>
+                  </div>
+
+                  <div>
+                    <dt>Affected vehicles</dt>
+                    <dd>
+                      {incident.affected_vehicle_count}
+                    </dd>
+                  </div>
+
                   <div>
                     <dt>Submitted by</dt>
                     <dd>{incident.submitter_email}</dd>
                   </div>
+
                   <div>
                     <dt>Related notes</dt>
                     <dd>{incident.notes.length}</dd>
@@ -108,5 +158,6 @@ function Home({
     </>
   );
 }
+
 
 export default Home;

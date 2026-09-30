@@ -1,87 +1,138 @@
-const API_BASE = "http://localhost:8682";
+import axios from "axios";
 
-async function apiRequest(path, options = {}) {
-  const response = await fetch(`${API_BASE}${path}`, {
-    credentials: "include",
-    ...options,
-    headers: {
-      "Content-Type": "application/json",
-      ...(options.headers || {}),
-    },
-  });
+export const apiClient = axios.create({
+  baseURL: "http://localhost:8682",
+  withCredentials: true,
+  headers: {
+    "Content-Type": "application/json",
+  },
+});
 
-  let data = null;
 
-  if (response.status !== 204) {
-    data = await response.json();
+function extractError(error) {
+  const detail = error.response?.data?.detail;
+
+  if (typeof detail === "string") {
+    return detail;
   }
 
-  if (!response.ok) {
-    const message =
-      data?.detail ||
-      "The server could not complete the request.";
-
-    throw new Error(
-      typeof message === "string"
-        ? message
-        : JSON.stringify(message),
-    );
+  if (detail) {
+    return JSON.stringify(detail);
   }
 
-  return data;
+  return error.message || "The server could not complete the request.";
 }
+
+
+async function apiRequest(config) {
+  try {
+    const response = await apiClient.request(config);
+    return response.data;
+  } catch (error) {
+    throw new Error(extractError(error));
+  }
+}
+
 
 export function login(email, password) {
-  return apiRequest("/api/auth/login", {
+  return apiRequest({
+    url: "/api/auth/login",
     method: "POST",
-    body: JSON.stringify({
+    data: {
       email,
       password,
-    }),
+    },
   });
 }
+
 
 export function logout() {
-  return apiRequest("/api/auth/logout", {
+  return apiRequest({
+    url: "/api/auth/logout",
     method: "POST",
   });
 }
+
 
 export function getAuthenticationStatus() {
-  return apiRequest("/api/auth/me");
-}
-
-export function getIncidents(pageSize = 50) {
-  return apiRequest(
-    `/api/hw4/incidents?page=1&page_size=${pageSize}`,
-  );
-}
-
-export function createIncident(incident) {
-  return apiRequest("/api/hw4/incidents", {
-    method: "POST",
-    body: JSON.stringify(incident),
+  return apiRequest({
+    url: "/api/auth/me",
+    method: "GET",
   });
 }
 
-export function updateIncident(
-  incidentId,
-  incident,
-) {
-  return apiRequest(
-    `/api/hw4/incidents/${incidentId}`,
-    {
-      method: "PUT",
-      body: JSON.stringify(incident),
+
+export function getIncidents(pageSize = 50) {
+  return apiRequest({
+    url: "/api/hw5/incidents",
+    method: "GET",
+    params: {
+      page: 1,
+      page_size: pageSize,
     },
-  );
+  });
 }
 
+
+export function createIncident(incident) {
+  return apiRequest({
+    url: "/api/hw5/incidents",
+    method: "POST",
+    data: incident,
+  });
+}
+
+
+export function updateIncident(incidentId, incident) {
+  return apiRequest({
+    url: `/api/hw5/incidents/${incidentId}`,
+    method: "PUT",
+    data: incident,
+  });
+}
+
+
 export function deleteIncident(incidentId) {
-  return apiRequest(
-    `/api/hw4/incidents/${incidentId}`,
-    {
-      method: "DELETE",
+  return apiRequest({
+    url: `/api/hw5/incidents/${incidentId}`,
+    method: "DELETE",
+  });
+}
+
+
+export function getAgencies(pageSize = 100) {
+  return apiRequest({
+    url: "/api/hw5/agencies",
+    method: "GET",
+    params: {
+      page: 1,
+      page_size: pageSize,
     },
-  );
+  });
+}
+
+
+export function createAgency(agency) {
+  return apiRequest({
+    url: "/api/hw5/agencies",
+    method: "POST",
+    data: agency,
+  });
+}
+
+
+export function updateAgency(agencyId, agency) {
+  return apiRequest({
+    url: `/api/hw5/agencies/${agencyId}`,
+    method: "PUT",
+    data: agency,
+  });
+}
+
+
+export function deleteAgency(agencyId) {
+  return apiRequest({
+    url: `/api/hw5/agencies/${agencyId}`,
+    method: "DELETE",
+  });
 }

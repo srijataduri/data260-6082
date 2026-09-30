@@ -12,14 +12,21 @@ function Navigation({ user, onLogout }) {
         <NavLink to="/">
           Home
         </NavLink>
+
         <NavLink to="/create">
           Create
         </NavLink>
+
         <NavLink to="/update">
           Update
         </NavLink>
+
         <NavLink to="/delete">
           Delete
+        </NavLink>
+
+        <NavLink to="/agencies">
+          Agencies
         </NavLink>
       </nav>
 
