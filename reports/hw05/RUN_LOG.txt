@@ -31,3 +31,30 @@ Found 0 warnings and 0 errors.
 Finished in 24ms on 14 files with 104 rules using 8 threads.
 
 ===== Remaining HW4 Labels =====
+
+===== HW5 Part 2 MCP Verification =====
+Wed Sep 30 12:56:14 PDT 2026
+
+Meals MCP server: meals
+Meals tool count: 4
+Domain MCP server: s6082_rel
+Domain tool count: 3
+
+Meals tools verified:
+- search_meals_by_name
+- meals_by_ingredient
+- random_meal
+- meal_details
+
+Domain tools verified:
+- search_incidents: success and invalid limit
+- incident_detail: success and invalid ID
+- aggregate_incidents: success and invalid group
+
+Domain response envelope verified:
+{"ok": boolean, "data": object, "error": string-or-null}
+
+Database records aggregated: 5000
+Inspector screenshots verified: 10
+Raw results: reports/hw05/raw/part2_mcp_results.json
+PASS: HW5 Part 2 MCP verification succeeded.
