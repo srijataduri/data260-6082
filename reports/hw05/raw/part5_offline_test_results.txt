@@ -1,0 +1,11 @@
+PASS 1: Safety rule blocked an unrelated request.
+PASS 2: Blocked request never called the model.
+PASS 3: Blocked request was written to JSONL.
+PASS 4: MockModel reached the configured max_steps.
+PASS 5: Agent stopped after exactly 3 model calls.
+PASS 6: Tool activity was captured in the trace.
+PASS 7: max_steps result was written to JSONL.
+
+FINAL SUMMARY: 2/2 required offline tests passed.
+PASS: Safety-rule blocking verified.
+PASS: MockModel max_steps enforcement verified.

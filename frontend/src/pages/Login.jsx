@@ -30,7 +30,7 @@ function Login({ onLogin }) {
   return (
     <main className="auth-page">
       <section className="card auth-card">
-        <p className="eyebrow">DATA 260 · Homework 4</p>
+        <p className="eyebrow">DATA 260 · Homework 5</p>
         <h1>Municipal Transit Incident Manager</h1>
 
         <p className="muted">

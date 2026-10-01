@@ -1,0 +1,248 @@
+{
+  "meals_server": {
+    "search_meals_by_name": [
+      {
+        "id": "52771",
+        "name": "Spicy Arrabiata Penne",
+        "area": "Italian",
+        "category": "Vegetarian",
+        "thumb": "https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg"
+      }
+    ],
+    "meals_by_ingredient": [
+      {
+        "id": "52940",
+        "name": "Brown Stew Chicken",
+        "thumb": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg"
+      },
+      {
+        "id": "53161",
+        "name": "Chicken & chorizo rice pot",
+        "thumb": "https://www.themealdb.com/images/media/meals/fk80jp1763280767.jpg"
+      },
+      {
+        "id": "52846",
+        "name": "Chicken & mushroom Hotpot",
+        "thumb": "https://www.themealdb.com/images/media/meals/uuuspp1511297945.jpg"
+      }
+    ],
+    "random_meal": {
+      "id": "52932",
+      "name": "Pouding chomeur",
+      "category": "Dessert",
+      "area": "Canadian",
+      "instructions": "In a large bowl, with an electric mixer, mix the butter and sugar till the mix is light.\r\nAdd eggs and vanilla and mix.\r\nIn another bowl, mix flour and baking powder.\r\nAlternate flour mix and milk to the butter mix.\r\nPour into a 13 inch by 9 inch greased pan.\r\nMAPLE SAUCE.\r\nIn a large casserole, bring to boil the syrup, brown sugar, cream and butter and constantly stir.\r\nReduce heat and and gently cook 2 minutes or till sauce has reduced a little bit.\r\nPour sauce gently over cake.\r\nBake at 325\u00b0f (160\u00b0c) about 35 minutes or till cake is light brown and when toothpick inserted comes out clean.",
+      "image": "https://www.themealdb.com/images/media/meals/yqqqwu1511816912.jpg",
+      "source": "http://www.geniuskitchen.com/recipe/pouding-chomeur-poor-mans-pudding-with-maple-syrup-sauce-218797",
+      "youtube": "https://www.youtube.com/watch?v=WFvj71RZYPc",
+      "ingredients": [
+        {
+          "name": "Butter",
+          "measure": "\u00bd cup"
+        },
+        {
+          "name": "Sugar",
+          "measure": "1 cup"
+        },
+        {
+          "name": "Eggs",
+          "measure": "2"
+        },
+        {
+          "name": "Vanilla Extract",
+          "measure": "1 tsp"
+        },
+        {
+          "name": "Flour",
+          "measure": "2 cups"
+        },
+        {
+          "name": "Baking Powder",
+          "measure": "1 tsp"
+        },
+        {
+          "name": "Milk",
+          "measure": "1 1/4 cup"
+        },
+        {
+          "name": "Maple Syrup",
+          "measure": "1 1/2 cup"
+        },
+        {
+          "name": "Brown Sugar",
+          "measure": "1 1/2 cup"
+        },
+        {
+          "name": "Single Cream",
+          "measure": "1 1/2 cup"
+        },
+        {
+          "name": "Butter",
+          "measure": "1/3 cup"
+        }
+      ]
+    },
+    "meal_details": {
+      "id": "52771",
+      "name": "Spicy Arrabiata Penne",
+      "category": "Vegetarian",
+      "area": "Italian",
+      "instructions": "Bring a large pot of water to a boil. Add kosher salt to the boiling water, then add the pasta. Cook according to the package instructions, about 9 minutes.\r\nIn a large skillet over medium-high heat, add the olive oil and heat until the oil starts to shimmer. Add the garlic and cook, stirring, until fragrant, 1 to 2 minutes. Add the chopped tomatoes, red chile flakes, Italian seasoning and salt and pepper to taste. Bring to a boil and cook for 5 minutes. Remove from the heat and add the chopped basil.\r\nDrain the pasta and add it to the sauce. Garnish with Parmigiano-Reggiano flakes and more basil and serve warm.",
+      "image": "https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg",
+      "source": null,
+      "youtube": "https://www.youtube.com/watch?v=1IszT_guI08",
+      "ingredients": [
+        {
+          "name": "penne rigate",
+          "measure": "1 pound"
+        },
+        {
+          "name": "olive oil",
+          "measure": "1/4 cup"
+        },
+        {
+          "name": "garlic",
+          "measure": "3 cloves"
+        },
+        {
+          "name": "chopped tomatoes",
+          "measure": "1 tin"
+        },
+        {
+          "name": "red chilli flakes",
+          "measure": "1/2 teaspoon"
+        },
+        {
+          "name": "italian seasoning",
+          "measure": "1/2 teaspoon"
+        },
+        {
+          "name": "basil",
+          "measure": "6 leaves"
+        },
+        {
+          "name": "Parmigiano-Reggiano",
+          "measure": "sprinkling"
+        }
+      ]
+    }
+  },
+  "s6082_rel_server": {
+    "search_success": {
+      "ok": true,
+      "data": {
+        "query": "Service Delay",
+        "count": 2,
+        "incidents": [
+          {
+            "id": 9,
+            "incident_code": "INC-000009",
+            "incident_title": "Service Delay 0009 at Alum Rock",
+            "route_number": "816",
+            "submitter_email": "dispatcher20@sanjoseca.gov",
+            "description": "Transit service experienced an unexpected delay requiring dispatcher review. Location: Alum Rock. Seeded record number: 9.",
+            "category": "Service Delay",
+            "affected_vehicle_count": 1,
+            "agency_id": 1,
+            "agency": {
+              "id": 1,
+              "agency_name": "Santa Clara Valley Transportation Authority",
+              "service_area": "Santa Clara County",
+              "contact_email": "operations@vta.org"
+            },
+            "created_at": "2026-09-23T21:31:27",
+            "updated_at": "2026-09-29T11:59:56"
+          },
+          {
+            "id": 13,
+            "incident_code": "INC-000013",
+            "incident_title": "Service Delay 0013 at Mountain View",
+            "route_number": "70",
+            "submitter_email": "dispatcher10@sanjoseca.gov",
+            "description": "A traffic condition affected normal service and required a temporary route adjustment. Location: Mountain View. Seeded record number: 13.",
+            "category": "Service Delay",
+            "affected_vehicle_count": 1,
+            "agency_id": 1,
+            "agency": {
+              "id": 1,
+              "agency_name": "Santa Clara Valley Transportation Authority",
+              "service_area": "Santa Clara County",
+              "contact_email": "operations@vta.org"
+            },
+            "created_at": "2026-09-23T21:31:27",
+            "updated_at": "2026-09-29T11:59:56"
+          }
+        ]
+      },
+      "error": null
+    },
+    "search_invalid": {
+      "ok": false,
+      "data": {},
+      "error": "limit must be between 1 and 50"
+    },
+    "detail_success": {
+      "ok": true,
+      "data": {
+        "id": 1,
+        "incident_code": "INC-000001",
+        "incident_title": "Vehicle Breakdown 0001 at Alum Rock",
+        "route_number": "804",
+        "submitter_email": "dispatcher2@sanjoseca.gov",
+        "description": "A traffic condition affected normal service and required a temporary route adjustment. Location: Alum Rock. Seeded record number: 1.",
+        "category": "Vehicle Breakdown",
+        "affected_vehicle_count": 1,
+        "agency_id": 1,
+        "agency": {
+          "id": 1,
+          "agency_name": "Santa Clara Valley Transportation Authority",
+          "service_area": "Santa Clara County",
+          "contact_email": "operations@vta.org"
+        },
+        "created_at": "2026-09-23T21:31:27",
+        "updated_at": "2026-09-29T11:59:56"
+      },
+      "error": null
+    },
+    "detail_invalid": {
+      "ok": false,
+      "data": {},
+      "error": "incident_id must be a positive integer"
+    },
+    "aggregate_success": {
+      "ok": true,
+      "data": {
+        "group_by": "category",
+        "total_incidents": 5000,
+        "groups": [
+          {
+            "group": "Vehicle Breakdown",
+            "incident_count": 1273,
+            "affected_vehicle_count": 1273
+          },
+          {
+            "group": "Traffic Collision",
+            "incident_count": 1271,
+            "affected_vehicle_count": 1271
+          },
+          {
+            "group": "Service Delay",
+            "incident_count": 1249,
+            "affected_vehicle_count": 1249
+          },
+          {
+            "group": "Safety Incident",
+            "incident_count": 1207,
+            "affected_vehicle_count": 1207
+          }
+        ]
+      },
+      "error": null
+    },
+    "aggregate_invalid": {
+      "ok": false,
+      "data": {},
+      "error": "group_by must be either 'category' or 'agency'"
+    }
+  }
+}

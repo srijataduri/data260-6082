@@ -1,0 +1,102 @@
+===== HW5 Part 1 Backend Verification =====
+Tue Sep 29 22:40:17 PDT 2026
+Transit agencies: 1
+Incidents: 5000
+Agency: Santa Clara Valley Transportation Authority
+Incidents related to agency 1: 5000
+Deleted test incidents remaining: 0
+PASS: HW5 Part 1 database verification succeeded.
+
+===== HW5 Part 1 Frontend Verification =====
+Tue Sep 29 22:43:23 PDT 2026
+
+> frontend@0.0.0 build
+> vite build
+
+vite v8.3.0 building client environment for production...
+transforming...
+✓ 99 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB │ gzip:   0.29 kB
+dist/assets/index-Ds3sxHxS.css    4.68 kB │ gzip:   1.64 kB
+dist/assets/index-CFxQnx00.js   359.56 kB │ gzip: 114.65 kB
+
+✓ built in 118ms
+
+> frontend@0.0.0 lint
+> oxlint
+
+Found 0 warnings and 0 errors.
+Finished in 24ms on 14 files with 104 rules using 8 threads.
+
+===== Remaining HW4 Labels =====
+
+===== HW5 Part 2 MCP Verification =====
+Wed Sep 30 12:56:14 PDT 2026
+
+Meals MCP server: meals
+Meals tool count: 4
+Domain MCP server: s6082_rel
+Domain tool count: 3
+
+Meals tools verified:
+- search_meals_by_name
+- meals_by_ingredient
+- random_meal
+- meal_details
+
+Domain tools verified:
+- search_incidents: success and invalid limit
+- incident_detail: success and invalid ID
+- aggregate_incidents: success and invalid group
+
+Domain response envelope verified:
+{"ok": boolean, "data": object, "error": string-or-null}
+
+Database records aggregated: 5000
+Inspector screenshots verified: 10
+Raw results: reports/hw05/raw/part2_mcp_results.json
+PASS: HW5 Part 2 MCP verification succeeded.
+
+===== HW5 Part 3 Retry Verification =====
+Wed Sep 30 13:18:21 PDT 2026
+
+VERIFY_SEED: 266082
+Maximum attempts: 3
+Timeout per attempt: 0.25 seconds
+Backoff delays: 0.01 and 0.02 seconds
+
+Required demonstrations:
+- PASS: Success on first attempt
+- PASS: Failure followed by retry success
+- PASS: Clean failure after all retries
+
+Experiment:
+- 0% failure: 100.00% success, mean 0.003 ms, p99 0.025 ms
+- 20% failure: 100.00% success, mean 2.854 ms, p99 32.241 ms
+- 50% failure: 88.00% success, mean 11.165 ms, p99 33.029 ms
+- Total calls: 150
+- Calls per failure rate: 50
+
+PASS: All failure sequences reproduced with seed 266082.
+PASS: HW5 Part 3 retry verification succeeded.
+
+===== HW5 Part 4 Safe Dispatcher Verification =====
+Wed Sep 30 13:25:36 PDT 2026
+
+Approved tool allowlist:
+- search_incidents
+- incident_detail
+- aggregate_incidents
+
+Offline tests:
+- Valid and invalid search
+- Valid and invalid detail
+- Valid and invalid aggregation
+- Unknown tool blocked
+- Missing input handled
+- Tool exception handled safely
+
+FINAL SUMMARY: 9/9 tests passed
+PASS: HW5 Part 4 safe dispatcher verification succeeded.

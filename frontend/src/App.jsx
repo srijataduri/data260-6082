@@ -3,6 +3,7 @@ import {
   useEffect,
   useState,
 } from "react";
+import { useDispatch, useSelector } from "react-redux";
 import {
   BrowserRouter,
   Navigate,
@@ -13,19 +14,29 @@ import {
 import "./App.css";
 
 import {
-  createIncident,
-  deleteIncident,
   getAuthenticationStatus,
-  getIncidents,
   login,
   logout,
-  updateIncident,
 } from "./api";
+
+import Agencies from "./pages/Agencies";
 import CreateRecord from "./pages/CreateRecord";
 import DeleteRecord from "./pages/DeleteRecord";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
 import UpdateRecord from "./pages/UpdateRecord";
+
+import {
+  resetAgencies,
+} from "./store/agenciesSlice";
+
+import {
+  addIncident,
+  editIncident,
+  fetchIncidents,
+  removeIncident,
+  resetIncidents,
+} from "./store/incidentsSlice";
 
 
 function ProtectedRoute({ user, children }) {
@@ -38,8 +49,13 @@ function ProtectedRoute({ user, children }) {
 
 
 function App() {
+  const dispatch = useDispatch();
+
+  const incidents = useSelector(
+    (state) => state.incidents.items,
+  );
+
   const [user, setUser] = useState(null);
-  const [incidents, setIncidents] = useState([]);
   const [checkingAuthentication, setCheckingAuthentication] =
     useState(true);
 
@@ -59,10 +75,8 @@ function App() {
   }, []);
 
   const refreshIncidents = useCallback(async () => {
-    const records = await getIncidents(50);
-    setIncidents(records);
-    return records;
-  }, []);
+    return dispatch(fetchIncidents(50)).unwrap();
+  }, [dispatch]);
 
   async function handleLogin(email, password) {
     const result = await login(email, password);
@@ -73,29 +87,25 @@ function App() {
   async function handleLogout() {
     await logout();
     setUser(null);
-    setIncidents([]);
+    dispatch(resetIncidents());
+    dispatch(resetAgencies());
   }
 
   async function handleCreate(incident) {
-    const createdIncident = await createIncident(incident);
-    await refreshIncidents();
-    return createdIncident;
+    return dispatch(addIncident(incident)).unwrap();
   }
 
   async function handleUpdate(incidentId, incident) {
-    const updatedIncident = await updateIncident(
-      incidentId,
-      incident,
-    );
-
-    await refreshIncidents();
-    return updatedIncident;
+    return dispatch(
+      editIncident({
+        incidentId,
+        incident,
+      }),
+    ).unwrap();
   }
 
   async function handleDelete(incidentId) {
-    const result = await deleteIncident(incidentId);
-    await refreshIncidents();
-    return result;
+    return dispatch(removeIncident(incidentId)).unwrap();
   }
 
   if (checkingAuthentication) {
@@ -180,6 +190,18 @@ function App() {
         />
 
         <Route
+          path="/agencies"
+          element={
+            <ProtectedRoute user={user}>
+              <Agencies
+                user={user}
+                onLogout={handleLogout}
+              />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
           path="*"
           element={
             <Navigate
@@ -192,5 +214,6 @@ function App() {
     </BrowserRouter>
   );
 }
+
 
 export default App;

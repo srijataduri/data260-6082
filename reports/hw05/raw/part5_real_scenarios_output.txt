@@ -1,0 +1,44 @@
+2026-09-30 13:36:03,673 INFO Incident search completed: query=Service Delay count=2
+2026-09-30 13:36:39,737 INFO Incident detail retrieved: incident_id=1
+2026-09-30 13:37:24,868 INFO Incident aggregation completed: group_by=category
+2026-09-30 13:38:22,011 INFO Incident aggregation completed: group_by=agency
+HW5 Part 5 — Real Ollama Agent Scenarios
+Model: qwen3:8b
+Maximum steps per scenario: 4
+
+===== Scenario 1: search_service_delays =====
+Request: Search the municipal transit incidents for Service Delay and summarize two matching records.
+Status: completed
+Steps: 2
+Tool called: True
+Answer: 1. **Service Delay 0009 at Alum Rock** (Santa Clara Valley Transportation Authority, Route 816): Unexpected delay requiring dispatcher review. 2. **Service Delay 0013 at Mountain View** (Santa Clara Valley Transportation Authority, Route 70): Traffic condition caused temporary route adjustment.
+
+===== Scenario 2: incident_detail =====
+Request: Retrieve municipal transit incident ID 1 and summarize its route, category, and agency.
+Status: completed
+Steps: 2
+Tool called: True
+Answer: Incident ID 1: Route 804, Category Vehicle Breakdown, Agency Santa Clara Valley Transportation Authority.
+
+===== Scenario 3: aggregate_by_category =====
+Request: Aggregate all municipal transit incidents by category and report the incident counts.
+Status: completed
+Steps: 2
+Tool called: True
+Answer: Incident counts by category: Vehicle Breakdown (1273), Traffic Collision (1271), Service Delay (1249), Safety Incident (1207). Total incidents: 5000.
+
+===== Scenario 4: aggregate_by_agency =====
+Request: Aggregate all municipal transit incidents by agency and report the incident totals.
+Status: completed
+Steps: 2
+Tool called: True
+Answer: The Santa Clara Valley Transportation Authority reported 5,000 incidents. This is the total incident count across all agencies.
+
+===== FINAL SUMMARY =====
+Completed scenarios: 4/4
+Scenarios with tool calls: 4/4
+JSONL audit records: 4
+Audit log: reports/hw05/agent_runs.jsonl
+Raw results: reports/hw05/raw/part5_real_scenarios.json
+PASS: All four real Ollama scenarios completed with tool calls.
+PASS: All four scenarios were recorded in agent_runs.jsonl.

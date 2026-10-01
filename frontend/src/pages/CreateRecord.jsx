@@ -1,24 +1,46 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useDispatch, useSelector } from "react-redux";
 
 import Navigation from "../components/Navigation";
+import { fetchAgencies } from "../store/agenciesSlice";
+
 
 const INITIAL_FORM = {
+  incident_code: "",
   incident_title: "",
   route_number: "",
   submitter_email: "",
   description: "",
   category: "Service Delay",
+  affected_vehicle_count: "1",
+  agency_id: "",
 };
+
 
 function CreateRecord({
   user,
   onCreate,
   onLogout,
 }) {
+  const dispatch = useDispatch();
+
+  const agencies = useSelector(
+    (state) => state.agencies.items,
+  );
+  const agencyStatus = useSelector(
+    (state) => state.agencies.status,
+  );
+
   const [form, setForm] = useState(INITIAL_FORM);
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
   const [submitting, setSubmitting] = useState(false);
+
+  useEffect(() => {
+    if (agencyStatus === "idle") {
+      dispatch(fetchAgencies(100));
+    }
+  }, [agencyStatus, dispatch]);
 
   function updateField(event) {
     const { name, value } = event.target;
@@ -33,15 +55,40 @@ function CreateRecord({
     event.preventDefault();
     setError("");
     setSuccess("");
+
+    const selectedAgencyId =
+      form.agency_id ||
+      (agencies.length > 0
+        ? String(agencies[0].id)
+        : "");
+
+    if (!selectedAgencyId) {
+      setError("Create a transit agency before adding incidents.");
+      return;
+    }
+
     setSubmitting(true);
 
     try {
-      const createdIncident = await onCreate(form);
+      const createdIncident = await onCreate({
+        ...form,
+        incident_code: form.incident_code
+          .trim()
+          .toUpperCase(),
+        affected_vehicle_count: Number(
+          form.affected_vehicle_count,
+        ),
+        agency_id: Number(selectedAgencyId),
+      });
 
       setSuccess(
-        `Incident ${createdIncident.id} was created successfully.`,
+        `Incident ${createdIncident.incident_code} was created successfully.`,
       );
-      setForm(INITIAL_FORM);
+
+      setForm({
+        ...INITIAL_FORM,
+        agency_id: selectedAgencyId,
+      });
     } catch (requestError) {
       setError(requestError.message);
     } finally {
@@ -49,18 +96,24 @@ function CreateRecord({
     }
   }
 
+  const effectiveAgencyId =
+    form.agency_id ||
+    (agencies.length > 0
+      ? String(agencies[0].id)
+      : "");
+
   return (
     <>
       <Navigation user={user} onLogout={onLogout} />
 
       <main className="page-shell">
         <section className="card form-card">
-          <p className="eyebrow">Create operation</p>
-          <h2>Create Incident</h2>
+          <p className="eyebrow">HW5 create operation</p>
+          <h2>Create Transit Incident</h2>
 
           <p className="muted">
-            This form sends a protected POST request to FastAPI
-            and stores the resulting record in MySQL.
+            Redux sends this record through an Axios async thunk
+            to FastAPI and MySQL.
           </p>
 
           {success && (
@@ -79,6 +132,21 @@ function CreateRecord({
           )}
 
           <form onSubmit={handleSubmit}>
+            <label htmlFor="incident_code">
+              Incident code
+            </label>
+            <input
+              id="incident_code"
+              name="incident_code"
+              value={form.incident_code}
+              onChange={updateField}
+              placeholder="INC-005001"
+              pattern="[A-Za-z0-9-]+"
+              minLength="5"
+              maxLength="20"
+              required
+            />
+
             <label htmlFor="incident_title">
               Incident title
             </label>
@@ -131,6 +199,46 @@ function CreateRecord({
               <option>Safety Incident</option>
             </select>
 
+            <label htmlFor="affected_vehicle_count">
+              Affected vehicle count
+            </label>
+            <input
+              id="affected_vehicle_count"
+              name="affected_vehicle_count"
+              type="number"
+              min="0"
+              max="1000"
+              value={form.affected_vehicle_count}
+              onChange={updateField}
+              required
+            />
+
+            <label htmlFor="agency_id">
+              Responsible transit agency
+            </label>
+            <select
+              id="agency_id"
+              name="agency_id"
+              value={effectiveAgencyId}
+              onChange={updateField}
+              required
+            >
+              {agencies.length === 0 ? (
+                <option value="">
+                  No transit agencies available
+                </option>
+              ) : (
+                agencies.map((agency) => (
+                  <option
+                    key={agency.id}
+                    value={agency.id}
+                  >
+                    {agency.agency_name} — {agency.service_area}
+                  </option>
+                ))
+              )}
+            </select>
+
             <label htmlFor="description">
               Description
             </label>
@@ -148,9 +256,14 @@ function CreateRecord({
             <button
               className="primary-button"
               type="submit"
-              disabled={submitting}
+              disabled={
+                submitting ||
+                agencies.length === 0
+              }
             >
-              {submitting ? "Creating..." : "Create incident"}
+              {submitting
+                ? "Creating..."
+                : "Create incident"}
             </button>
           </form>
         </section>
@@ -158,5 +271,6 @@ function CreateRecord({
     </>
   );
 }
+
 
 export default CreateRecord;

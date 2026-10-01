@@ -1,11 +1,20 @@
-"""SQLAlchemy models for DATA 260 HW4."""
+"""SQLAlchemy models for DATA 260 HW4 and HW5."""
 
 from __future__ import annotations
 
 from datetime import datetime
 from typing import Optional
 
-from sqlalchemy import DateTime, ForeignKey, Index, String, Text, func
+from sqlalchemy import (
+    DateTime,
+    ForeignKey,
+    Index,
+    Integer,
+    String,
+    Text,
+    func,
+    text,
+)
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from hw4_backend.database import Base
@@ -73,6 +82,46 @@ class UserSession(Base):
     )
 
 
+class TransitAgency(Base):
+    """Transit agency responsible for municipal incidents."""
+
+    __tablename__ = "transit_agencies"
+
+    id: Mapped[int] = mapped_column(
+        primary_key=True,
+        autoincrement=True,
+    )
+    agency_name: Mapped[str] = mapped_column(
+        String(150),
+        nullable=False,
+    )
+    service_area: Mapped[str] = mapped_column(
+        String(200),
+        nullable=False,
+    )
+    contact_email: Mapped[str] = mapped_column(
+        String(255),
+        nullable=False,
+        unique=True,
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime,
+        nullable=False,
+        server_default=func.now(),
+    )
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime,
+        nullable=False,
+        server_default=func.now(),
+        onupdate=func.now(),
+    )
+
+    incidents: Mapped[list["Incident"]] = relationship(
+        back_populates="agency",
+        passive_deletes=True,
+    )
+
+
 class Incident(Base):
     """Primary municipal-transit incident entity."""
 
@@ -84,6 +133,11 @@ class Incident(Base):
     id: Mapped[int] = mapped_column(
         primary_key=True,
         autoincrement=True,
+    )
+    incident_code: Mapped[str] = mapped_column(
+        String(20),
+        nullable=False,
+        unique=True,
     )
     incident_title: Mapped[str] = mapped_column(
         String(200),
@@ -105,12 +159,34 @@ class Incident(Base):
         String(50),
         nullable=False,
     )
+    affected_vehicle_count: Mapped[int] = mapped_column(
+        Integer,
+        nullable=False,
+        default=1,
+        server_default=text("1"),
+    )
+    agency_id: Mapped[int] = mapped_column(
+        ForeignKey(
+            "transit_agencies.id",
+            ondelete="RESTRICT",
+        ),
+        nullable=False,
+    )
     created_at: Mapped[datetime] = mapped_column(
         DateTime,
         nullable=False,
         server_default=func.now(),
     )
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime,
+        nullable=False,
+        server_default=func.now(),
+        onupdate=func.now(),
+    )
 
+    agency: Mapped["TransitAgency"] = relationship(
+        back_populates="incidents",
+    )
     notes: Mapped[list["IncidentNote"]] = relationship(
         back_populates="incident",
         cascade="all, delete-orphan",

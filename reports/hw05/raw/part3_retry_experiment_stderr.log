@@ -1,0 +1,252 @@
+2026-09-30 13:06:28,286 INFO rate_0_call_01 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_02 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_03 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_04 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_05 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_06 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_07 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_08 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_09 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_10 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_11 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_12 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_13 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_14 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_15 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_16 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_17 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_18 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_19 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_20 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_21 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_22 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_23 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_24 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_25 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_26 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_27 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_28 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_29 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_30 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_31 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_32 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_33 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_34 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_35 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_36 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_37 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_38 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_39 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_40 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_41 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_42 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_43 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_44 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_45 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_46 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_47 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_48 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_49 succeeded on attempt 1
+2026-09-30 13:06:28,286 INFO rate_0_call_50 succeeded on attempt 1
+2026-09-30 13:06:28,287 INFO rate_20_call_01 succeeded on attempt 1
+2026-09-30 13:06:28,287 INFO rate_20_call_02 succeeded on attempt 1
+2026-09-30 13:06:28,287 INFO rate_20_call_03 succeeded on attempt 1
+2026-09-30 13:06:28,287 WARNING rate_20_call_04 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,287 INFO rate_20_call_04 retrying after 0.010 seconds
+2026-09-30 13:06:28,298 INFO rate_20_call_04 succeeded on attempt 2
+2026-09-30 13:06:28,299 INFO rate_20_call_05 succeeded on attempt 1
+2026-09-30 13:06:28,299 INFO rate_20_call_06 succeeded on attempt 1
+2026-09-30 13:06:28,299 INFO rate_20_call_07 succeeded on attempt 1
+2026-09-30 13:06:28,299 INFO rate_20_call_08 succeeded on attempt 1
+2026-09-30 13:06:28,299 INFO rate_20_call_09 succeeded on attempt 1
+2026-09-30 13:06:28,299 INFO rate_20_call_10 succeeded on attempt 1
+2026-09-30 13:06:28,299 INFO rate_20_call_11 succeeded on attempt 1
+2026-09-30 13:06:28,299 WARNING rate_20_call_12 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,299 INFO rate_20_call_12 retrying after 0.010 seconds
+2026-09-30 13:06:28,310 INFO rate_20_call_12 succeeded on attempt 2
+2026-09-30 13:06:28,310 INFO rate_20_call_13 succeeded on attempt 1
+2026-09-30 13:06:28,310 INFO rate_20_call_14 succeeded on attempt 1
+2026-09-30 13:06:28,310 INFO rate_20_call_15 succeeded on attempt 1
+2026-09-30 13:06:28,310 INFO rate_20_call_16 succeeded on attempt 1
+2026-09-30 13:06:28,310 WARNING rate_20_call_17 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,310 INFO rate_20_call_17 retrying after 0.010 seconds
+2026-09-30 13:06:28,321 INFO rate_20_call_17 succeeded on attempt 2
+2026-09-30 13:06:28,321 WARNING rate_20_call_18 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,321 INFO rate_20_call_18 retrying after 0.010 seconds
+2026-09-30 13:06:28,332 INFO rate_20_call_18 succeeded on attempt 2
+2026-09-30 13:06:28,332 INFO rate_20_call_19 succeeded on attempt 1
+2026-09-30 13:06:28,332 INFO rate_20_call_20 succeeded on attempt 1
+2026-09-30 13:06:28,332 INFO rate_20_call_21 succeeded on attempt 1
+2026-09-30 13:06:28,332 WARNING rate_20_call_22 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,332 INFO rate_20_call_22 retrying after 0.010 seconds
+2026-09-30 13:06:28,343 INFO rate_20_call_22 succeeded on attempt 2
+2026-09-30 13:06:28,343 INFO rate_20_call_23 succeeded on attempt 1
+2026-09-30 13:06:28,343 INFO rate_20_call_24 succeeded on attempt 1
+2026-09-30 13:06:28,343 INFO rate_20_call_25 succeeded on attempt 1
+2026-09-30 13:06:28,343 INFO rate_20_call_26 succeeded on attempt 1
+2026-09-30 13:06:28,343 WARNING rate_20_call_27 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,343 INFO rate_20_call_27 retrying after 0.010 seconds
+2026-09-30 13:06:28,354 WARNING rate_20_call_27 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,354 INFO rate_20_call_27 retrying after 0.020 seconds
+2026-09-30 13:06:28,375 INFO rate_20_call_27 succeeded on attempt 3
+2026-09-30 13:06:28,375 INFO rate_20_call_28 succeeded on attempt 1
+2026-09-30 13:06:28,375 INFO rate_20_call_29 succeeded on attempt 1
+2026-09-30 13:06:28,375 INFO rate_20_call_30 succeeded on attempt 1
+2026-09-30 13:06:28,375 INFO rate_20_call_31 succeeded on attempt 1
+2026-09-30 13:06:28,375 INFO rate_20_call_32 succeeded on attempt 1
+2026-09-30 13:06:28,375 INFO rate_20_call_33 succeeded on attempt 1
+2026-09-30 13:06:28,375 INFO rate_20_call_34 succeeded on attempt 1
+2026-09-30 13:06:28,375 INFO rate_20_call_35 succeeded on attempt 1
+2026-09-30 13:06:28,375 INFO rate_20_call_36 succeeded on attempt 1
+2026-09-30 13:06:28,375 WARNING rate_20_call_37 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,375 INFO rate_20_call_37 retrying after 0.010 seconds
+2026-09-30 13:06:28,387 INFO rate_20_call_37 succeeded on attempt 2
+2026-09-30 13:06:28,387 INFO rate_20_call_38 succeeded on attempt 1
+2026-09-30 13:06:28,387 INFO rate_20_call_39 succeeded on attempt 1
+2026-09-30 13:06:28,387 INFO rate_20_call_40 succeeded on attempt 1
+2026-09-30 13:06:28,387 INFO rate_20_call_41 succeeded on attempt 1
+2026-09-30 13:06:28,387 WARNING rate_20_call_42 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,387 INFO rate_20_call_42 retrying after 0.010 seconds
+2026-09-30 13:06:28,398 INFO rate_20_call_42 succeeded on attempt 2
+2026-09-30 13:06:28,398 INFO rate_20_call_43 succeeded on attempt 1
+2026-09-30 13:06:28,398 WARNING rate_20_call_44 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,398 INFO rate_20_call_44 retrying after 0.010 seconds
+2026-09-30 13:06:28,409 INFO rate_20_call_44 succeeded on attempt 2
+2026-09-30 13:06:28,409 INFO rate_20_call_45 succeeded on attempt 1
+2026-09-30 13:06:28,409 WARNING rate_20_call_46 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,409 INFO rate_20_call_46 retrying after 0.010 seconds
+2026-09-30 13:06:28,420 INFO rate_20_call_46 succeeded on attempt 2
+2026-09-30 13:06:28,420 INFO rate_20_call_47 succeeded on attempt 1
+2026-09-30 13:06:28,420 INFO rate_20_call_48 succeeded on attempt 1
+2026-09-30 13:06:28,420 WARNING rate_20_call_49 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,420 INFO rate_20_call_49 retrying after 0.010 seconds
+2026-09-30 13:06:28,431 INFO rate_20_call_49 succeeded on attempt 2
+2026-09-30 13:06:28,431 INFO rate_20_call_50 succeeded on attempt 1
+2026-09-30 13:06:28,431 WARNING rate_50_call_01 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,431 INFO rate_50_call_01 retrying after 0.010 seconds
+2026-09-30 13:06:28,442 INFO rate_50_call_01 succeeded on attempt 2
+2026-09-30 13:06:28,442 WARNING rate_50_call_02 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,442 INFO rate_50_call_02 retrying after 0.010 seconds
+2026-09-30 13:06:28,454 WARNING rate_50_call_02 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,454 INFO rate_50_call_02 retrying after 0.020 seconds
+2026-09-30 13:06:28,475 INFO rate_50_call_02 succeeded on attempt 3
+2026-09-30 13:06:28,475 INFO rate_50_call_03 succeeded on attempt 1
+2026-09-30 13:06:28,475 INFO rate_50_call_04 succeeded on attempt 1
+2026-09-30 13:06:28,475 INFO rate_50_call_05 succeeded on attempt 1
+2026-09-30 13:06:28,475 WARNING rate_50_call_06 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,475 INFO rate_50_call_06 retrying after 0.010 seconds
+2026-09-30 13:06:28,486 WARNING rate_50_call_06 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,486 INFO rate_50_call_06 retrying after 0.020 seconds
+2026-09-30 13:06:28,507 INFO rate_50_call_06 succeeded on attempt 3
+2026-09-30 13:06:28,507 WARNING rate_50_call_07 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,507 INFO rate_50_call_07 retrying after 0.010 seconds
+2026-09-30 13:06:28,518 WARNING rate_50_call_07 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,518 INFO rate_50_call_07 retrying after 0.020 seconds
+2026-09-30 13:06:28,539 WARNING rate_50_call_07 attempt 3 failed: attempt 3 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,539 INFO rate_50_call_08 succeeded on attempt 1
+2026-09-30 13:06:28,539 WARNING rate_50_call_09 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,539 INFO rate_50_call_09 retrying after 0.010 seconds
+2026-09-30 13:06:28,551 INFO rate_50_call_09 succeeded on attempt 2
+2026-09-30 13:06:28,551 WARNING rate_50_call_10 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,551 INFO rate_50_call_10 retrying after 0.010 seconds
+2026-09-30 13:06:28,562 WARNING rate_50_call_10 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,562 INFO rate_50_call_10 retrying after 0.020 seconds
+2026-09-30 13:06:28,583 INFO rate_50_call_10 succeeded on attempt 3
+2026-09-30 13:06:28,583 WARNING rate_50_call_11 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,583 INFO rate_50_call_11 retrying after 0.010 seconds
+2026-09-30 13:06:28,594 INFO rate_50_call_11 succeeded on attempt 2
+2026-09-30 13:06:28,594 INFO rate_50_call_12 succeeded on attempt 1
+2026-09-30 13:06:28,595 WARNING rate_50_call_13 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,595 INFO rate_50_call_13 retrying after 0.010 seconds
+2026-09-30 13:06:28,605 INFO rate_50_call_13 succeeded on attempt 2
+2026-09-30 13:06:28,605 WARNING rate_50_call_14 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,605 INFO rate_50_call_14 retrying after 0.010 seconds
+2026-09-30 13:06:28,616 INFO rate_50_call_14 succeeded on attempt 2
+2026-09-30 13:06:28,617 INFO rate_50_call_15 succeeded on attempt 1
+2026-09-30 13:06:28,617 WARNING rate_50_call_16 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,617 INFO rate_50_call_16 retrying after 0.010 seconds
+2026-09-30 13:06:28,628 INFO rate_50_call_16 succeeded on attempt 2
+2026-09-30 13:06:28,628 INFO rate_50_call_17 succeeded on attempt 1
+2026-09-30 13:06:28,628 WARNING rate_50_call_18 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,628 INFO rate_50_call_18 retrying after 0.010 seconds
+2026-09-30 13:06:28,639 WARNING rate_50_call_18 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,639 INFO rate_50_call_18 retrying after 0.020 seconds
+2026-09-30 13:06:28,660 WARNING rate_50_call_18 attempt 3 failed: attempt 3 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,661 INFO rate_50_call_19 succeeded on attempt 1
+2026-09-30 13:06:28,661 INFO rate_50_call_20 succeeded on attempt 1
+2026-09-30 13:06:28,661 INFO rate_50_call_21 succeeded on attempt 1
+2026-09-30 13:06:28,661 INFO rate_50_call_22 succeeded on attempt 1
+2026-09-30 13:06:28,661 INFO rate_50_call_23 succeeded on attempt 1
+2026-09-30 13:06:28,661 WARNING rate_50_call_24 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,661 INFO rate_50_call_24 retrying after 0.010 seconds
+2026-09-30 13:06:28,672 INFO rate_50_call_24 succeeded on attempt 2
+2026-09-30 13:06:28,672 INFO rate_50_call_25 succeeded on attempt 1
+2026-09-30 13:06:28,673 INFO rate_50_call_26 succeeded on attempt 1
+2026-09-30 13:06:28,673 WARNING rate_50_call_27 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,673 INFO rate_50_call_27 retrying after 0.010 seconds
+2026-09-30 13:06:28,684 WARNING rate_50_call_27 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,684 INFO rate_50_call_27 retrying after 0.020 seconds
+2026-09-30 13:06:28,705 WARNING rate_50_call_27 attempt 3 failed: attempt 3 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,706 INFO rate_50_call_28 succeeded on attempt 1
+2026-09-30 13:06:28,706 WARNING rate_50_call_29 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,706 INFO rate_50_call_29 retrying after 0.010 seconds
+2026-09-30 13:06:28,717 INFO rate_50_call_29 succeeded on attempt 2
+2026-09-30 13:06:28,717 WARNING rate_50_call_30 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,717 INFO rate_50_call_30 retrying after 0.010 seconds
+2026-09-30 13:06:28,728 INFO rate_50_call_30 succeeded on attempt 2
+2026-09-30 13:06:28,729 INFO rate_50_call_31 succeeded on attempt 1
+2026-09-30 13:06:28,729 WARNING rate_50_call_32 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,729 INFO rate_50_call_32 retrying after 0.010 seconds
+2026-09-30 13:06:28,740 WARNING rate_50_call_32 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,740 INFO rate_50_call_32 retrying after 0.020 seconds
+2026-09-30 13:06:28,762 INFO rate_50_call_32 succeeded on attempt 3
+2026-09-30 13:06:28,762 WARNING rate_50_call_33 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,762 INFO rate_50_call_33 retrying after 0.010 seconds
+2026-09-30 13:06:28,773 INFO rate_50_call_33 succeeded on attempt 2
+2026-09-30 13:06:28,774 WARNING rate_50_call_34 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,774 INFO rate_50_call_34 retrying after 0.010 seconds
+2026-09-30 13:06:28,784 INFO rate_50_call_34 succeeded on attempt 2
+2026-09-30 13:06:28,785 WARNING rate_50_call_35 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,785 INFO rate_50_call_35 retrying after 0.010 seconds
+2026-09-30 13:06:28,796 WARNING rate_50_call_35 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,796 INFO rate_50_call_35 retrying after 0.020 seconds
+2026-09-30 13:06:28,818 WARNING rate_50_call_35 attempt 3 failed: attempt 3 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,818 WARNING rate_50_call_36 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,818 INFO rate_50_call_36 retrying after 0.010 seconds
+2026-09-30 13:06:28,829 INFO rate_50_call_36 succeeded on attempt 2
+2026-09-30 13:06:28,829 INFO rate_50_call_37 succeeded on attempt 1
+2026-09-30 13:06:28,829 WARNING rate_50_call_38 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,829 INFO rate_50_call_38 retrying after 0.010 seconds
+2026-09-30 13:06:28,840 WARNING rate_50_call_38 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,840 INFO rate_50_call_38 retrying after 0.020 seconds
+2026-09-30 13:06:28,862 INFO rate_50_call_38 succeeded on attempt 3
+2026-09-30 13:06:28,862 WARNING rate_50_call_39 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,862 INFO rate_50_call_39 retrying after 0.010 seconds
+2026-09-30 13:06:28,873 INFO rate_50_call_39 succeeded on attempt 2
+2026-09-30 13:06:28,874 INFO rate_50_call_40 succeeded on attempt 1
+2026-09-30 13:06:28,874 INFO rate_50_call_41 succeeded on attempt 1
+2026-09-30 13:06:28,874 INFO rate_50_call_42 succeeded on attempt 1
+2026-09-30 13:06:28,874 WARNING rate_50_call_43 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,874 INFO rate_50_call_43 retrying after 0.010 seconds
+2026-09-30 13:06:28,885 INFO rate_50_call_43 succeeded on attempt 2
+2026-09-30 13:06:28,885 WARNING rate_50_call_44 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,885 INFO rate_50_call_44 retrying after 0.010 seconds
+2026-09-30 13:06:28,896 WARNING rate_50_call_44 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,896 INFO rate_50_call_44 retrying after 0.020 seconds
+2026-09-30 13:06:28,917 WARNING rate_50_call_44 attempt 3 failed: attempt 3 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,918 WARNING rate_50_call_45 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,918 INFO rate_50_call_45 retrying after 0.010 seconds
+2026-09-30 13:06:28,928 INFO rate_50_call_45 succeeded on attempt 2
+2026-09-30 13:06:28,929 INFO rate_50_call_46 succeeded on attempt 1
+2026-09-30 13:06:28,929 WARNING rate_50_call_47 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,929 INFO rate_50_call_47 retrying after 0.010 seconds
+2026-09-30 13:06:28,940 WARNING rate_50_call_47 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,940 INFO rate_50_call_47 retrying after 0.020 seconds
+2026-09-30 13:06:28,961 INFO rate_50_call_47 succeeded on attempt 3
+2026-09-30 13:06:28,962 INFO rate_50_call_48 succeeded on attempt 1
+2026-09-30 13:06:28,962 WARNING rate_50_call_49 attempt 1 failed: attempt 1 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,962 INFO rate_50_call_49 retrying after 0.010 seconds
+2026-09-30 13:06:28,973 WARNING rate_50_call_49 attempt 2 failed: attempt 2 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,974 INFO rate_50_call_49 retrying after 0.020 seconds
+2026-09-30 13:06:28,994 WARNING rate_50_call_49 attempt 3 failed: attempt 3 failed: reproducibly injected storage failure
+2026-09-30 13:06:28,995 INFO rate_50_call_50 succeeded on attempt 1
