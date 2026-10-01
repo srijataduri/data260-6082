@@ -1,0 +1,19 @@
+DATA 260 Homework 5 Verification
+==========================================
+PASS: Required files — all required files exist
+PASS: Python compilation — 15 Python files compiled
+PASS: Relational database models — agency relationship and HW5 incident fields found
+PASS: Agency and incident API — HW5 agency, incident, and relationship routes found
+PASS: Redux Toolkit — store and incident/agency slices verified
+PASS: TheMealDB MCP server — tool count: 4
+PASS: Domain MCP server — tool count: 3
+PASS: Domain response envelope — ok, data, and error fields found
+PASS: Retry experiment — 150 calls; rate counts={0.0: 50, 0.2: 50, 0.5: 50}
+PASS: Safe dispatcher — allowlist and 9/9 offline tests verified
+PASS: Bounded Ollama agent — 4 scenarios and 4 JSONL records verified
+PASS: Reflection length — 244 words
+PASS: Evidence screenshots — all representative screenshots found
+==========================================
+FINAL SUMMARY: 13/13 checks passed
+Verification file: /Users/srijataduri/Documents/data260-6082/reports/hw05/verification.json
+PASS: Homework 5 verification succeeded.

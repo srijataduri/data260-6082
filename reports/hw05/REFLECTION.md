@@ -1,0 +1,9 @@
+# Homework 5 Reflection
+
+Homework 5 extended the municipal transit incident application from a conventional full-stack system into a safer agentic application. The relational database work reinforced the importance of explicit relationships and validation. Connecting incidents to transit agencies through `agency_id` made the data model more realistic, while preventing deletion of an agency with related incidents protected referential integrity. Redux Toolkit also improved the frontend by centralizing asynchronous state changes for incident and agency CRUD operations.
+
+The MCP implementation demonstrated how external and local capabilities can share a standardized tool interface. TheMealDB server provided experience with an external API, while the domain server exposed controlled search, detail, and aggregation operations over local transit data. Consistent `ok`, `data`, and `error` envelopes made successful and failed calls easier to interpret.
+
+Retry testing showed that bounded exponential backoff improves reliability during temporary failures but cannot eliminate failures at high error rates. In the experiment, the 0% and 20% conditions achieved 100% success, while the 50% condition achieved 88% success and increased latency. This illustrates the tradeoff between recovery and responsiveness.
+
+The most important safety improvement was requiring every domain tool call to pass through the allowlisted `execute_tool()` dispatcher. The agent also applies a domain safety rule, uses `max_steps`, and logs each run to `agent_runs.jsonl`. Offline tests verified that unrelated requests are blocked and a looping `MockModel` stops at the configured limit. A future improvement would add stricter argument schemas, automated log rotation, and broader adversarial safety tests.

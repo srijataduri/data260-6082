@@ -269,3 +269,83 @@ git diff --check
 ```
 
 The final Homework 4 report is available at [`reports/hw04/report.pdf`](reports/hw04/report.pdf).
+
+
+# Homework 5
+
+Homework 5 extends the Municipal Transit Incident Manager with related relational data, Redux Toolkit state management, MCP servers, reproducible retry experiments, a safe tool dispatcher, and a bounded local-model agent.
+
+## Homework 5 Components
+
+- Related `transit_agencies` table with incident foreign keys
+- Unique incident codes and affected-vehicle counts
+- Protected CRUD operations for agencies and incidents
+- Agency-to-incident relationship endpoint
+- Protected deletion when an agency still has incidents
+- Redux Toolkit stores for incident and agency state
+- Four-tool TheMealDB MCP server
+- Three-tool `s6082_rel` municipal-transit MCP server
+- Standard `ok`, `data`, and `error` response envelopes
+- Timeout and bounded exponential-backoff retry policy
+- Reproducible testing at 0%, 20%, and 50% failure rates
+- Safe allowlisted `execute_tool(name, inputs)` dispatcher
+- Offline dispatcher tests for valid and invalid inputs
+- Domain safety rule for municipal-transit analysis
+- Bounded Ollama `qwen3:8b` agent with `max_steps`
+- JSONL audit logging for agent activity
+- Real and offline agent scenarios
+- Automated final verification
+
+## Homework 5 Repository Layout
+
+~~~text
+code/hw5_backend/                    Database migration and agency API
+code/hw5_mcp/meals_server.py         Four-tool TheMealDB MCP server
+code/hw5_mcp/s6082_rel_server.py     Three-tool domain MCP server
+code/hw5_mcp/retry_policy.py         Timeout and retry implementation
+code/hw5_mcp/run_retry_experiment.py Reproducible 150-call experiment
+code/hw5_mcp/safe_dispatcher.py      Allowlisted tool entry point
+code/hw5_mcp/bounded_agent.py        Safe bounded Ollama agent
+code/hw5_mcp/test_safe_dispatcher.py Offline dispatcher tests
+code/hw5_mcp/test_bounded_agent.py   Offline safety and max-step tests
+code/hw5_mcp/run_agent_scenarios.py  Four real Ollama scenarios
+code/verify_hw05.py                  Automated final verification
+frontend/src/store/                  Redux Toolkit store and slices
+reports/hw05/raw/                    Machine-readable results
+reports/hw05/screenshots/            Application and tool evidence
+reports/hw05/report.pdf              Homework 5 final report
+reports/hw05/METRICS.md              Final metrics
+reports/hw05/TOOL_CONTRACTS.md       Domain tool contracts
+reports/hw05/PART3_ANALYSIS.md       Retry analysis
+reports/hw05/REFLECTION.md           200–300-word reflection
+reports/hw05/AI_USE.md               AI-use disclosure
+reports/hw05/RUN_LOG.txt             Recorded verification output
+reports/hw05/reproducible_run_instructions.md
+                                      Reproduction instructions
+reports/hw05/agent_runs.jsonl         Agent audit records
+reports/hw05/verification.json        Automated verification results
+~~~
+
+## Homework 5 Results
+
+- Final database: 1 transit agency and 5,000 related incidents
+- TheMealDB MCP tools: 4
+- Municipal-transit MCP tools: exactly 3
+- Retry experiment calls: 150
+- Success rate at 0% injected failure: 100%
+- Success rate at 20% injected failure: 100%
+- Success rate at 50% injected failure: 88%
+- Safe dispatcher offline tests: 9/9 passed
+- Real Ollama scenarios: 4/4 completed with tool calls
+- Required bounded-agent offline tests: 2/2 passed
+- Agent audit records: 4
+- Automated final verification: 13/13 checks passed
+
+## Verify Homework 5
+
+~~~bash
+PYTHONPATH=.:code python code/verify_hw05.py
+npm --prefix frontend run lint
+npm --prefix frontend run build
+git diff --check
+~~~
