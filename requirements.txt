@@ -27,3 +27,6 @@ matplotlib==3.11.2
 starlette==0.52.1
 httpx==0.28.1
 mcp[cli]==1.30.0
+
+# DATA 260 HW6 MongoDB dependencies
+pymongo==4.19.0

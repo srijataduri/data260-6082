@@ -21,6 +21,9 @@ from hw4_backend.nplus1 import router as hw4_benchmark_router
 import hw4_backend.models  # Registers the SQLAlchemy models.
 from hw5_backend.agencies import router as hw5_agency_router
 from starlette.middleware.sessions import SessionMiddleware
+from hw6_backend.incident_documents import (
+    router as hw6_incident_router,
+)
 
 PORT_BASE = 8682
 STATIC_DIR = Path(__file__).resolve().parent / "web_application"
@@ -132,6 +135,7 @@ app.include_router(hw4_auth_router)
 app.include_router(hw4_crud_router)
 app.include_router(hw4_benchmark_router)
 app.include_router(hw5_agency_router)
+app.include_router(hw6_incident_router)
 
 app.mount(
     "/static",
