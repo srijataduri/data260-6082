@@ -1,0 +1,119 @@
+Cleared messages: 20
+Cleared summaries: 3
+Cleared episodes: 5
+
+HW6 Part 2 — Ten-Message Memory Demonstration
+User: s6082-memory-user
+Session: s6082-session-001
+
+===== Message 1/10 =====
+User: Remember that I prefer Route 22 for my weekday commute to downtown San Jose.
+Waiting for local Ollama response...
+Assistant: I note your preference for Route 22 during weekday commutes to downtown San Jose. Is there anything specific you need assistance with regarding this route? (e.g., schedule updates, service alerts, or route alternatives).
+Short-term messages used: 0
+Session summary used: False
+Lifetime summary used: False
+Episodic facts used: 0
+
+===== Message 2/10 =====
+User: My usual boarding stop is Alum Rock Transit Center.
+Waiting for local Ollama response...
+Assistant: Your usual boarding stop, Alum Rock Transit Center, is served by Route 22. Is there anything specific you need help with today—such as schedule updates, service alerts, or alternative routes?
+Short-term messages used: 2
+Session summary used: False
+Lifetime summary used: False
+Episodic facts used: 0
+
+===== Message 3/10 =====
+User: I normally leave for work at 8:15 AM.
+Waiting for local Ollama response...
+Assistant: Your 8:15 AM departure time aligns with typical Route 22 schedules from Alum Rock Transit Center. Is there anything specific you need help with today—such as confirming departure times, service alerts, or alternative routes for your commute?
+Short-term messages used: 4
+Session summary used: False
+Lifetime summary used: False
+Episodic facts used: 1
+
+===== Message 4/10 =====
+User: Vehicle breakdown alerts are the most important incident updates for me.
+Waiting for local Ollama response...
+Assistant: I understand that vehicle breakdown alerts are critical for your commute. However, I currently cannot access real-time incident data. For the latest updates on Route 22 or vehicle breakdowns, please check the [Santa Clara County Transit Authority website/app](https://www.scctransit.org) or their service alerts. Would you like help planning an alternate route or adjusting your departure time in case of disruptions?
+Short-term messages used: 6
+Session summary used: False
+Lifetime summary used: False
+Episodic facts used: 2
+
+===== Message 5/10 =====
+User: What transit route do I prefer for my commute?
+Waiting for local Ollama response...
+Assistant: You prefer **Route 22** for your weekday commute to downtown San Jose.
+Short-term messages used: 8
+Session summary used: True
+Lifetime summary used: False
+Episodic facts used: 2
+
+===== Message 6/10 =====
+User: Remember that I want a warning when Route 22 has a service delay.
+Waiting for local Ollama response...
+Assistant: To receive warnings about service delays on Route 22, monitor the **Santa Clara County Transit Authority (SCCTA) website/app** for real-time updates or service alerts. I cannot access live data but can assist you in planning alternate routes or adjusting your departure time if disruptions occur. Let me know if you need further guidance!
+Short-term messages used: 8
+Session summary used: True
+Lifetime summary used: False
+Episodic facts used: 2
+
+===== Message 7/10 =====
+User: I prefer concise transit updates with the route, category, and current status.
+Waiting for local Ollama response...
+Assistant: **Route 22 | Category: Service Delay | Status: Check SCCTA website/app for real-time updates.**
+No live data available. Need help with alternate routes or adjusting your departure time?
+Short-term messages used: 8
+Session summary used: True
+Lifetime summary used: False
+Episodic facts used: 3
+
+===== Message 8/10 =====
+User: My backup route is Route 23 when Route 22 is unavailable.
+Waiting for local Ollama response...
+Assistant: **Route 23 | Backup Route | Status: Available**
+Your backup route is ready if Route 22 experiences disruptions. For real-time updates on Route 22 or 23, check SCCTA’s website/app. Need help adjusting your schedule or exploring alternatives?
+Short-term messages used: 8
+Session summary used: True
+Lifetime summary used: False
+Episodic facts used: 3
+
+===== Message 9/10 =====
+User: What is my usual boarding stop?
+Waiting for local Ollama response...
+Assistant: Your usual boarding stop is **Alum Rock Transit Center**.
+Short-term messages used: 8
+Session summary used: True
+Lifetime summary used: True
+Episodic facts used: 3
+
+===== Message 10/10 =====
+User: Summarize the transit preferences you remember about me.
+Waiting for local Ollama response...
+Assistant: Your transit preferences include:
+- **Preferred Route**: Route 22 (weekday downtown San Jose commutes).
+- **Boarding Stop**: Alum Rock Transit Center.
+- **Departure Time**: 8:15 AM.
+- **Critical Alerts**: Prioritizes vehicle breakdown alerts for Route 22.
+- **Backup Route**: Route 23 (activated if Route 22 is unavailable).
+- **Update Format**: **Route | Category | Status** (e.g., Route 22 | Service Delay | Check SCCTA website/app).
+- **Real-Time Data**: SCCTA website/app for live updates (no direct access).
+- **Support Needed**: Assistance with alternate routes, schedule adjustments, or departure time changes during disruptions.
+- **Unresolved**: No confirmation yet on needing alternate routes or time adjustments.
+Short-term messages used: 8
+Session summary used: True
+Lifetime summary used: True
+Episodic facts used: 3
+
+===== FINAL SUMMARY =====
+User messages sent: 10
+Stored total messages: 20
+Stored summaries: 3
+Stored episodes: 5
+Memory API recent messages: 16
+Aggregate daily rows: 1
+PASS: Ten-message conversation completed.
+PASS: Short-, long-, and episodic memory were stored.
+PASS: Memory and aggregate results were saved.

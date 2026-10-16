@@ -1,0 +1,29 @@
+{
+  "user_id": "s6082-memory-user",
+  "daily_message_counts": [
+    {
+      "date": "2026-10-16",
+      "count": 20
+    }
+  ],
+  "recent_summaries": [
+    {
+      "session_id": null,
+      "scope": "user",
+      "text": "**Lifetime User Summary**  \n- **Preferred Route**: Route 22 (weekday downtown San Jose commutes).  \n- **Boarding Stop**: Alum Rock Transit Center.  \n- **Departure Time**: 8:15 AM.  \n- **Critical Alerts**: Prioritizes vehicle breakdown alerts for Route 22.  \n- **Backup Route**: Route 23 (activated if Route 22 is unavailable).  \n- **Preferred Update Format**: **Route | Category | Status** (e.g., Route 22 | Service Delay | Check SCCTA website/app).  \n- **Real-Time Data**: SCCTA website/app provides incident updates (no direct real-time access).  \n- **Support Needed**: Assistance with alternate routes, schedule adjustments, or departure time changes during disruptions.  \n- **Unresolved**: User has not confirmed need for alternate routes or time adjustments.  \n\n*Stable preferences preserved; unresolved questions noted for follow-up.*",
+      "created_at": "2026-10-16T04:15:59.653000Z"
+    },
+    {
+      "session_id": "s6082-session-001",
+      "scope": "session",
+      "text": "- **Preferred Route**: Route 22 for weekday commutes to downtown San Jose.  \n- **Boarding Stop**: Alum Rock Transit Center.  \n- **Departure Time**: 8:15 AM.  \n- **Critical Alerts**: Prioritizes vehicle breakdown alerts for Route 22.  \n- **Backup Route**: Route 23 (activated if Route 22 is unavailable).  \n- **Concise Updates**: Prefers format: **Route | Category | Status** (e.g., Route 22 | Service Delay | Check SCCTA website/app).  \n- **Unresolved**: Assistant cannot access real-time incident data; user must check SCCTA\u2019s website/app for live updates.  \n- **Support Needed**: Assistance with alternate routes, schedule adjustments, or departure time changes during disruptions.",
+      "created_at": "2026-10-16T04:14:46.633000Z"
+    },
+    {
+      "session_id": "s6082-session-001",
+      "scope": "session",
+      "text": "- **User Preferences**:  \n  - Prefers **Route 22** for weekday commutes to downtown San Jose.  \n  - Boards at **Alum Rock Transit Center**.  \n  - Leaves for work at **8:15 AM**.  \n\n- **Key Needs**:  \n  - Prioritizes **vehicle breakdown alerts** for incident updates.  \n\n- **Assistant Actions**:  \n  - Confirmed Route 22 schedule aligns with 8:15 AM departure.  \n  - Directed user to **Santa Clara County Transit Authority (SCCTA) website/app** for real-time alerts (no real-time data access available).  \n  - Offered assistance with **alternate routes** or **departure time adjustments** for disruptions.  \n\n- **Unresolved Questions**:  \n  - User has not yet confirmed whether they need help with alternate routes or adjusting their departure time.",
+      "created_at": "2026-10-16T04:10:26.425000Z"
+    }
+  ]
+}

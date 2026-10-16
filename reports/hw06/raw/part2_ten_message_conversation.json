@@ -1,0 +1,612 @@
+[
+  {
+    "turn": 1,
+    "request": "Remember that I prefer Route 22 for my weekday commute to downtown San Jose.",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "I note your preference for Route 22 during weekday commutes to downtown San Jose. Is there anything specific you need assistance with regarding this route? (e.g., schedule updates, service alerts, or route alternatives).",
+      "memory_used": {
+        "short_term_count": 0,
+        "short_term_messages": [],
+        "session_summary": null,
+        "lifetime_summary": null,
+        "episodic_facts": []
+      }
+    }
+  },
+  {
+    "turn": 2,
+    "request": "My usual boarding stop is Alum Rock Transit Center.",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "Your usual boarding stop, Alum Rock Transit Center, is served by Route 22. Is there anything specific you need help with today\u2014such as schedule updates, service alerts, or alternative routes?",
+      "memory_used": {
+        "short_term_count": 2,
+        "short_term_messages": [
+          {
+            "role": "user",
+            "content": "Remember that I prefer Route 22 for my weekday commute to downtown San Jose.",
+            "created_at": "2026-10-16T04:06:13.122000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "I note your preference for Route 22 during weekday commutes to downtown San Jose. Is there anything specific you need assistance with regarding this route? (e.g., schedule updates, service alerts, or route alternatives).",
+            "created_at": "2026-10-16T04:06:41.821000Z"
+          }
+        ],
+        "session_summary": null,
+        "lifetime_summary": null,
+        "episodic_facts": []
+      }
+    }
+  },
+  {
+    "turn": 3,
+    "request": "I normally leave for work at 8:15 AM.",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "Your 8:15 AM departure time aligns with typical Route 22 schedules from Alum Rock Transit Center. Is there anything specific you need help with today\u2014such as confirming departure times, service alerts, or alternative routes for your commute?",
+      "memory_used": {
+        "short_term_count": 4,
+        "short_term_messages": [
+          {
+            "role": "user",
+            "content": "Remember that I prefer Route 22 for my weekday commute to downtown San Jose.",
+            "created_at": "2026-10-16T04:06:13.122000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "I note your preference for Route 22 during weekday commutes to downtown San Jose. Is there anything specific you need assistance with regarding this route? (e.g., schedule updates, service alerts, or route alternatives).",
+            "created_at": "2026-10-16T04:06:41.821000Z"
+          },
+          {
+            "role": "user",
+            "content": "My usual boarding stop is Alum Rock Transit Center.",
+            "created_at": "2026-10-16T04:07:09.681000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "Your usual boarding stop, Alum Rock Transit Center, is served by Route 22. Is there anything specific you need help with today\u2014such as schedule updates, service alerts, or alternative routes?",
+            "created_at": "2026-10-16T04:07:30.986000Z"
+          }
+        ],
+        "session_summary": null,
+        "lifetime_summary": null,
+        "episodic_facts": [
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User's usual boarding stop is Alum Rock Transit Center",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:07:52.559000Z",
+            "similarity": 0.161828
+          }
+        ]
+      }
+    }
+  },
+  {
+    "turn": 4,
+    "request": "Vehicle breakdown alerts are the most important incident updates for me.",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "I understand that vehicle breakdown alerts are critical for your commute. However, I currently cannot access real-time incident data. For the latest updates on Route 22 or vehicle breakdowns, please check the [Santa Clara County Transit Authority website/app](https://www.scctransit.org) or their service alerts. Would you like help planning an alternate route or adjusting your departure time in case of disruptions?",
+      "memory_used": {
+        "short_term_count": 6,
+        "short_term_messages": [
+          {
+            "role": "user",
+            "content": "Remember that I prefer Route 22 for my weekday commute to downtown San Jose.",
+            "created_at": "2026-10-16T04:06:13.122000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "I note your preference for Route 22 during weekday commutes to downtown San Jose. Is there anything specific you need assistance with regarding this route? (e.g., schedule updates, service alerts, or route alternatives).",
+            "created_at": "2026-10-16T04:06:41.821000Z"
+          },
+          {
+            "role": "user",
+            "content": "My usual boarding stop is Alum Rock Transit Center.",
+            "created_at": "2026-10-16T04:07:09.681000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "Your usual boarding stop, Alum Rock Transit Center, is served by Route 22. Is there anything specific you need help with today\u2014such as schedule updates, service alerts, or alternative routes?",
+            "created_at": "2026-10-16T04:07:30.986000Z"
+          },
+          {
+            "role": "user",
+            "content": "I normally leave for work at 8:15 AM.",
+            "created_at": "2026-10-16T04:07:52.581000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "Your 8:15 AM departure time aligns with typical Route 22 schedules from Alum Rock Transit Center. Is there anything specific you need help with today\u2014such as confirming departure times, service alerts, or alternative routes for your commute?",
+            "created_at": "2026-10-16T04:08:11.151000Z"
+          }
+        ],
+        "session_summary": null,
+        "lifetime_summary": null,
+        "episodic_facts": [
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User's usual boarding stop is Alum Rock Transit Center",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:07:52.559000Z",
+            "similarity": 0.198843
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User leaves for work at 8:15 AM",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:08:32.738000Z",
+            "similarity": 0.067423
+          }
+        ]
+      }
+    }
+  },
+  {
+    "turn": 5,
+    "request": "What transit route do I prefer for my commute?",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "You prefer **Route 22** for your weekday commute to downtown San Jose.",
+      "memory_used": {
+        "short_term_count": 8,
+        "short_term_messages": [
+          {
+            "role": "user",
+            "content": "Remember that I prefer Route 22 for my weekday commute to downtown San Jose.",
+            "created_at": "2026-10-16T04:06:13.122000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "I note your preference for Route 22 during weekday commutes to downtown San Jose. Is there anything specific you need assistance with regarding this route? (e.g., schedule updates, service alerts, or route alternatives).",
+            "created_at": "2026-10-16T04:06:41.821000Z"
+          },
+          {
+            "role": "user",
+            "content": "My usual boarding stop is Alum Rock Transit Center.",
+            "created_at": "2026-10-16T04:07:09.681000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "Your usual boarding stop, Alum Rock Transit Center, is served by Route 22. Is there anything specific you need help with today\u2014such as schedule updates, service alerts, or alternative routes?",
+            "created_at": "2026-10-16T04:07:30.986000Z"
+          },
+          {
+            "role": "user",
+            "content": "I normally leave for work at 8:15 AM.",
+            "created_at": "2026-10-16T04:07:52.581000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "Your 8:15 AM departure time aligns with typical Route 22 schedules from Alum Rock Transit Center. Is there anything specific you need help with today\u2014such as confirming departure times, service alerts, or alternative routes for your commute?",
+            "created_at": "2026-10-16T04:08:11.151000Z"
+          },
+          {
+            "role": "user",
+            "content": "Vehicle breakdown alerts are the most important incident updates for me.",
+            "created_at": "2026-10-16T04:08:32.764000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "I understand that vehicle breakdown alerts are critical for your commute. However, I currently cannot access real-time incident data. For the latest updates on Route 22 or vehicle breakdowns, please check the [Santa Clara County Transit Authority website/app](https://www.scctransit.org) or their service alerts. Would you like help planning an alternate route or adjusting your departure time in case of disruptions?",
+            "created_at": "2026-10-16T04:08:53.531000Z"
+          }
+        ],
+        "session_summary": "- **User Preferences**:  \n  - Prefers **Route 22** for weekday commutes to downtown San Jose.  \n  - Boards at **Alum Rock Transit Center**.  \n  - Leaves for work at **8:15 AM**.  \n\n- **Key Needs**:  \n  - Prioritizes **vehicle breakdown alerts** for incident updates.  \n\n- **Assistant Actions**:  \n  - Confirmed Route 22 schedule aligns with 8:15 AM departure.  \n  - Directed user to **Santa Clara County Transit Authority (SCCTA) website/app** for real-time alerts (no real-time data access available).  \n  - Offered assistance with **alternate routes** or **departure time adjustments** for disruptions.  \n\n- **Unresolved Questions**:  \n  - User has not yet confirmed whether they need help with alternate routes or adjusting their departure time.",
+        "lifetime_summary": null,
+        "episodic_facts": [
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User's usual boarding stop is Alum Rock Transit Center",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:07:52.559000Z",
+            "similarity": 0.313674
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User leaves for work at 8:15 AM",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:08:32.738000Z",
+            "similarity": 0.023858
+          }
+        ]
+      }
+    }
+  },
+  {
+    "turn": 6,
+    "request": "Remember that I want a warning when Route 22 has a service delay.",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "To receive warnings about service delays on Route 22, monitor the **Santa Clara County Transit Authority (SCCTA) website/app** for real-time updates or service alerts. I cannot access live data but can assist you in planning alternate routes or adjusting your departure time if disruptions occur. Let me know if you need further guidance!",
+      "memory_used": {
+        "short_term_count": 8,
+        "short_term_messages": [
+          {
+            "role": "user",
+            "content": "My usual boarding stop is Alum Rock Transit Center.",
+            "created_at": "2026-10-16T04:07:09.681000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "Your usual boarding stop, Alum Rock Transit Center, is served by Route 22. Is there anything specific you need help with today\u2014such as schedule updates, service alerts, or alternative routes?",
+            "created_at": "2026-10-16T04:07:30.986000Z"
+          },
+          {
+            "role": "user",
+            "content": "I normally leave for work at 8:15 AM.",
+            "created_at": "2026-10-16T04:07:52.581000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "Your 8:15 AM departure time aligns with typical Route 22 schedules from Alum Rock Transit Center. Is there anything specific you need help with today\u2014such as confirming departure times, service alerts, or alternative routes for your commute?",
+            "created_at": "2026-10-16T04:08:11.151000Z"
+          },
+          {
+            "role": "user",
+            "content": "Vehicle breakdown alerts are the most important incident updates for me.",
+            "created_at": "2026-10-16T04:08:32.764000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "I understand that vehicle breakdown alerts are critical for your commute. However, I currently cannot access real-time incident data. For the latest updates on Route 22 or vehicle breakdowns, please check the [Santa Clara County Transit Authority website/app](https://www.scctransit.org) or their service alerts. Would you like help planning an alternate route or adjusting your departure time in case of disruptions?",
+            "created_at": "2026-10-16T04:08:53.531000Z"
+          },
+          {
+            "role": "user",
+            "content": "What transit route do I prefer for my commute?",
+            "created_at": "2026-10-16T04:10:26.450000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "You prefer **Route 22** for your weekday commute to downtown San Jose.",
+            "created_at": "2026-10-16T04:10:49.185000Z"
+          }
+        ],
+        "session_summary": "- **User Preferences**:  \n  - Prefers **Route 22** for weekday commutes to downtown San Jose.  \n  - Boards at **Alum Rock Transit Center**.  \n  - Leaves for work at **8:15 AM**.  \n\n- **Key Needs**:  \n  - Prioritizes **vehicle breakdown alerts** for incident updates.  \n\n- **Assistant Actions**:  \n  - Confirmed Route 22 schedule aligns with 8:15 AM departure.  \n  - Directed user to **Santa Clara County Transit Authority (SCCTA) website/app** for real-time alerts (no real-time data access available).  \n  - Offered assistance with **alternate routes** or **departure time adjustments** for disruptions.  \n\n- **Unresolved Questions**:  \n  - User has not yet confirmed whether they need help with alternate routes or adjusting their departure time.",
+        "lifetime_summary": null,
+        "episodic_facts": [
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User's usual boarding stop is Alum Rock Transit Center",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:07:52.559000Z",
+            "similarity": 0.243565
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User leaves for work at 8:15 AM",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:08:32.738000Z",
+            "similarity": 0.166795
+          }
+        ]
+      }
+    }
+  },
+  {
+    "turn": 7,
+    "request": "I prefer concise transit updates with the route, category, and current status.",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "**Route 22 | Category: Service Delay | Status: Check SCCTA website/app for real-time updates.**  \nNo live data available. Need help with alternate routes or adjusting your departure time?",
+      "memory_used": {
+        "short_term_count": 8,
+        "short_term_messages": [
+          {
+            "role": "user",
+            "content": "I normally leave for work at 8:15 AM.",
+            "created_at": "2026-10-16T04:07:52.581000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "Your 8:15 AM departure time aligns with typical Route 22 schedules from Alum Rock Transit Center. Is there anything specific you need help with today\u2014such as confirming departure times, service alerts, or alternative routes for your commute?",
+            "created_at": "2026-10-16T04:08:11.151000Z"
+          },
+          {
+            "role": "user",
+            "content": "Vehicle breakdown alerts are the most important incident updates for me.",
+            "created_at": "2026-10-16T04:08:32.764000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "I understand that vehicle breakdown alerts are critical for your commute. However, I currently cannot access real-time incident data. For the latest updates on Route 22 or vehicle breakdowns, please check the [Santa Clara County Transit Authority website/app](https://www.scctransit.org) or their service alerts. Would you like help planning an alternate route or adjusting your departure time in case of disruptions?",
+            "created_at": "2026-10-16T04:08:53.531000Z"
+          },
+          {
+            "role": "user",
+            "content": "What transit route do I prefer for my commute?",
+            "created_at": "2026-10-16T04:10:26.450000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "You prefer **Route 22** for your weekday commute to downtown San Jose.",
+            "created_at": "2026-10-16T04:10:49.185000Z"
+          },
+          {
+            "role": "user",
+            "content": "Remember that I want a warning when Route 22 has a service delay.",
+            "created_at": "2026-10-16T04:11:11.893000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "To receive warnings about service delays on Route 22, monitor the **Santa Clara County Transit Authority (SCCTA) website/app** for real-time updates or service alerts. I cannot access live data but can assist you in planning alternate routes or adjusting your departure time if disruptions occur. Let me know if you need further guidance!",
+            "created_at": "2026-10-16T04:11:44.319000Z"
+          }
+        ],
+        "session_summary": "- **User Preferences**:  \n  - Prefers **Route 22** for weekday commutes to downtown San Jose.  \n  - Boards at **Alum Rock Transit Center**.  \n  - Leaves for work at **8:15 AM**.  \n\n- **Key Needs**:  \n  - Prioritizes **vehicle breakdown alerts** for incident updates.  \n\n- **Assistant Actions**:  \n  - Confirmed Route 22 schedule aligns with 8:15 AM departure.  \n  - Directed user to **Santa Clara County Transit Authority (SCCTA) website/app** for real-time alerts (no real-time data access available).  \n  - Offered assistance with **alternate routes** or **departure time adjustments** for disruptions.  \n\n- **Unresolved Questions**:  \n  - User has not yet confirmed whether they need help with alternate routes or adjusting their departure time.",
+        "lifetime_summary": null,
+        "episodic_facts": [
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User's usual boarding stop is Alum Rock Transit Center",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:07:52.559000Z",
+            "similarity": 0.327015
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "Route 22",
+            "importance": 1.0,
+            "created_at": "2026-10-16T04:12:16.850000Z",
+            "similarity": 0.195555
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "Service delay",
+            "importance": 1.0,
+            "created_at": "2026-10-16T04:12:16.866000Z",
+            "similarity": 0.144907
+          }
+        ]
+      }
+    }
+  },
+  {
+    "turn": 8,
+    "request": "My backup route is Route 23 when Route 22 is unavailable.",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "**Route 23 | Backup Route | Status: Available**  \nYour backup route is ready if Route 22 experiences disruptions. For real-time updates on Route 22 or 23, check SCCTA\u2019s website/app. Need help adjusting your schedule or exploring alternatives?",
+      "memory_used": {
+        "short_term_count": 8,
+        "short_term_messages": [
+          {
+            "role": "user",
+            "content": "Vehicle breakdown alerts are the most important incident updates for me.",
+            "created_at": "2026-10-16T04:08:32.764000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "I understand that vehicle breakdown alerts are critical for your commute. However, I currently cannot access real-time incident data. For the latest updates on Route 22 or vehicle breakdowns, please check the [Santa Clara County Transit Authority website/app](https://www.scctransit.org) or their service alerts. Would you like help planning an alternate route or adjusting your departure time in case of disruptions?",
+            "created_at": "2026-10-16T04:08:53.531000Z"
+          },
+          {
+            "role": "user",
+            "content": "What transit route do I prefer for my commute?",
+            "created_at": "2026-10-16T04:10:26.450000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "You prefer **Route 22** for your weekday commute to downtown San Jose.",
+            "created_at": "2026-10-16T04:10:49.185000Z"
+          },
+          {
+            "role": "user",
+            "content": "Remember that I want a warning when Route 22 has a service delay.",
+            "created_at": "2026-10-16T04:11:11.893000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "To receive warnings about service delays on Route 22, monitor the **Santa Clara County Transit Authority (SCCTA) website/app** for real-time updates or service alerts. I cannot access live data but can assist you in planning alternate routes or adjusting your departure time if disruptions occur. Let me know if you need further guidance!",
+            "created_at": "2026-10-16T04:11:44.319000Z"
+          },
+          {
+            "role": "user",
+            "content": "I prefer concise transit updates with the route, category, and current status.",
+            "created_at": "2026-10-16T04:12:16.882000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "**Route 22 | Category: Service Delay | Status: Check SCCTA website/app for real-time updates.**  \nNo live data available. Need help with alternate routes or adjusting your departure time?",
+            "created_at": "2026-10-16T04:12:43.051000Z"
+          }
+        ],
+        "session_summary": "- **User Preferences**:  \n  - Prefers **Route 22** for weekday commutes to downtown San Jose.  \n  - Boards at **Alum Rock Transit Center**.  \n  - Leaves for work at **8:15 AM**.  \n\n- **Key Needs**:  \n  - Prioritizes **vehicle breakdown alerts** for incident updates.  \n\n- **Assistant Actions**:  \n  - Confirmed Route 22 schedule aligns with 8:15 AM departure.  \n  - Directed user to **Santa Clara County Transit Authority (SCCTA) website/app** for real-time alerts (no real-time data access available).  \n  - Offered assistance with **alternate routes** or **departure time adjustments** for disruptions.  \n\n- **Unresolved Questions**:  \n  - User has not yet confirmed whether they need help with alternate routes or adjusting their departure time.",
+        "lifetime_summary": null,
+        "episodic_facts": [
+          {
+            "session_id": "s6082-session-001",
+            "fact": "Route 22",
+            "importance": 1.0,
+            "created_at": "2026-10-16T04:12:16.850000Z",
+            "similarity": 0.623755
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User leaves for work at 8:15 AM",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:08:32.738000Z",
+            "similarity": 0.178842
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "Service delay",
+            "importance": 1.0,
+            "created_at": "2026-10-16T04:12:16.866000Z",
+            "similarity": 0.146798
+          }
+        ]
+      }
+    }
+  },
+  {
+    "turn": 9,
+    "request": "What is my usual boarding stop?",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "Your usual boarding stop is **Alum Rock Transit Center**.",
+      "memory_used": {
+        "short_term_count": 8,
+        "short_term_messages": [
+          {
+            "role": "user",
+            "content": "What transit route do I prefer for my commute?",
+            "created_at": "2026-10-16T04:10:26.450000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "You prefer **Route 22** for your weekday commute to downtown San Jose.",
+            "created_at": "2026-10-16T04:10:49.185000Z"
+          },
+          {
+            "role": "user",
+            "content": "Remember that I want a warning when Route 22 has a service delay.",
+            "created_at": "2026-10-16T04:11:11.893000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "To receive warnings about service delays on Route 22, monitor the **Santa Clara County Transit Authority (SCCTA) website/app** for real-time updates or service alerts. I cannot access live data but can assist you in planning alternate routes or adjusting your departure time if disruptions occur. Let me know if you need further guidance!",
+            "created_at": "2026-10-16T04:11:44.319000Z"
+          },
+          {
+            "role": "user",
+            "content": "I prefer concise transit updates with the route, category, and current status.",
+            "created_at": "2026-10-16T04:12:16.882000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "**Route 22 | Category: Service Delay | Status: Check SCCTA website/app for real-time updates.**  \nNo live data available. Need help with alternate routes or adjusting your departure time?",
+            "created_at": "2026-10-16T04:12:43.051000Z"
+          },
+          {
+            "role": "user",
+            "content": "My backup route is Route 23 when Route 22 is unavailable.",
+            "created_at": "2026-10-16T04:13:11.392000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "**Route 23 | Backup Route | Status: Available**  \nYour backup route is ready if Route 22 experiences disruptions. For real-time updates on Route 22 or 23, check SCCTA\u2019s website/app. Need help adjusting your schedule or exploring alternatives?",
+            "created_at": "2026-10-16T04:13:40.710000Z"
+          }
+        ],
+        "session_summary": "- **Preferred Route**: Route 22 for weekday commutes to downtown San Jose.  \n- **Boarding Stop**: Alum Rock Transit Center.  \n- **Departure Time**: 8:15 AM.  \n- **Critical Alerts**: Prioritizes vehicle breakdown alerts for Route 22.  \n- **Backup Route**: Route 23 (activated if Route 22 is unavailable).  \n- **Concise Updates**: Prefers format: **Route | Category | Status** (e.g., Route 22 | Service Delay | Check SCCTA website/app).  \n- **Unresolved**: Assistant cannot access real-time incident data; user must check SCCTA\u2019s website/app for live updates.  \n- **Support Needed**: Assistance with alternate routes, schedule adjustments, or departure time changes during disruptions.",
+        "lifetime_summary": "**Lifetime User Summary**  \n- **Preferred Route**: Route 22 (weekday downtown San Jose commutes).  \n- **Boarding Stop**: Alum Rock Transit Center.  \n- **Departure Time**: 8:15 AM.  \n- **Critical Alerts**: Prioritizes vehicle breakdown alerts for Route 22.  \n- **Backup Route**: Route 23 (activated if Route 22 is unavailable).  \n- **Preferred Update Format**: **Route | Category | Status** (e.g., Route 22 | Service Delay | Check SCCTA website/app).  \n- **Real-Time Data**: SCCTA website/app provides incident updates (no direct real-time access).  \n- **Support Needed**: Assistance with alternate routes, schedule adjustments, or departure time changes during disruptions.  \n- **Unresolved**: User has not confirmed need for alternate routes or time adjustments.  \n\n*Stable preferences preserved; unresolved questions noted for follow-up.*",
+        "episodic_facts": [
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User's usual boarding stop is Alum Rock Transit Center",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:07:52.559000Z",
+            "similarity": 0.640259
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User leaves for work at 8:15 AM",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:08:32.738000Z",
+            "similarity": 0.305264
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "Route 22",
+            "importance": 1.0,
+            "created_at": "2026-10-16T04:12:16.850000Z",
+            "similarity": 0.279342
+          }
+        ]
+      }
+    }
+  },
+  {
+    "turn": 10,
+    "request": "Summarize the transit preferences you remember about me.",
+    "response": {
+      "user_id": "s6082-memory-user",
+      "session_id": "s6082-session-001",
+      "reply": "Your transit preferences include:  \n- **Preferred Route**: Route 22 (weekday downtown San Jose commutes).  \n- **Boarding Stop**: Alum Rock Transit Center.  \n- **Departure Time**: 8:15 AM.  \n- **Critical Alerts**: Prioritizes vehicle breakdown alerts for Route 22.  \n- **Backup Route**: Route 23 (activated if Route 22 is unavailable).  \n- **Update Format**: **Route | Category | Status** (e.g., Route 22 | Service Delay | Check SCCTA website/app).  \n- **Real-Time Data**: SCCTA website/app for live updates (no direct access).  \n- **Support Needed**: Assistance with alternate routes, schedule adjustments, or departure time changes during disruptions.  \n- **Unresolved**: No confirmation yet on needing alternate routes or time adjustments.",
+      "memory_used": {
+        "short_term_count": 8,
+        "short_term_messages": [
+          {
+            "role": "user",
+            "content": "Remember that I want a warning when Route 22 has a service delay.",
+            "created_at": "2026-10-16T04:11:11.893000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "To receive warnings about service delays on Route 22, monitor the **Santa Clara County Transit Authority (SCCTA) website/app** for real-time updates or service alerts. I cannot access live data but can assist you in planning alternate routes or adjusting your departure time if disruptions occur. Let me know if you need further guidance!",
+            "created_at": "2026-10-16T04:11:44.319000Z"
+          },
+          {
+            "role": "user",
+            "content": "I prefer concise transit updates with the route, category, and current status.",
+            "created_at": "2026-10-16T04:12:16.882000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "**Route 22 | Category: Service Delay | Status: Check SCCTA website/app for real-time updates.**  \nNo live data available. Need help with alternate routes or adjusting your departure time?",
+            "created_at": "2026-10-16T04:12:43.051000Z"
+          },
+          {
+            "role": "user",
+            "content": "My backup route is Route 23 when Route 22 is unavailable.",
+            "created_at": "2026-10-16T04:13:11.392000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "**Route 23 | Backup Route | Status: Available**  \nYour backup route is ready if Route 22 experiences disruptions. For real-time updates on Route 22 or 23, check SCCTA\u2019s website/app. Need help adjusting your schedule or exploring alternatives?",
+            "created_at": "2026-10-16T04:13:40.710000Z"
+          },
+          {
+            "role": "user",
+            "content": "What is my usual boarding stop?",
+            "created_at": "2026-10-16T04:15:59.667000Z"
+          },
+          {
+            "role": "assistant",
+            "content": "Your usual boarding stop is **Alum Rock Transit Center**.",
+            "created_at": "2026-10-16T04:16:16.275000Z"
+          }
+        ],
+        "session_summary": "- **Preferred Route**: Route 22 for weekday commutes to downtown San Jose.  \n- **Boarding Stop**: Alum Rock Transit Center.  \n- **Departure Time**: 8:15 AM.  \n- **Critical Alerts**: Prioritizes vehicle breakdown alerts for Route 22.  \n- **Backup Route**: Route 23 (activated if Route 22 is unavailable).  \n- **Concise Updates**: Prefers format: **Route | Category | Status** (e.g., Route 22 | Service Delay | Check SCCTA website/app).  \n- **Unresolved**: Assistant cannot access real-time incident data; user must check SCCTA\u2019s website/app for live updates.  \n- **Support Needed**: Assistance with alternate routes, schedule adjustments, or departure time changes during disruptions.",
+        "lifetime_summary": "**Lifetime User Summary**  \n- **Preferred Route**: Route 22 (weekday downtown San Jose commutes).  \n- **Boarding Stop**: Alum Rock Transit Center.  \n- **Departure Time**: 8:15 AM.  \n- **Critical Alerts**: Prioritizes vehicle breakdown alerts for Route 22.  \n- **Backup Route**: Route 23 (activated if Route 22 is unavailable).  \n- **Preferred Update Format**: **Route | Category | Status** (e.g., Route 22 | Service Delay | Check SCCTA website/app).  \n- **Real-Time Data**: SCCTA website/app provides incident updates (no direct real-time access).  \n- **Support Needed**: Assistance with alternate routes, schedule adjustments, or departure time changes during disruptions.  \n- **Unresolved**: User has not confirmed need for alternate routes or time adjustments.  \n\n*Stable preferences preserved; unresolved questions noted for follow-up.*",
+        "episodic_facts": [
+          {
+            "session_id": "s6082-session-001",
+            "fact": "User's usual boarding stop is Alum Rock Transit Center",
+            "importance": 0.9,
+            "created_at": "2026-10-16T04:07:52.559000Z",
+            "similarity": 0.326519
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "Route 22",
+            "importance": 1.0,
+            "created_at": "2026-10-16T04:12:16.850000Z",
+            "similarity": 0.175674
+          },
+          {
+            "session_id": "s6082-session-001",
+            "fact": "Route 23 serves as a backup route for Route 22 when it is unavailable",
+            "importance": 1.0,
+            "created_at": "2026-10-16T04:14:03.984000Z",
+            "similarity": 0.110411
+          }
+        ]
+      }
+    }
+  }
+]
