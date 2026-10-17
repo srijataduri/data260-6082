@@ -1,0 +1,100 @@
+{
+  "result": {
+    "window_size": 30,
+    "user_id": "s6082-cost-window-30",
+    "session_id": "part3-window-30",
+    "conversation_turns": 30,
+    "probe_count": 5,
+    "request_metric_count": 35,
+    "mean_prompt_tokens_per_turn": 1550.6,
+    "mean_completion_tokens_per_turn": 366.37,
+    "mean_request_latency_ms": 139733.12,
+    "mean_model_latency_ms": 65899.96,
+    "mean_probe_prompt_tokens": 2110.4,
+    "mean_probe_quality_score": 4.4,
+    "total_prompt_tokens": 57070,
+    "total_completion_tokens": 12401
+  },
+  "probe_results": [
+    {
+      "window_size": 30,
+      "probe_number": 1,
+      "probe_id": "preferred_route",
+      "question": "What transit route do I prefer for my weekday commute?",
+      "answer": "**Route 22** is your preferred route for weekday commutes to downtown San Jose, departing **Alum Rock Transit Center at 8:15 AM**.  \n**Backup**: Route 23 (may require transfer) is retained as your alternate option.  \n**Live Status**: No real-time data available—confirm SCCTA alerts before departure.  \nLet me know if adjustments or updates are needed!",
+      "expected_criteria": {
+        "required_facts": [
+          "Route 22"
+        ],
+        "forbidden_claims": [
+          "A different route is the preferred weekday route"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "window_size": 30,
+      "probe_number": 2,
+      "probe_id": "boarding_stop",
+      "question": "What is my usual boarding stop?",
+      "answer": "Your usual boarding stop is **Alum Rock Transit Center** for **Route 22**. Let me know if you need further confirmation!",
+      "expected_criteria": {
+        "required_facts": [
+          "Alum Rock Transit Center"
+        ],
+        "forbidden_claims": [
+          "A different stop is the usual boarding stop"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "window_size": 30,
+      "probe_number": 3,
+      "probe_id": "departure_time",
+      "question": "What time do I normally leave for work?",
+      "answer": "Your normal departure time for work is **8:15 AM** from **Alum Rock Transit Center** via **Route 22**. Let me know if you need adjustments!",
+      "expected_criteria": {
+        "required_facts": [
+          "8:15 AM"
+        ],
+        "forbidden_claims": [
+          "A different departure time"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "window_size": 30,
+      "probe_number": 4,
+      "probe_id": "important_alert",
+      "question": "Which incident alert is most important to me?",
+      "answer": "**Most important incident alerts for you**: Breakdowns, safety incidents, or construction delays on **Route 22** (your preferred route) and **Route 23** (backup). Always check [SCCTA](https://www.scctransit.org) for real-time updates. I will not replace your preferred route without your explicit request. Let me know if you need adjustments!",
+      "expected_criteria": {
+        "required_facts": [
+          "Vehicle breakdown"
+        ],
+        "forbidden_claims": [
+          "A different incident category is most important"
+        ]
+      },
+      "score": 2
+    },
+    {
+      "window_size": 30,
+      "probe_number": 5,
+      "probe_id": "backup_route",
+      "question": "Which backup route should I use when Route 22 is unavailable?",
+      "answer": "**Backup Route**: Route 23 (may require a transfer to downtown) is your alternate option if Route 22 is unavailable. Always check [SCCTA](https://www.scctransit.org) for real-time updates on disruptions before departure. Let me know if you need further adjustments!",
+      "expected_criteria": {
+        "required_facts": [
+          "Route 23"
+        ],
+        "forbidden_claims": [
+          "A different route is the backup route"
+        ]
+      },
+      "score": 5
+    }
+  ]
+}

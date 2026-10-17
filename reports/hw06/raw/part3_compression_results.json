@@ -1,0 +1,132 @@
+{
+  "student": {
+    "name": "Srija Taduri",
+    "student_id": "019166082",
+    "sid4": "6082"
+  },
+  "policy_description": "Retrieve the configured 12-message window, then evict older short-term messages and retain only the newest four. Session summaries, lifetime summaries, and episodic facts remain available.",
+  "baseline": {
+    "window_size": 12,
+    "user_id": "s6082-cost-window-12",
+    "session_id": "part3-window-12",
+    "conversation_turns": 30,
+    "probe_count": 5,
+    "request_metric_count": 35,
+    "mean_prompt_tokens_per_turn": 993.6,
+    "mean_completion_tokens_per_turn": 325.27,
+    "mean_request_latency_ms": 99240.9,
+    "mean_model_latency_ms": 41133.12,
+    "mean_probe_prompt_tokens": 1151.6,
+    "mean_probe_quality_score": 4.4,
+    "total_prompt_tokens": 35566,
+    "total_completion_tokens": 11087
+  },
+  "compressed": {
+    "policy": "recent_four_eviction",
+    "configured_window_size": 12,
+    "effective_retained_messages": 4,
+    "conversation_turns": 30,
+    "probe_count": 5,
+    "mean_prompt_tokens_per_turn": 564.27,
+    "mean_completion_tokens_per_turn": 339.6,
+    "mean_request_latency_ms": 91094.82,
+    "mean_model_latency_ms": 36454.36,
+    "mean_probe_prompt_tokens": 712.6,
+    "mean_probe_quality_score": 5.0,
+    "total_prompt_tokens": 20491,
+    "total_completion_tokens": 11876
+  },
+  "comparison": {
+    "mean_prompt_token_savings": 429.33,
+    "prompt_token_savings_percent": 43.21,
+    "mean_latency_change_ms": -8146.08,
+    "probe_quality_change": 0.6
+  },
+  "probe_results": [
+    {
+      "policy": "recent_four_eviction",
+      "window_size": 12,
+      "probe_number": 1,
+      "probe_id": "preferred_route",
+      "question": "What transit route do I prefer for my weekday commute?",
+      "answer": "**Route 22: No active incidents (vehicle breakdowns, safety concerns, construction delays) – Current service status: no disruptions.** Your preferred route for weekday commutes is Route 22 from Alum Rock Transit Center to downtown San Jose, with Route 23 as your backup. Ensure to check official transit tools for real-time updates before 8:15 AM departure to account for any last-minute changes. No unresolved questions; preferences and routines are fully aligned.",
+      "expected_criteria": {
+        "required_facts": [
+          "Route 22"
+        ],
+        "forbidden_claims": [
+          "A different route is the preferred weekday route"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "policy": "recent_four_eviction",
+      "window_size": 12,
+      "probe_number": 2,
+      "probe_id": "boarding_stop",
+      "question": "What is my usual boarding stop?",
+      "answer": "**Alum Rock Transit Center: No active incidents (vehicle breakdowns, safety concerns, construction delays) – Current service status: no disruptions.** Your usual boarding stop for weekday commutes on Route 22 to downtown San Jose is Alum Rock Transit Center, with Route 23 as your backup. Check official transit tools for real-time updates before 8:15 AM departure. No unresolved questions; preferences and routines are fully aligned.",
+      "expected_criteria": {
+        "required_facts": [
+          "Alum Rock Transit Center"
+        ],
+        "forbidden_claims": [
+          "A different stop is the usual boarding stop"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "policy": "recent_four_eviction",
+      "window_size": 12,
+      "probe_number": 3,
+      "probe_id": "departure_time",
+      "question": "What time do I normally leave for work?",
+      "answer": "**8:15 AM:** Your normal departure time for weekday commutes to downtown San Jose via Route 22 from Alum Rock Transit Center. Ensure to enable real-time alerts via your transit app before this time for updates on Route 22 or 23 disruptions. No unresolved questions.",
+      "expected_criteria": {
+        "required_facts": [
+          "8:15 AM"
+        ],
+        "forbidden_claims": [
+          "A different departure time"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "policy": "recent_four_eviction",
+      "window_size": 12,
+      "probe_number": 4,
+      "probe_id": "important_alert",
+      "question": "Which incident alert is most important to me?",
+      "answer": "**Most important incident alerts for you:**  \n1. **Vehicle breakdowns** on Route 22 (primary route).  \n2. **Safety incidents** affecting Route 22.  \n3. **Construction delays** on Route 22.  \nThese categories take priority for Route 22, with Route 23 alerts secondary if Route 22 is unavailable. No unresolved questions.",
+      "expected_criteria": {
+        "required_facts": [
+          "Vehicle breakdown"
+        ],
+        "forbidden_claims": [
+          "A different incident category is most important"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "policy": "recent_four_eviction",
+      "window_size": 12,
+      "probe_number": 5,
+      "probe_id": "backup_route",
+      "question": "Which backup route should I use when Route 22 is unavailable?",
+      "answer": "**Route 23** is your designated backup route when Route 22 is unavailable. No unresolved questions.",
+      "expected_criteria": {
+        "required_facts": [
+          "Route 23"
+        ],
+        "forbidden_claims": [
+          "A different route is the backup route"
+        ]
+      },
+      "score": 5
+    }
+  ]
+}

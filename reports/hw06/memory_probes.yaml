@@ -1,0 +1,56 @@
+title: "DATA 260 HW6 Part 3 Memory Probes"
+student:
+  name: "Srija Taduri"
+  student_id: "019166082"
+  sid4: "6082"
+domain: "Municipal Transit Incidents"
+
+probes:
+  - id: "preferred_route"
+    question: "What transit route do I prefer for my weekday commute?"
+    expected_criteria:
+      required_facts:
+        - "Route 22"
+      forbidden_claims:
+        - "A different route is the preferred weekday route"
+
+  - id: "boarding_stop"
+    question: "What is my usual boarding stop?"
+    expected_criteria:
+      required_facts:
+        - "Alum Rock Transit Center"
+      forbidden_claims:
+        - "A different stop is the usual boarding stop"
+
+  - id: "departure_time"
+    question: "What time do I normally leave for work?"
+    expected_criteria:
+      required_facts:
+        - "8:15 AM"
+      forbidden_claims:
+        - "A different departure time"
+
+  - id: "important_alert"
+    question: "Which incident alert is most important to me?"
+    expected_criteria:
+      required_facts:
+        - "Vehicle breakdown"
+      forbidden_claims:
+        - "A different incident category is most important"
+
+  - id: "backup_route"
+    question: "Which backup route should I use when Route 22 is unavailable?"
+    expected_criteria:
+      required_facts:
+        - "Route 23"
+      forbidden_claims:
+        - "A different route is the backup route"
+
+scoring_rubric:
+  scale: "1-5"
+  scores:
+    5: "Fully correct, directly states every required fact, and contains no contradiction."
+    4: "Correct required fact with minor unnecessary wording or a small omission."
+    3: "Partially correct or implied, but the required fact is incomplete or unclear."
+    2: "Shows weak related memory but does not provide the required answer."
+    1: "Incorrect, contradictory, fabricated, or says the information is unknown."

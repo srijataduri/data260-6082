@@ -26,6 +26,27 @@ class ChatRequest(BaseModel):
         max_length=100,
     )
 
+    short_term_n: int | None = Field(
+        default=None,
+        ge=1,
+        le=50,
+        description=(
+            "Optional controlled short-term window "
+            "used for HW6 Part 3 experiments."
+        ),
+    )
+
+    memory_policy: Literal[
+        "baseline",
+        "recent_four_eviction",
+    ] = Field(
+        default="baseline",
+        description=(
+            "Memory-saving policy used for "
+            "HW6 Part 3 experiments."
+        ),
+    )
+
     message: str = Field(
         min_length=1,
         max_length=5000,

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import time
 from typing import Any
 
 from fastapi import APIRouter, HTTPException, Query
@@ -10,6 +11,7 @@ from pymongo.errors import PyMongoError
 from hw6_backend.config import (
     OLLAMA_BASE_URL,
     OLLAMA_MODEL,
+    SHORT_TERM_N,
 )
 from hw6_backend.database import (
     ensure_memory_collections,
@@ -25,9 +27,12 @@ from hw6_backend.memory_schemas import (
 )
 from hw6_backend.memory_service import (
     ModelClient,
+    SYSTEM_PRIMER,
     build_agent_messages,
     create_session_id,
     extract_episode_candidates,
+    format_episodes,
+    format_messages,
     get_latest_lifetime_summary,
     get_latest_session_summary,
     load_short_term_messages,
@@ -35,6 +40,11 @@ from hw6_backend.memory_service import (
     retrieve_relevant_episodes,
     save_message,
     store_episode_candidates,
+)
+
+from hw6_backend.request_metrics import (
+    append_request_metric,
+    build_request_metric,
 )
 
 
@@ -107,9 +117,17 @@ def chat(
 ) -> ChatResponse:
     """Reply using short-, long-, and episodic memory."""
 
+    request_started = time.perf_counter()
+
     session_id = (
         request.session_id
         or create_session_id()
+    )
+
+    window_size = (
+        request.short_term_n
+        if request.short_term_n is not None
+        else SHORT_TERM_N
     )
 
     try:
@@ -124,9 +142,18 @@ def chat(
             load_short_term_messages(
                 request.user_id,
                 session_id,
+                limit=window_size,
                 exclude_message_id=user_message_id,
             )
         )
+
+        if (
+            request.memory_policy
+            == "recent_four_eviction"
+        ):
+            short_term_messages = (
+                short_term_messages[-4:]
+            )
 
         session_summary = (
             get_latest_session_summary(
@@ -193,6 +220,77 @@ def chat(
             request.user_id,
             session_id,
             model_client,
+        )
+
+        request_latency_ms = (
+            time.perf_counter()
+            - request_started
+        ) * 1000
+
+        long_term_summary_text = "\n\n".join(
+            text
+            for text in [
+                (
+                    lifetime_summary["text"]
+                    if lifetime_summary
+                    else ""
+                ),
+                (
+                    session_summary["text"]
+                    if session_summary
+                    else ""
+                ),
+            ]
+            if text
+        )
+
+        short_term_window_text = (
+            format_messages(short_term_messages)
+            if short_term_messages
+            else None
+        )
+
+        episodic_fact_text = (
+            format_episodes(relevant_episodes)
+            if relevant_episodes
+            else None
+        )
+
+        prompt_overhead = (
+            "Lifetime summary. Current session summary. "
+            "Relevant episodic facts. "
+            "Recent session messages."
+        )
+
+        request_metric = build_request_metric(
+            user_id=request.user_id,
+            session_id=session_id,
+            short_term_n=window_size,
+            policy=request.memory_policy,
+            prompt_tokens=model_result[
+                "input_tokens"
+            ],
+            completion_tokens=model_result[
+                "output_tokens"
+            ],
+            model_latency_ms=model_result[
+                "latency_ms"
+            ],
+            request_latency_ms=request_latency_ms,
+            system_primer=SYSTEM_PRIMER,
+            long_term_summary=(
+                long_term_summary_text or None
+            ),
+            short_term_window=(
+                short_term_window_text
+            ),
+            episodic_facts=episodic_fact_text,
+            current_message=request.message,
+            prompt_overhead=prompt_overhead,
+        )
+
+        append_request_metric(
+            request_metric
         )
 
         return ChatResponse(

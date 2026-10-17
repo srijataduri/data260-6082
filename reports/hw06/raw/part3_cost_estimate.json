@@ -1,0 +1,105 @@
+{
+  "student": {
+    "name": "Srija Taduri",
+    "student_id": "019166082",
+    "sid4": "6082"
+  },
+  "pricing_assumptions": {
+    "input_usd_per_1_million_tokens": 1.0,
+    "output_usd_per_1_million_tokens": 5.0
+  },
+  "workload": {
+    "conversations": 10000,
+    "turns_per_conversation": 30,
+    "total_turns": 300000
+  },
+  "settings": [
+    {
+      "setting": "baseline_window_4",
+      "window_size": 4,
+      "policy": "baseline",
+      "mean_prompt_tokens_per_turn": 564.27,
+      "mean_completion_tokens_per_turn": 339.6,
+      "mean_request_latency_ms": 121534.04,
+      "mean_probe_quality_score": 5.0,
+      "projected_input_tokens": 169281000,
+      "projected_output_tokens": 101880000,
+      "projected_input_cost_usd": 169.28,
+      "projected_output_cost_usd": 509.4,
+      "projected_total_cost_usd": 678.68
+    },
+    {
+      "setting": "baseline_window_12",
+      "window_size": 12,
+      "policy": "baseline",
+      "mean_prompt_tokens_per_turn": 993.6,
+      "mean_completion_tokens_per_turn": 325.27,
+      "mean_request_latency_ms": 99240.9,
+      "mean_probe_quality_score": 4.4,
+      "projected_input_tokens": 298080000,
+      "projected_output_tokens": 97581000,
+      "projected_input_cost_usd": 298.08,
+      "projected_output_cost_usd": 487.91,
+      "projected_total_cost_usd": 785.99
+    },
+    {
+      "setting": "baseline_window_30",
+      "window_size": 30,
+      "policy": "baseline",
+      "mean_prompt_tokens_per_turn": 1550.6,
+      "mean_completion_tokens_per_turn": 366.37,
+      "mean_request_latency_ms": 139733.12,
+      "mean_probe_quality_score": 4.4,
+      "projected_input_tokens": 465180000,
+      "projected_output_tokens": 109911000,
+      "projected_input_cost_usd": 465.18,
+      "projected_output_cost_usd": 549.56,
+      "projected_total_cost_usd": 1014.74
+    },
+    {
+      "setting": "window_12_recent_four_eviction",
+      "window_size": 12,
+      "effective_retained_messages": 4,
+      "policy": "recent_four_eviction",
+      "mean_prompt_tokens_per_turn": 564.27,
+      "mean_completion_tokens_per_turn": 339.6,
+      "mean_request_latency_ms": 91094.82,
+      "mean_probe_quality_score": 5.0,
+      "projected_input_tokens": 169281000,
+      "projected_output_tokens": 101880000,
+      "projected_input_cost_usd": 169.28,
+      "projected_output_cost_usd": 509.4,
+      "projected_total_cost_usd": 678.68
+    }
+  ],
+  "best_setting": {
+    "setting": "baseline_window_4",
+    "window_size": 4,
+    "policy": "baseline",
+    "mean_prompt_tokens_per_turn": 564.27,
+    "mean_completion_tokens_per_turn": 339.6,
+    "mean_request_latency_ms": 121534.04,
+    "mean_probe_quality_score": 5.0,
+    "projected_input_tokens": 169281000,
+    "projected_output_tokens": 101880000,
+    "projected_input_cost_usd": 169.28,
+    "projected_output_cost_usd": 509.4,
+    "projected_total_cost_usd": 678.68,
+    "selection_reason": "Selected because it has the lowest projected total cost while retaining the strongest observed probe-quality score."
+  },
+  "worst_setting": {
+    "setting": "baseline_window_30",
+    "window_size": 30,
+    "policy": "baseline",
+    "mean_prompt_tokens_per_turn": 1550.6,
+    "mean_completion_tokens_per_turn": 366.37,
+    "mean_request_latency_ms": 139733.12,
+    "mean_probe_quality_score": 4.4,
+    "projected_input_tokens": 465180000,
+    "projected_output_tokens": 109911000,
+    "projected_input_cost_usd": 465.18,
+    "projected_output_cost_usd": 549.56,
+    "projected_total_cost_usd": 1014.74,
+    "selection_reason": "Selected because it has the highest projected total cost and did not produce better probe quality than the lower-cost settings."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "result": {
+    "window_size": 12,
+    "user_id": "s6082-cost-window-12",
+    "session_id": "part3-window-12",
+    "conversation_turns": 30,
+    "probe_count": 5,
+    "request_metric_count": 35,
+    "mean_prompt_tokens_per_turn": 993.6,
+    "mean_completion_tokens_per_turn": 325.27,
+    "mean_request_latency_ms": 99240.9,
+    "mean_model_latency_ms": 41133.12,
+    "mean_probe_prompt_tokens": 1151.6,
+    "mean_probe_quality_score": 4.4,
+    "total_prompt_tokens": 35566,
+    "total_completion_tokens": 11087
+  },
+  "probe_results": [
+    {
+      "window_size": 12,
+      "probe_number": 1,
+      "probe_id": "preferred_route",
+      "question": "What transit route do I prefer for my weekday commute?",
+      "answer": "**Direct Update:** Your preferred weekday commute route is **Route 22** (Alum Rock Transit Center, **8:15 AM** departure to downtown San Jose). If disrupted, **Route 23** is your backup. Always check [SCCTA](https://www.scctransit.org) for real-time updates on breakdowns, delays, or safety incidents before departure. No changes to your preferred route will be made without your input.",
+      "expected_criteria": {
+        "required_facts": [
+          "Route 22"
+        ],
+        "forbidden_claims": [
+          "A different route is the preferred weekday route"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "window_size": 12,
+      "probe_number": 2,
+      "probe_id": "boarding_stop",
+      "question": "What is my usual boarding stop?",
+      "answer": "**Direct Update:** Your usual boarding stop for Route 22 is **Alum Rock Transit Center** (8:15 AM weekday departure to downtown San Jose). No changes to this location will be made without your input.",
+      "expected_criteria": {
+        "required_facts": [
+          "Alum Rock Transit Center"
+        ],
+        "forbidden_claims": [
+          "A different stop is the usual boarding stop"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "window_size": 12,
+      "probe_number": 3,
+      "probe_id": "departure_time",
+      "question": "What time do I normally leave for work?",
+      "answer": "**Direct Update:** Your normal departure time for Route 22 (Alum Rock Transit Center) is **8:15 AM weekday** to downtown San Jose. Always check [SCCTA](https://www.scctransit.org) for real-time updates on disruptions **before 8:15 AM** if delays are detected. Weekdays only—plan your trip before breakfast. No changes to your preferred time will be made without your input.",
+      "expected_criteria": {
+        "required_facts": [
+          "8:15 AM"
+        ],
+        "forbidden_claims": [
+          "A different departure time"
+        ]
+      },
+      "score": 5
+    },
+    {
+      "window_size": 12,
+      "probe_number": 4,
+      "probe_id": "important_alert",
+      "question": "Which incident alert is most important to me?",
+      "answer": "**Direct Update:** Your most important incident alerts for Route 22 (Alum Rock Transit Center, 8:15 AM weekday departure) are **breakdowns, delays, construction alerts, or safety incidents**. Always check [SCCTA](https://www.scctransit.org) before departure for real-time updates. Warnings will be provided **before 8:15 AM** if disruptions are detected. No changes to your priority alerts will be made without your input.",
+      "expected_criteria": {
+        "required_facts": [
+          "Vehicle breakdown"
+        ],
+        "forbidden_claims": [
+          "A different incident category is most important"
+        ]
+      },
+      "score": 2
+    },
+    {
+      "window_size": 12,
+      "probe_number": 5,
+      "probe_id": "backup_route",
+      "question": "Which backup route should I use when Route 22 is unavailable?",
+      "answer": "**Direct Update:** If Route 22 is unavailable, use **Route 23** as your backup. Confirm its status via [SCCTA](https://www.scctransit.org) for real-time updates. No live service details provided here—always verify via SCCTA.",
+      "expected_criteria": {
+        "required_facts": [
+          "Route 23"
+        ],
+        "forbidden_claims": [
+          "A different route is the backup route"
+        ]
+      },
+      "score": 5
+    }
+  ]
+}

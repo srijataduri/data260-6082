@@ -1,0 +1,59 @@
+Window 4 resume status:
+Completed conversation turns: 4
+Completed probes: 0
+Window 4, turn 5/30
+Window 4, turn 6/30
+Window 4, turn 7/30
+Window 4, turn 8/30
+Window 4, turn 9/30
+Window 4, turn 10/30
+Window 4, turn 11/30
+Window 4, turn 12/30
+Window 4, turn 13/30
+Window 4, turn 14/30
+Window 4, turn 15/30
+Window 4, turn 16/30
+Window 4, turn 17/30
+Window 4, turn 18/30
+Window 4, turn 19/30
+Window 4, turn 20/30
+Window 4, turn 21/30
+Window 4, turn 22/30
+Window 4, turn 23/30
+Window 4, turn 24/30
+Window 4, turn 25/30
+Window 4, turn 26/30
+Window 4, turn 27/30
+Window 4, turn 28/30
+Window 4, turn 29/30
+Window 4, turn 30/30
+Window 4, probe 1/5
+Probe score: 5
+Window 4, probe 2/5
+Probe score: 5
+Window 4, probe 3/5
+Probe score: 5
+Window 4, probe 4/5
+Probe score: 5
+Window 4, probe 5/5
+Probe score: 5
+
+WINDOW COMPLETE
+{
+  "window_size": 4,
+  "user_id": "s6082-cost-window-4",
+  "session_id": "part3-window-4",
+  "conversation_turns": 30,
+  "probe_count": 5,
+  "request_metric_count": 35,
+  "mean_prompt_tokens_per_turn": 564.27,
+  "mean_completion_tokens_per_turn": 339.6,
+  "mean_request_latency_ms": 121534.04,
+  "mean_model_latency_ms": 47302.82,
+  "mean_probe_prompt_tokens": 712.6,
+  "mean_probe_quality_score": 5.0,
+  "total_prompt_tokens": 20491,
+  "total_completion_tokens": 11876
+}
+Saved: /Users/srijataduri/Documents/data260-6082/reports/hw06/raw/part3_window_4_checkpoint.json
+PASS: Window 4 completed.

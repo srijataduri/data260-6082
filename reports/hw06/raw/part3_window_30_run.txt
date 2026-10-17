@@ -1,0 +1,63 @@
+Window 30 resume status:
+Completed conversation turns: 0
+Completed probes: 0
+Window 30, turn 1/30
+Window 30, turn 2/30
+Window 30, turn 3/30
+Window 30, turn 4/30
+Window 30, turn 5/30
+Window 30, turn 6/30
+Window 30, turn 7/30
+Window 30, turn 8/30
+Window 30, turn 9/30
+Window 30, turn 10/30
+Window 30, turn 11/30
+Window 30, turn 12/30
+Window 30, turn 13/30
+Window 30, turn 14/30
+Window 30, turn 15/30
+Window 30, turn 16/30
+Window 30, turn 17/30
+Window 30, turn 18/30
+Window 30, turn 19/30
+Window 30, turn 20/30
+Window 30, turn 21/30
+Window 30, turn 22/30
+Window 30, turn 23/30
+Window 30, turn 24/30
+Window 30, turn 25/30
+Window 30, turn 26/30
+Window 30, turn 27/30
+Window 30, turn 28/30
+Window 30, turn 29/30
+Window 30, turn 30/30
+Window 30, probe 1/5
+Probe score: 5
+Window 30, probe 2/5
+Probe score: 5
+Window 30, probe 3/5
+Probe score: 5
+Window 30, probe 4/5
+Probe score: 2
+Window 30, probe 5/5
+Probe score: 5
+
+WINDOW COMPLETE
+{
+  "window_size": 30,
+  "user_id": "s6082-cost-window-30",
+  "session_id": "part3-window-30",
+  "conversation_turns": 30,
+  "probe_count": 5,
+  "request_metric_count": 35,
+  "mean_prompt_tokens_per_turn": 1550.6,
+  "mean_completion_tokens_per_turn": 366.37,
+  "mean_request_latency_ms": 139733.12,
+  "mean_model_latency_ms": 65899.96,
+  "mean_probe_prompt_tokens": 2110.4,
+  "mean_probe_quality_score": 4.4,
+  "total_prompt_tokens": 57070,
+  "total_completion_tokens": 12401
+}
+Saved: /Users/srijataduri/Documents/data260-6082/reports/hw06/raw/part3_window_30_checkpoint.json
+PASS: Window 30 completed.

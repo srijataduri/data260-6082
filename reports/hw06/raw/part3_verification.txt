@@ -1,0 +1,11 @@
+===== HW6 PART 3 VERIFICATION =====
+Window settings: 4, 12, 30
+Probe results: 15
+Compression policy: recent_four_eviction
+Prompt-token savings: 43.21%
+Probe-quality change: +0.6
+Best projected cost: $678.68
+Worst projected cost: $1,014.74
+Request metric records: 178
+PASS: All Part 3 evidence verified.
+PASS: HW6 Part 3 verification succeeded.

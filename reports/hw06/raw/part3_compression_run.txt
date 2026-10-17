@@ -1,0 +1,56 @@
+HW6 Part 3 — Memory-Saving Policy
+Policy: recent_four_eviction
+Configured window: 12
+Effective retained messages: 4
+Completed conversation turns: 0
+Completed probes: 0
+
+Compression turn 1/30
+Compression turn 2/30
+Compression turn 3/30
+Compression turn 4/30
+Compression turn 5/30
+Compression turn 6/30
+Compression turn 7/30
+Compression turn 8/30
+Compression turn 9/30
+Compression turn 10/30
+Compression turn 11/30
+Compression turn 12/30
+Compression turn 13/30
+Compression turn 14/30
+Compression turn 15/30
+Compression turn 16/30
+Compression turn 17/30
+Compression turn 18/30
+Compression turn 19/30
+Compression turn 20/30
+Compression turn 21/30
+Compression turn 22/30
+Compression turn 23/30
+Compression turn 24/30
+Compression turn 25/30
+Compression turn 26/30
+Compression turn 27/30
+Compression turn 28/30
+Compression turn 29/30
+Compression turn 30/30
+Compression probe 1/5
+Probe score: 5
+Compression probe 2/5
+Probe score: 5
+Compression probe 3/5
+Probe score: 5
+Compression probe 4/5
+Probe score: 5
+Compression probe 5/5
+Probe score: 5
+
+COMPRESSION COMPARISON
+Baseline mean prompt tokens: 993.6
+Compressed mean prompt tokens: 564.27
+Token savings percent: 43.21
+Latency change ms: -8146.08
+Probe-quality change: 0.6
+Saved: /Users/srijataduri/Documents/data260-6082/reports/hw06/raw/part3_compression_results.json
+PASS: Memory-saving policy experiment completed.

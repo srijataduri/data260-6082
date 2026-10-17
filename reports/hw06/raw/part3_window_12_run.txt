@@ -1,0 +1,33 @@
+Window 12 resume status:
+Completed conversation turns: 30
+Completed probes: 0
+Window 12, probe 1/5
+Probe score: 5
+Window 12, probe 2/5
+Probe score: 5
+Window 12, probe 3/5
+Probe score: 5
+Window 12, probe 4/5
+Probe score: 2
+Window 12, probe 5/5
+Probe score: 5
+
+WINDOW COMPLETE
+{
+  "window_size": 12,
+  "user_id": "s6082-cost-window-12",
+  "session_id": "part3-window-12",
+  "conversation_turns": 30,
+  "probe_count": 5,
+  "request_metric_count": 35,
+  "mean_prompt_tokens_per_turn": 993.6,
+  "mean_completion_tokens_per_turn": 325.27,
+  "mean_request_latency_ms": 99240.9,
+  "mean_model_latency_ms": 41133.12,
+  "mean_probe_prompt_tokens": 1151.6,
+  "mean_probe_quality_score": 4.4,
+  "total_prompt_tokens": 35566,
+  "total_completion_tokens": 11087
+}
+Saved: /Users/srijataduri/Documents/data260-6082/reports/hw06/raw/part3_window_12_checkpoint.json
+PASS: Window 12 completed.
