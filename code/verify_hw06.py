@@ -607,11 +607,73 @@ def verify_part4() -> None:
         )
     )
 
+    consolidation_55 = read_json(
+        "reports/hw06/raw/"
+        "part4_55_line_consolidation.json"
+    )
+
+    consolidation_55_ok = (
+        consolidation_55[
+            "original_relevant_line_count"
+        ]
+        == 55
+        and consolidation_55[
+            "duplicate_fact_group_count"
+        ]
+        >= 3
+        and consolidation_55[
+            "contradictions_found"
+        ]
+        >= 3
+        and consolidation_55[
+            "consolidated_relevant_line_count"
+        ]
+        < 40
+        and consolidation_55[
+            "consolidated_below_40_lines"
+        ]
+        is True
+        and not consolidation_55[
+            "incorrectly_resolved_contradictions"
+        ]
+        and consolidation_55[
+            "real_memory_file_changed"
+        ]
+        is False
+    )
+
+    original_55_exists = (
+        REPOSITORY_ROOT
+        / "reports/hw06/raw/"
+        "MEMORY_55_lines_original.md"
+    ).is_file()
+
+    consolidated_55_exists = (
+        REPOSITORY_ROOT
+        / "reports/hw06/raw/"
+        "MEMORY_55_lines_consolidated.md"
+    ).is_file()
+
+    screenshot_55_exists = (
+        SCREENSHOT_ROOT
+        / "part4_55_line_consolidation.png"
+    ).is_file()
+
+    passed = (
+        passed
+        and consolidation_55_ok
+        and original_55_exists
+        and consolidated_55_exists
+        and screenshot_55_exists
+    )
+
     record(
         "Part 4 file memory",
         passed,
         (
             "4 commands, consolidation 18→16, "
+            "55→37 controlled consolidation, "
+            "3 contradictions explicitly resolved, "
             "and instruction compliance verified"
         ),
     )

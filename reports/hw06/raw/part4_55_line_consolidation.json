@@ -1,0 +1,45 @@
+{
+  "student": "Srija Taduri (019166082)",
+  "original_memory_file": "reports/hw06/raw/MEMORY_55_lines_original.md",
+  "consolidated_memory_file": "reports/hw06/raw/MEMORY_55_lines_consolidated.md",
+  "original_relevant_line_count": 55,
+  "duplicate_fact_group_count": 15,
+  "duplicate_occurrences_removed": 15,
+  "contradictions_found": 3,
+  "contradiction_resolutions": [
+    {
+      "topic": "preferred_route",
+      "conflicting_facts": [
+        "The user's preferred route is Route 22.",
+        "The user's preferred route is Route 64."
+      ],
+      "resolved_fact": "The user's preferred route is Route 22.",
+      "reason": "Route 22 was repeatedly confirmed during the ten-message memory demonstration.",
+      "review_status": "resolved_correctly"
+    },
+    {
+      "topic": "boarding_stop",
+      "conflicting_facts": [
+        "The user's usual boarding stop is Alum Rock Transit Center.",
+        "The user's usual boarding stop is Berryessa Transit Center."
+      ],
+      "resolved_fact": "The user's usual boarding stop is Alum Rock Transit Center.",
+      "reason": "Alum Rock Transit Center was explicitly supplied and correctly recalled by the memory system.",
+      "review_status": "resolved_correctly"
+    },
+    {
+      "topic": "departure_time",
+      "conflicting_facts": [
+        "The user normally leaves for work at 8:15 AM.",
+        "The user normally leaves for work at 9:00 AM."
+      ],
+      "resolved_fact": "The user normally leaves for work at 8:15 AM.",
+      "reason": "The 8:15 AM departure time was explicitly supplied and preserved in session and lifetime summaries.",
+      "review_status": "resolved_correctly"
+    }
+  ],
+  "incorrectly_resolved_contradictions": [],
+  "consolidated_relevant_line_count": 37,
+  "consolidated_below_40_lines": true,
+  "real_memory_file_changed": false
+}
