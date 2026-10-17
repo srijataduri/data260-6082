@@ -1,0 +1,225 @@
+DATA 260 Homework 6 Run Log
+===========================
+
+Student
+-------
+Name: Srija Taduri
+Student ID: 019166082
+SID4: 6082
+Domain: Municipal Transit Incidents
+Repository: https://github.com/srijataduri/data260-6082
+Branch: hw6
+
+Environment
+-----------
+Operating system: macOS on Apple Silicon
+Conda environment: data260
+Python: 3.12
+FastAPI port: 8682
+MongoDB port: 27017
+MySQL application port: 3307
+Local model: qwen3:8b
+MongoDB database: s6082_doc
+Incident collection: incident_documents
+Memory collections: messages, summaries, episodes
+
+Part 1 — MongoDB Document API
+-----------------------------
+Implemented five CRUD routes for municipal transit incident documents:
+
+POST /api/hw6/incidents
+GET /api/hw6/incidents
+GET /api/hw6/incidents/{incident_id}
+PUT /api/hw6/incidents/{incident_id}
+DELETE /api/hw6/incidents/{incident_id}
+
+Implemented Pydantic validation for required fields, status values,
+categories, and occurrence dates.
+
+Verified:
+- Five CRUD routes
+- MongoDB document creation, retrieval, update, and deletion
+- Missing-title validation
+- Invalid-status validation
+- Invalid-date validation
+- Final MongoDB document state
+- Nine Part 1 screenshots
+
+Result:
+PASS: HW6 Part 1 verification succeeded.
+
+Part 2 — MongoDB-Backed Memory
+------------------------------
+Created MongoDB collections:
+
+messages
+summaries
+episodes
+
+Implemented:
+
+POST /api/chat
+GET /api/memory/{user_id}
+GET /api/aggregate/{user_id}
+
+The chat system uses:
+- Short-term session messages
+- Session summaries
+- Lifetime summaries
+- Embedded episodic facts
+- Local Ollama responses
+
+A fixed ten-message conversation was completed.
+
+Final stored evidence:
+- 20 messages
+- 3 summaries
+- 5 episodes
+- 16 recent messages returned by the memory endpoint
+- 20 messages counted by the aggregate endpoint
+- 4 Part 2 screenshots
+
+Result:
+PASS: HW6 Part 2 verification succeeded.
+
+Part 3 — Memory Cost Experiments
+--------------------------------
+Logged every tested request with:
+- Prompt tokens
+- Completion tokens
+- System-primer tokens
+- Long-term-summary tokens
+- Short-term-window tokens
+- Episodic-fact tokens
+- Request latency
+- Model latency
+
+Tested the same thirty-message conversation and five fixed probes
+with short-term windows of 4, 12, and 30 messages.
+
+Results:
+
+Window 4:
+Mean prompt tokens per turn: 564.27
+Mean completion tokens per turn: 339.60
+Mean request latency: 121534.04 ms
+Mean probe score: 5.0
+
+Window 12:
+Mean prompt tokens per turn: 993.60
+Mean completion tokens per turn: 325.27
+Mean request latency: 99240.90 ms
+Mean probe score: 4.4
+
+Window 30:
+Mean prompt tokens per turn: 1550.60
+Mean completion tokens per turn: 366.37
+Mean request latency: 139733.12 ms
+Mean probe score: 4.4
+
+Memory-saving policy:
+recent_four_eviction
+
+The policy used a configured 12-message window while retaining the
+four most recent short-term messages. Session summaries, lifetime
+summaries, and episodic facts remained available.
+
+Compression comparison:
+Prompt-token savings: 43.21%
+Latency change: -8146.08 ms
+Probe-quality change: +0.6
+
+Cost assumptions:
+Input: $1 per 1,000,000 tokens
+Output: $5 per 1,000,000 tokens
+Workload: 10,000 conversations multiplied by 30 turns
+Total projected turns: 300,000
+
+Best setting:
+baseline_window_4
+Projected cost: $678.68
+Probe score: 5.0
+
+Worst setting:
+baseline_window_30
+Projected cost: $1014.74
+Probe score: 4.4
+
+Result:
+PASS: HW6 Part 3 verification succeeded.
+
+Part 4 — File-Based Memory
+--------------------------
+Expanded AGENT.md with:
+- Project description
+- Technology stack
+- Coding conventions
+- Testing approach
+- Prohibited actions
+- Strict code-review instructions
+
+Created MEMORY.md with fifteen durable facts.
+
+Implemented functions to:
+- Load AGENT.md
+- Load MEMORY.md
+- Add both files to the system prompt
+- Read the last consolidation time
+- Count relevant memory lines
+- Determine whether consolidation is required
+- Deduplicate facts and update the consolidation timestamp
+
+Consolidation occurs when:
+- MEMORY.md contains more than 40 relevant lines, or
+- More than 24 hours have passed
+
+Implemented commands:
+- /memory
+- /compact
+- /dream
+- /help
+
+The four commands were also connected to POST /api/chat without
+requiring an Ollama call.
+
+Consolidation demonstration:
+Before: 18 relevant lines
+After: 16 relevant lines
+Removed: 2 duplicate lines
+
+Instruction-compliance demonstration:
+The build_transit_update function uses type hints, a docstring,
+snake_case naming, focused responsibility, a structured dictionary,
+and no unsupported live-data claim.
+
+Result:
+PASS: HW6 Part 4 verification succeeded.
+
+Technical Difficulties
+----------------------
+1. Docker Desktop stopped responding after a restart. Docker Desktop
+   was restarted, the s6082-mongo container was started, and MongoDB
+   was verified with db.runCommand({ping: 1}).
+
+2. The application expected MySQL on port 3307. The Homebrew MySQL
+   data directory was started with mysqld_safe using port 3307.
+
+3. Initial chat requests took a long time while the sentence-transformer
+   model downloaded and loaded. Later requests used the local cache.
+
+4. The full Part 3 experiment required many local model calls and took
+   a long time. Checkpoint and resume scripts were used to complete each
+   window independently without losing completed results.
+
+5. Some screenshot commands reported display-capture warnings. Each
+   evidence file was checked with ls and reviewed for readability.
+
+Verification Summary
+--------------------
+Part 1: PASS
+Part 2: PASS
+Part 3: PASS
+Part 4: PASS
+Python compilation: PASS
+JSON evidence validation: PASS
+Git diff formatting checks: PASS

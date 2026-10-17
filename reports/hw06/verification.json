@@ -1,0 +1,85 @@
+{
+  "homework": 6,
+  "student": {
+    "name": "Srija Taduri",
+    "student_id": "019166082",
+    "student_id_suffix": "6082"
+  },
+  "repository": "https://github.com/srijataduri/data260-6082",
+  "branch": "hw6",
+  "all_passed": true,
+  "passed_checks": 14,
+  "total_checks": 14,
+  "checks": [
+    {
+      "name": "Required files",
+      "passed": true,
+      "details": "all required implementation and text files exist"
+    },
+    {
+      "name": "Python compilation",
+      "passed": true,
+      "details": "19 Python files compiled"
+    },
+    {
+      "name": "HW6 API routes",
+      "passed": true,
+      "details": "document and memory routes found"
+    },
+    {
+      "name": "Local service smoke tests",
+      "passed": true,
+      "details": "FastAPI=200, Ollama=200, MongoDB=ok"
+    },
+    {
+      "name": "Part 1 MongoDB evidence",
+      "passed": true,
+      "details": "verification output and 9 screenshots found"
+    },
+    {
+      "name": "Part 2 memory evidence",
+      "passed": true,
+      "details": "10 turns, 20 stored messages, 5 episodes"
+    },
+    {
+      "name": "Memory probes",
+      "passed": true,
+      "details": "5 fixed probes and scores 1\u20135 verified"
+    },
+    {
+      "name": "Part 3 window experiments",
+      "passed": true,
+      "details": "windows=[4, 12, 30], probe results=15"
+    },
+    {
+      "name": "Part 3 compression policy",
+      "passed": true,
+      "details": "recent-four eviction, 43.21% prompt-token savings, +0.6 probe-quality change"
+    },
+    {
+      "name": "Part 3 cost estimate",
+      "passed": true,
+      "details": "best=$678.68 and worst=$1,014.74"
+    },
+    {
+      "name": "Request metrics",
+      "passed": true,
+      "details": "179 complete JSONL records"
+    },
+    {
+      "name": "Part 4 file memory",
+      "passed": true,
+      "details": "4 commands, consolidation 18\u219216, and instruction compliance verified"
+    },
+    {
+      "name": "AGENT.md and MEMORY.md",
+      "passed": true,
+      "details": "28 instructions, 6 categories, 15 durable facts"
+    },
+    {
+      "name": "Documentation and screenshots",
+      "passed": true,
+      "details": "required documents and screenshots found"
+    }
+  ]
+}

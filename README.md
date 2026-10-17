@@ -349,3 +349,86 @@ npm --prefix frontend run lint
 npm --prefix frontend run build
 git diff --check
 ~~~
+
+
+# Homework 6
+
+Homework 6 extends the Municipal Transit Incident Manager with MongoDB document operations, conversational memory, memory-cost experiments, and file-based durable memory.
+
+## Homework 6 Components
+
+- MongoDB CRUD API for municipal-transit incident documents
+- Pydantic validation for required fields, dates, and incident status
+- Short-term conversational memory
+- Session and lifetime summaries
+- Embedding-based episodic memory
+- Ten-message memory demonstration using local Ollama `qwen3:8b`
+- Request-level token and latency logging
+- Fixed five-question memory probe suite
+- Short-term window experiments using 4, 12, and 30 messages
+- `recent_four_eviction` memory-saving policy
+- Cost projection for 10,000 conversations of 30 turns each
+- Durable instructions in `AGENT.md`
+- Durable conversation facts in `MEMORY.md`
+- `/memory`, `/compact`, `/dream`, and `/help` commands
+- Automatic file-memory consolidation rules
+- Reproducible verification evidence and screenshots
+
+## Homework 6 Repository Layout
+
+```text
+AGENT.md                              Durable agent instructions
+MEMORY.md                             Durable conversation facts
+code/hw6_backend/                     HW6 API, memory, metrics, and demo code
+reports/hw06/raw/                     Machine-readable evidence and run logs
+reports/hw06/screenshots/             MongoDB and memory-system evidence
+reports/hw06/METRICS.md               Memory experiment metrics and analysis
+reports/hw06/memory_probes.yaml       Five fixed memory probes and rubric
+reports/hw06/AI_USE.md                AI-use disclosure
+reports/hw06/RUN_LOG.txt              Commands, results, and difficulties
+reports/hw06/reproducible_run_instructions.md
+                                      Reproduction instructions
+reports/hw06/verification.json        Final objective verification results
+reports/hw06/report.pdf               Final Homework 6 report
+```
+
+## Homework 6 Results
+
+- Part 1 MongoDB document API verification: PASS
+- Part 2 ten-message memory demonstration: PASS
+- Stored Part 2 messages: 20
+- Stored session and lifetime summaries: 3
+- Stored episodic facts: 5
+- Short-term window sizes tested: 4, 12, and 30
+- Memory probe results collected: 15
+- Best observed probe score: 5.0
+- Prompt-token savings from recent-four eviction: 43.21%
+- Probe-quality change from the eviction policy: +0.6
+- Best projected cost for 300,000 turns: $678.68
+- Worst projected cost for 300,000 turns: $1,014.74
+- Part 4 file-memory commands verified: 4
+- Line-count and 24-hour consolidation rules: PASS
+
+## Verify Homework 6
+
+```bash
+conda activate data260
+
+PYTHONPATH=.:code python -m py_compile \
+  code/main.py \
+  code/hw6_backend/*.py
+
+python -m json.tool \
+  reports/hw06/raw/part3_cost_estimate.json \
+  > /dev/null
+
+cat reports/hw06/raw/part2_verification.txt
+cat reports/hw06/raw/part3_verification.txt
+cat reports/hw06/raw/part4_verification.txt
+
+git diff --check
+```
+
+Detailed setup and reproduction steps are available in [`reports/hw06/reproducible_run_instructions.md`](reports/hw06/reproducible_run_instructions.md).
+
+The final Homework 6 report is available at [`reports/hw06/report.pdf`](reports/hw06/report.pdf).
