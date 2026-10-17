@@ -26,6 +26,9 @@ from hw6_backend.database import (
     get_message_collection,
     get_summary_collection,
 )
+from hw6_backend.file_memory import (
+    build_file_memory_system_prompt,
+)
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
@@ -470,7 +473,11 @@ def build_agent_messages(
     return [
         {
             "role": "system",
-            "content": SYSTEM_PRIMER,
+            "content": (
+                build_file_memory_system_prompt(
+                    SYSTEM_PRIMER
+                )
+            ),
         },
         {
             "role": "system",

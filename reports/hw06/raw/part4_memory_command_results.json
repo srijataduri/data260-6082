@@ -1,0 +1,59 @@
+{
+  "student": "Srija Taduri",
+  "commands": {
+    "/help": {
+      "command": "/help",
+      "success": true,
+      "message": "Available memory commands.",
+      "data": {
+        "commands": {
+          "/memory": "Show durable facts and consolidation status.",
+          "/compact": "Deduplicate and consolidate MEMORY.md.",
+          "/dream": "Extract durable facts from conversation text.",
+          "/help": "List the available memory commands."
+        }
+      }
+    },
+    "/memory": {
+      "command": "/memory",
+      "success": true,
+      "message": "Durable memory loaded.",
+      "data": {
+        "content": "# Durable User Memory\n\nLast-Consolidated: 2026-10-16T18:00:00-07:00\n\n## User Profile\n\n- The user's name is Srija Taduri.\n- The user's student ID is 019166082.\n- The user's DATA 260 identifier is 6082.\n- The project domain is Municipal Transit Incidents.\n\n## Transit Preferences\n\n- The preferred weekday commute route is Route 22.\n- The usual boarding stop is Alum Rock Transit Center.\n- The normal departure time is 8:15 AM.\n- Vehicle breakdown alerts are the highest-priority incident updates.\n- Route 23 is the backup route when Route 22 is unavailable.\n- Service-delay warnings are important for Route 22.\n- Transit updates should be concise.\n- Preferred updates include the route, incident category, and current status.\n\n## Response Requirements\n\n- Clearly distinguish stored preferences from live transit information.\n- Do not claim that live transit information is available when it is not.\n- Use stored facts only when they are relevant to the current request.",
+        "relevant_line_count": 15,
+        "consolidation_status": {
+          "needed": false,
+          "relevant_line_count": 15,
+          "last_consolidated": "2026-10-17T01:00:00+00:00",
+          "too_many_lines": false,
+          "older_than_24_hours": false,
+          "reasons": []
+        }
+      }
+    },
+    "/dream": {
+      "command": "/dream",
+      "success": true,
+      "message": "Durable-fact extraction completed.",
+      "data": {
+        "candidate_count": 1,
+        "added_count": 1,
+        "added_facts": [
+          "The user prefers elevator outage alerts"
+        ],
+        "relevant_line_count": 16
+      }
+    },
+    "/compact": {
+      "command": "/compact",
+      "success": true,
+      "message": "Durable memory consolidated.",
+      "data": {
+        "before_count": 18,
+        "after_count": 16,
+        "removed_count": 2,
+        "consolidated_at": "2026-10-17T01:20:19.636454+00:00"
+      }
+    }
+  }
+}

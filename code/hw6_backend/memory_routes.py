@@ -2,11 +2,19 @@
 
 from __future__ import annotations
 
+import json
 import time
 from typing import Any
 
 from fastapi import APIRouter, HTTPException, Query
 from pymongo.errors import PyMongoError
+
+from hw6_backend.file_memory import (
+    build_file_memory_system_prompt,
+)
+from hw6_backend.file_memory_commands import (
+    handle_memory_command,
+)
 
 from hw6_backend.config import (
     OLLAMA_BASE_URL,
@@ -131,6 +139,93 @@ def chat(
     )
 
     try:
+        if request.message.startswith("/"):
+            source_messages = (
+                load_short_term_messages(
+                    request.user_id,
+                    session_id,
+                    limit=30,
+                )
+            )
+
+            source_text = "\n".join(
+                message["content"]
+                for message in source_messages
+                if message.get("role") == "user"
+                and not message["content"].startswith("/")
+            )
+
+            file_command_result = (
+                handle_memory_command(
+                    request.message,
+                    source_text=source_text,
+                )
+            )
+
+            reply = json.dumps(
+                file_command_result,
+                ensure_ascii=False,
+                indent=2,
+                default=str,
+            )
+
+            request_latency_ms = round(
+                (
+                    time.perf_counter()
+                    - request_started
+                )
+                * 1000,
+                2,
+            )
+
+            command_metric = build_request_metric(
+                user_id=request.user_id,
+                session_id=session_id,
+                short_term_n=window_size,
+                policy=request.memory_policy,
+                prompt_tokens=0,
+                completion_tokens=0,
+                model_latency_ms=0.0,
+                request_latency_ms=(
+                    request_latency_ms
+                ),
+                system_primer=(
+                    build_file_memory_system_prompt(
+                        SYSTEM_PRIMER
+                    )
+                ),
+                long_term_summary=None,
+                short_term_window=(
+                    source_text or None
+                ),
+                episodic_facts=None,
+                current_message=request.message,
+                prompt_overhead=(
+                    "File-memory command handled "
+                    "without an Ollama call."
+                ),
+            )
+
+            append_request_metric(
+                command_metric
+            )
+
+            return ChatResponse(
+                user_id=request.user_id,
+                session_id=session_id,
+                reply=reply,
+                memory_used={
+                    "short_term_count": 0,
+                    "short_term_messages": [],
+                    "session_summary": None,
+                    "lifetime_summary": None,
+                    "episodic_facts": [],
+                    "file_memory_command": (
+                        file_command_result
+                    ),
+                },
+            )
+
         user_message_id = save_message(
             request.user_id,
             session_id,
@@ -277,7 +372,11 @@ def chat(
                 "latency_ms"
             ],
             request_latency_ms=request_latency_ms,
-            system_primer=SYSTEM_PRIMER,
+            system_primer=(
+                build_file_memory_system_prompt(
+                    SYSTEM_PRIMER
+                )
+            ),
             long_term_summary=(
                 long_term_summary_text or None
             ),

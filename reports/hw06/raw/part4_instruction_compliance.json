@@ -1,0 +1,18 @@
+{
+  "function": "build_transit_update",
+  "result": {
+    "route": "Route 22",
+    "category": "Service Delay",
+    "status": "Stored preference only",
+    "live_data_available": false,
+    "data_notice": "Live transit data was not supplied.",
+    "display_text": "Route 22 | Service Delay | Stored preference only"
+  },
+  "agent_instruction_compliance": {
+    "type_hints": true,
+    "docstring": true,
+    "snake_case_name": true,
+    "structured_dictionary": true,
+    "does_not_claim_live_data": true
+  }
+}

@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from datetime import datetime
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field, field_validator
 
@@ -111,6 +111,7 @@ class MemoryUsed(BaseModel):
     session_summary: str | None
     lifetime_summary: str | None
     episodic_facts: list[StoredEpisode]
+    file_memory_command: dict[str, Any] | None = None
 
 
 class ChatResponse(BaseModel):

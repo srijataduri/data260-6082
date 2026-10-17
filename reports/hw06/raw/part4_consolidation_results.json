@@ -1,0 +1,27 @@
+{
+  "isolated_copy_used": true,
+  "real_memory_count": 15,
+  "before_count": 18,
+  "after_count": 16,
+  "removed_count": 2,
+  "more_than_40_lines": {
+    "needed": true,
+    "relevant_line_count": 41,
+    "last_consolidated": "2026-10-17T01:00:00+00:00",
+    "too_many_lines": true,
+    "older_than_24_hours": false,
+    "reasons": [
+      "MEMORY.md has more than 40 relevant lines"
+    ]
+  },
+  "more_than_24_hours": {
+    "needed": true,
+    "relevant_line_count": 16,
+    "last_consolidated": "2026-10-17T01:20:19.636454+00:00",
+    "too_many_lines": false,
+    "older_than_24_hours": true,
+    "reasons": [
+      "More than 24 hours have passed since the last consolidation"
+    ]
+  }
+}

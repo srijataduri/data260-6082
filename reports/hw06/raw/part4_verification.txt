@@ -1,0 +1,10 @@
+===== HW6 PART 4 VERIFICATION =====
+AGENT.md instructions: 28
+MEMORY.md durable facts: 15
+Memory commands: /memory /compact /dream /help
+Consolidation counts: 18 -> 16
+More than 40 lines rule: PASS
+More than 24 hours rule: PASS
+System prompt file memory: PASS
+AGENT.md function compliance: PASS
+PASS: HW6 Part 4 verification succeeded.
