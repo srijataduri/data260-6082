@@ -1,0 +1,31 @@
+
+PART 1: JWT AUTHENTICATION AND ROLE-BASED ACCESS CONTROL
+========================================================
+
+The existing MySQL users table was extended with a unique username
+and a role field. Three users were configured with reader, writer,
+and moderator roles. Passwords were stored only as bcrypt hashes.
+
+JWT authentication was implemented using PyJWT and the HS256
+algorithm. Tokens expire after 60 minutes. The JWT secret was
+provided through the HW7_JWT_SECRET environment variable and was
+not committed to the repository.
+
+Observed authorization results:
+- Requests without a token returned HTTP 401.
+- Reader, writer, and moderator tokens accessed /auth/me successfully.
+- Readers could list agencies and incidents.
+- Readers could not create incidents.
+- Writers could create incidents but could not delete them.
+- Moderators could delete incidents.
+
+The original MySQL data directory was started on port 3308 because
+port 3307 was occupied by an unrelated Docker MySQL container.
+
+The first migration attempt used an unset database override and
+reached the unrelated service on port 3307. Authentication failed
+before any database change occurred. After setting HW4_DATABASE_URL
+to the preserved database on port 3308, the idempotent migration
+completed successfully.
+
+Ruff linting, Ruff formatting, and both pre-commit hooks passed.

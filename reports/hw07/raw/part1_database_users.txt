@@ -1,0 +1,6 @@
+HOMEWORK 7 PART 1: DATABASE USERS
+====================================
+id	name	username	email	role
+1	Srija Taduri	srija	srija.taduri@sjsu.edu	moderator
+2	HW7 Reader	reader	reader@s6082.local	reader
+3	HW7 Writer	writer	writer@s6082.local	writer

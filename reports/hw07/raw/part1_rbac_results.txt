@@ -1,0 +1,23 @@
+HOMEWORK 7 PART 1: JWT AND RBAC TEST
+====================================================
+LOGIN reader    status=200 role=reader
+LOGIN writer    status=200 role=writer
+LOGIN srija     status=200 role=moderator
+
+AUTHENTICATION TESTS
+----------------------------------------------------
+No token /auth/me:              401 expected=401
+reader    /auth/me:             200 role=reader
+writer    /auth/me:             200 role=writer
+moderator /auth/me:             200 role=moderator
+
+ROLE AUTHORIZATION TESTS
+----------------------------------------------------
+Reader lists agencies:          200 expected=200
+Reader lists incidents:         200 expected=200
+Reader creates incident:        403 expected=403
+Writer creates incident:        201 expected=201
+Writer deletes incident:        403 expected=403
+Moderator deletes incident:     200 expected=200
+====================================================
+JWT AND RBAC TEST COMPLETED

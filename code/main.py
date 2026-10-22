@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import os
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Literal
 
@@ -12,21 +12,20 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, field_validator
-from routers.auth import router as auth_router
-from hw4_backend.auth import router as hw4_auth_router
 from hw4_backend.crud import router as hw4_crud_router
 from hw4_backend.database import Base, engine
 from hw4_backend.nplus1 import router as hw4_benchmark_router
-import hw4_backend.models  # Registers the SQLAlchemy models.
 from hw5_backend.agencies import router as hw5_agency_router
-from starlette.middleware.sessions import SessionMiddleware
 from hw6_backend.incident_documents import (
     router as hw6_incident_router,
 )
 from hw6_backend.memory_routes import (
     router as hw6_memory_router,
 )
+from hw7_backend.auth import router as hw7_auth_router
+from pydantic import BaseModel, field_validator
+from routers.auth import router as auth_router
+from starlette.middleware.sessions import SessionMiddleware
 
 PORT_BASE = 8682
 STATIC_DIR = Path(__file__).resolve().parent / "web_application"
@@ -134,7 +133,7 @@ app.add_middleware(
 )
 
 app.include_router(auth_router)
-app.include_router(hw4_auth_router)
+app.include_router(hw7_auth_router)
 app.include_router(hw4_crud_router)
 app.include_router(hw4_benchmark_router)
 app.include_router(hw5_agency_router)
@@ -166,9 +165,7 @@ incidents: list[Incident] = [
         incidentTitle="Route 64 Vehicle Breakdown",
         routeNumber="64",
         submitterEmail="operator@sanjoseca.gov",
-        incidentDescription=(
-            "A transit vehicle broke down near the central station."
-        ),
+        incidentDescription=("A transit vehicle broke down near the central station."),
         incidentCategory="Vehicle Breakdown",
         termsAccepted=True,
         submissionDate="2026-09-01T10:00:00+00:00",
@@ -210,15 +207,18 @@ def list_incidents(
 def create_incident(data: IncidentCreate) -> Incident:
     """Create a municipal transit incident."""
 
-    new_id = max(
-        (incident.id for incident in incidents),
-        default=0,
-    ) + 1
+    new_id = (
+        max(
+            (incident.id for incident in incidents),
+            default=0,
+        )
+        + 1
+    )
 
     new_incident = Incident(
         id=new_id,
         **data.model_dump(),
-        submissionDate=datetime.now(timezone.utc).isoformat(),
+        submissionDate=datetime.now(UTC).isoformat(),
     )
 
     incidents.append(new_incident)
@@ -230,11 +230,7 @@ def update_incident_one(data: IncidentUpdate) -> Incident:
     """Update the primary and secondary fields of record ID 1."""
 
     incident = next(
-        (
-            current
-            for current in incidents
-            if current.id == 1
-        ),
+        (current for current in incidents if current.id == 1),
         None,
     )
 
