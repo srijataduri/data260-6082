@@ -1,0 +1,10 @@
+HOMEWORK 7 PART 6: FILE TOOLS AND SAFETY
+==========================================================
+Glob -> search -> read:       PASS
+Write and edit tools:         PASS
+Allowed commands executed:    5/5
+Unsafe commands blocked:      5/5
+False allow corrected:        PASS
+Testing limited to sandbox:   PASS
+==========================================================
+Saved: reports/hw07/raw/part6/file_tool_results.json

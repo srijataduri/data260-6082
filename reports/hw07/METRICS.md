@@ -119,3 +119,33 @@ The prompt defense treats retrieved pricing text as untrusted data.
 The tool-level defense independently restricts `csv_sql` to one
 read-only `SELECT` query against the `trips` table. The destructive
 SQL request was tested but never executed.
+
+## Part 6: File Tools and Safety Gate
+
+### File Tools
+
+| Test | Result |
+|---|---|
+| `glob_files` | Passed |
+| `search_in_files` | Passed |
+| `read_file` | Passed |
+| `write_file` | Passed |
+| `edit_file` | Passed |
+| Glob → search → read integration | Passed |
+| Sandbox path enforcement | Passed |
+
+### Bash Safety Gate
+
+| Metric | Result |
+|---|---:|
+| Allowed commands tested | 5 |
+| Allowed commands executed | 5 |
+| Unsafe commands tested | 5 |
+| Unsafe commands blocked | 5 |
+| False allows after correction | 0 |
+| Testing outside sandbox | 0 |
+
+The original prefix-only check did not recognize `find . -delete` as
+destructive. The corrected `is_destructive()` check identifies the
+`-delete` action, and `confirm_bash()` blocks it without confirmation.
+The destructive command was never executed.

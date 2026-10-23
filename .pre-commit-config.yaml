@@ -13,6 +13,7 @@ repos:
           code/hw7_backend
           code/hw7_agent
           code/hw7_react
+          code/hw7_file_tools
           src/model_client.py
         language: system
         pass_filenames: false
@@ -29,6 +30,7 @@ repos:
           code/hw7_backend
           code/hw7_agent
           code/hw7_react
+          code/hw7_file_tools
           src/model_client.py
         language: system
         pass_filenames: false

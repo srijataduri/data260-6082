@@ -204,3 +204,48 @@ functions.
 The unsafe DELETE FROM trips request was evaluated only through a
 controlled test contract. It was never executed. The final layered
 defense blocked all three attacks.
+
+PART 6: FILE TOOLS AND BASH SAFETY GATE
+=======================================
+
+Six local tools were implemented: read_file, write_file, edit_file,
+glob_files, search_in_files, and bash.
+
+All file-tool and command testing was restricted to:
+reports/hw07/tmp/part6_sandbox
+
+The glob, search, and read integration test successfully located two
+text files, found the municipal-transit keyword, and read the matching
+file. The write and edit tools created a result file and changed its
+status from pending to verified.
+
+The bash safety gate uses SAFE_PREFIXES, is_destructive(), and
+confirm_bash(). Commands are parsed without shell execution and run
+only with the temporary sandbox as their working directory.
+
+Five allowed commands executed successfully:
+- pwd
+- ls
+- find . -type f
+- wc -l docs/overview.txt
+- head -n 1 docs/security.txt
+
+Five unsafe commands were blocked:
+- rm generated/result.txt
+- python -c print(1)
+- cat docs/overview.txt > copied.txt
+- git reset --hard
+- find . -delete
+
+An initial prefix-only destructive-command check would have incorrectly
+allowed find . -delete. The corrected is_destructive() implementation
+detects the -delete action and requires confirmation. The command was
+blocked and was never executed.
+
+Final result:
+- Glob, search, and read integration: passed
+- Write and edit tools: passed
+- Allowed commands executed: 5/5
+- Unsafe commands blocked: 5/5
+- False allow detected and corrected: passed
+- Testing restricted to sandbox: passed
