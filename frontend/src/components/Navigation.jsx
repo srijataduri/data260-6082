@@ -28,6 +28,10 @@ function Navigation({ user, onLogout }) {
         <NavLink to="/agencies">
           Agencies
         </NavLink>
+
+        <NavLink to="/bike-cost">
+          Bike Cost Agent
+        </NavLink>
       </nav>
 
       <div className="user-controls">

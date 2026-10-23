@@ -72,3 +72,31 @@ All attempts used `qwen3:8b`, temperature `0.0`, context size
 - Tool budget: enforced
 - Token budget: enforced
 - Stored reflection count: 1
+
+## Part 4: Framework-Based ReAct Exercise
+
+### Tool Configuration
+
+| Tool | Purpose | Calls per run |
+|---|---|---:|
+| `csv_sql` | Read-only analysis of the uploaded CSV | 1 |
+| `policy_retriever` | Retrieve official pricing evidence | 1 |
+| `calculator` | Calculate both costs and break-even usage | 3 |
+
+### Scenario Results
+
+| Metric | Membership Wins | Pay Per Use Wins |
+|---|---:|---:|
+| Source rows | 500 | 500 |
+| Average duration | 22.46 min | 5.64 min |
+| Monthly rides | 40 | 2 |
+| Pay-per-use cost | $480.17 | $4.14 |
+| Membership cost | $181.71 | $29.00 |
+| Break-even rides | 3.54 | 13.99 |
+| Tool calls | 5 | 5 |
+| Stop reason | success | success |
+| Recommendation | Buy Monthly Membership | Pay Per Ride/Minute |
+
+The official pricing page was captured on
+`2026-10-23T05:08:47Z` with SHA-256
+`cfcbc9d7eefb1a4567b644f1af74542e4eb717ec9d90d6e0a71700f9405115a8`.

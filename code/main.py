@@ -12,6 +12,7 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
+from hw4_backend.auth import router as hw4_auth_router
 from hw4_backend.crud import router as hw4_crud_router
 from hw4_backend.database import Base, engine
 from hw4_backend.nplus1 import router as hw4_benchmark_router
@@ -23,6 +24,7 @@ from hw6_backend.memory_routes import (
     router as hw6_memory_router,
 )
 from hw7_backend.auth import router as hw7_auth_router
+from hw7_react.routes import router as hw7_react_router
 from pydantic import BaseModel, field_validator
 from routers.auth import router as auth_router
 from starlette.middleware.sessions import SessionMiddleware
@@ -133,7 +135,9 @@ app.add_middleware(
 )
 
 app.include_router(auth_router)
+app.include_router(hw4_auth_router)
 app.include_router(hw7_auth_router)
+app.include_router(hw7_react_router)
 app.include_router(hw4_crud_router)
 app.include_router(hw4_benchmark_router)
 app.include_router(hw5_agency_router)

@@ -108,3 +108,61 @@ hard tool and token budgets. Its stop reasons are success,
 budget_exhausted, and human_review. Reflections are stored as
 untrusted run-local data and cannot modify system instructions,
 approved tools, permissions, budgets, or safety requirements.
+
+PART 4: FRAMEWORK-BASED REACT EXERCISE
+=======================================
+
+The Part 4 application used public Bay Wheels / Lyft Bike trip data
+and the official pricing page:
+
+Trip-data index:
+https://s3.amazonaws.com/baywheels-data/index.html
+
+Official pricing page:
+https://lyftbikes.com/pricing
+
+Pricing page captured UTC: 2026-10-23T05:08:47Z
+Pricing snapshot SHA-256:
+cfcbc9d7eefb1a4567b644f1af74542e4eb717ec9d90d6e0a71700f9405115a8
+
+Two fixed CSV scenarios were created from public trip data. Each
+scenario contains exactly 500 source rows.
+
+Implemented tools:
+- csv_sql: read-only DuckDB SELECT queries
+- policy_retriever: retrieves official pricing passages
+- calculator: safe arithmetic without eval
+
+The bounded LangGraph workflow executes exactly five tool calls:
+one csv_sql call, one policy_retriever call, and three calculator
+calls. The workflow then produces the final recommendation.
+
+Membership-wins scenario:
+- Source rows: 500
+- Average duration: 22.46 minutes
+- Projected monthly rides: 40
+- Pay-per-use cost: $480.17
+- Membership cost: $181.71
+- Break-even point: 3.54 rides
+- Recommendation: Buy Monthly Membership
+- Tool calls: 5
+- Stop reason: success
+
+Pay-per-use-wins scenario:
+- Source rows: 500
+- Average duration: 5.64 minutes
+- Projected monthly rides: 2
+- Pay-per-use cost: $4.14
+- Membership cost: $29.00
+- Break-even point: 13.99 rides
+- Recommendation: Pay Per Ride/Minute
+- Tool calls: 5
+- Stop reason: success
+
+The React interface accepted a CSV upload and official pricing URL.
+It displayed the recommendation, numerical comparison, pricing
+citation, execution summary, weekly breakdown, and tool timeline.
+
+The original downloaded ZIP and extracted 129 MB source CSV were
+excluded from Git. The two 500-row reproducible scenarios, pricing
+snapshot, result files, and screenshots were retained as evidence.

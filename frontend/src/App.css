@@ -361,3 +361,172 @@ button:disabled {
     gap: 0.15rem;
   }
 }
+
+/* Homework 7 Part 4 bike-cost agent */
+
+.bike-agent-page {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.bike-agent-form {
+  padding: 1.5rem;
+}
+
+.agent-loading,
+.recommendation-card {
+  padding: 1.5rem;
+}
+
+.recommendation-card {
+  border-color: #b8c9fa;
+  background: linear-gradient(
+    135deg,
+    #f7f9ff,
+    #f3efff
+  );
+}
+
+.recommendation-card h3 {
+  margin: 0.3rem 0 0.75rem;
+  color: #234fc0;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.recommendation-card > p:last-of-type {
+  color: #364159;
+  line-height: 1.65;
+}
+
+.cost-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    4,
+    minmax(0, 1fr)
+  );
+  gap: 0.8rem;
+  margin-top: 1.25rem;
+}
+
+.cost-grid article {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem;
+  border: 1px solid #d7def0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.cost-grid span {
+  color: #68738a;
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+
+.cost-grid strong {
+  color: #172033;
+  font-size: 1.2rem;
+}
+
+.agent-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    2,
+    minmax(0, 1fr)
+  );
+  gap: 1.25rem;
+}
+
+.agent-detail-grid > article {
+  padding: 1.5rem;
+}
+
+.agent-metrics {
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 0;
+}
+
+.agent-metrics div {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 0.75rem;
+}
+
+.agent-metrics dt {
+  color: #68738a;
+  font-weight: 750;
+}
+
+.agent-metrics dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.hash-text {
+  color: #68738a;
+  font-family: monospace;
+  font-size: 0.77rem;
+  overflow-wrap: anywhere;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.weekly-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.weekly-table th,
+.weekly-table td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #e1e6f0;
+  text-align: left;
+}
+
+.weekly-table th {
+  color: #4d5870;
+  background: #f5f7fb;
+}
+
+.tool-timeline {
+  display: grid;
+  gap: 0.85rem;
+  padding-left: 1.4rem;
+}
+
+.tool-timeline li {
+  padding: 0.85rem 1rem;
+  border-left: 4px solid #315bc8;
+  border-radius: 8px;
+  background: #f5f7fb;
+}
+
+.tool-timeline li.observation {
+  border-left-color: #4a9b72;
+  background: #f0faf5;
+}
+
+.tool-timeline pre {
+  margin: 0.55rem 0 0;
+  color: #364159;
+  font-family: monospace;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .cost-grid,
+  .agent-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-metrics div {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+}
