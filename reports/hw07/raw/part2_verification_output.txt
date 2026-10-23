@@ -1,0 +1,42 @@
+HOMEWORK 7 PART 2: MULTI-STEP VERIFICATION
+============================================================
+===== TASK A: search_then_detail =====
+Status: completed
+Tool calls: 2
+Repair used: False
+  Step 1: search_incidents {'query': 'Service Delay', 'limit': 3}
+    Observation: count=3 first_ids=[9, 13, 14]
+  Step 2: incident_detail {'incident_id': 9}
+    Observation: id=9 code=INC-000009 route=816 category=Service Delay agency=Santa Clara Valley Transportation Authority
+Deterministic verification: True
+Verification note: Search followed by detail lookup.
+Final answer: Incident code: INC-000009, Route: 816, Category: Service Delay, Agency: Santa Clara Valley Transportation Authority
+
+===== TASK B: aggregate_then_example =====
+Status: completed
+Tool calls: 2
+Repair used: False
+  Step 1: aggregate_incidents {'group_by': 'category'}
+    Observation: group_by=category total=5000 first_group={'affected_vehicle_count': 1273, 'group': 'Vehicle Breakdown', 'incident_count': 1273}
+  Step 2: search_incidents {'query': 'Vehicle Breakdown', 'limit': 2}
+    Observation: count=2 first_ids=[1, 4]
+Deterministic verification: True
+Verification note: Aggregation followed by supporting search.
+Final answer: The category with the highest incident count is 'Vehicle Breakdown' with 1273 incidents. A supporting example is incident ID 1: 'Vehicle Breakdown 0001 at Alum Rock' affecting route 804.
+
+===== TASK C: compare_two_incidents =====
+Status: completed
+Tool calls: 3
+Repair used: False
+  Step 1: search_incidents {'query': 'Vehicle Breakdown', 'limit': 3}
+    Observation: count=3 first_ids=[1, 4, 6]
+  Step 2: incident_detail {'incident_id': 1}
+    Observation: id=1 code=INC-000001 route=804 category=Vehicle Breakdown agency=Santa Clara Valley Transportation Authority
+  Step 3: incident_detail {'incident_id': 4}
+    Observation: id=4 code=INC-000004 route=954 category=Vehicle Breakdown agency=Santa Clara Valley Transportation Authority
+Deterministic verification: True
+Verification note: Search followed by two distinct detail lookups.
+Final answer: Incident 1 (route 804) and Incident 4 (route 954) both have category 'Vehicle Breakdown' and agency 'Santa Clara Valley Transportation Authority' with 1 affected vehicle each. They differ in route numbers and descriptions of traffic conditions affecting service.
+
+Verified tasks: 3/3
+Saved: reports/hw07/raw/part2_verification_results.json

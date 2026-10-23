@@ -11,6 +11,8 @@ repos:
           code/hw4_backend/schemas.py
           code/hw5_backend/agencies.py
           code/hw7_backend
+          code/hw7_agent
+          src/model_client.py
         language: system
         pass_filenames: false
 
@@ -24,5 +26,7 @@ repos:
           code/hw4_backend/schemas.py
           code/hw5_backend/agencies.py
           code/hw7_backend
+          code/hw7_agent
+          src/model_client.py
         language: system
         pass_filenames: false

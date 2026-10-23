@@ -29,3 +29,46 @@ to the preserved database on port 3308, the idempotent migration
 completed successfully.
 
 Ruff linting, Ruff formatting, and both pre-commit hooks passed.
+
+PART 2: HANDWRITTEN AGENT LOOP
+===============================
+
+The Part 2 agent reused the HW1 Ollama model adapter and the three
+HW5 municipal-transit tools: search_incidents, incident_detail,
+and aggregate_incidents. Tool observations were appended to the
+conversation as tool-role messages.
+
+The loop used a hard seven-iteration ceiling and permitted one
+repair attempt for an unknown tool, malformed arguments, schema
+failure, or text returned when a structured action was required.
+
+Fixed verification results:
+- Task A: search_incidents followed by incident_detail; passed.
+- Task B: aggregate_incidents followed by search_incidents; passed.
+- Task C: search_incidents followed by two distinct
+  incident_detail calls; passed.
+- Deterministic verification: 3/3 tasks passed.
+
+Error recovery:
+- Requested incident ID 999999.
+- The tool returned "Incident 999999 was not found."
+- The agent explained the error and completed without crashing.
+
+Reliability experiment:
+- Model: qwen3:8b
+- Temperature: 0.0
+- Extended thinking: disabled
+- Context size: 4096
+- Fixed attempts: 20
+- Total tool calls: 46
+- Well-formed before repair: 20/20 (100.0%)
+- Well-formed after repair: 20/20 (100.0%)
+- Malformed arguments: 0
+- Unknown tools: 0
+- Text when a tool was required: 0
+- Lost multi-step chains: 0
+- Total experiment runtime: 7 minutes 5 seconds
+
+No reliability attempt required repair. The one-repair path remains
+implemented and bounded, but all 20 fixed attempts were well formed
+on their initial paths.

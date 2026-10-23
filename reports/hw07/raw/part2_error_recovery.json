@@ -1,0 +1,39 @@
+{
+  "prompt": "Call incident_detail once for incident_id 999999. If the tool reports that the incident does not exist, return a concise final answer explaining the error. Do not substitute another incident ID.",
+  "handled_without_crash": true,
+  "result": {
+    "run_id": "d8f77796-410c-4673-b22f-86ffff26b048",
+    "user_input": "Call incident_detail once for incident_id 999999. If the tool reports that the incident does not exist, return a concise final answer explaining the error. Do not substitute another incident ID.",
+    "ok": true,
+    "status": "completed",
+    "answer": "The incident with ID 999999 could not be found in the system. Please verify the incident ID and try again.",
+    "iterations": 2,
+    "total_tool_calls": 1,
+    "repair_used": false,
+    "failures": [],
+    "total_input_tokens": 602,
+    "total_output_tokens": 1245,
+    "total_tokens": 1847,
+    "total_latency_ms": 83072.53,
+    "trace": [
+      {
+        "iteration": 1,
+        "model_content": "{\n\n  \"action\": \"tool\",\n  \"name\": \"incident_detail\",\n  \"inputs\": {\n    \"incident_id\": 999999\n  }\n}",
+        "action": "tool",
+        "tool_name": "incident_detail",
+        "tool_inputs": {
+          "incident_id": 999999
+        },
+        "tool_output": "{\"data\": {}, \"error\": \"Incident 999999 was not found\", \"ok\": false}"
+      },
+      {
+        "iteration": 2,
+        "model_content": "{\n\n  \"action\": \"final\",\n  \"answer\": \"The incident with ID 999999 could not be found in the system. Please verify the incident ID and try again.\"\n}",
+        "action": "final",
+        "answer": "The incident with ID 999999 could not be found in the system. Please verify the incident ID and try again."
+      }
+    ],
+    "started_at": "2026-10-23T01:30:50.887641+00:00",
+    "finished_at": "2026-10-23T01:32:14.037732+00:00"
+  }
+}

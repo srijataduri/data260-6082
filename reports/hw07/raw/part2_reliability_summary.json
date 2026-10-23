@@ -1,0 +1,18 @@
+{
+  "attempts": 20,
+  "model": "qwen3:8b",
+  "temperature": 0.0,
+  "well_formed_before_repair_count": 20,
+  "well_formed_before_repair_rate": 1.0,
+  "well_formed_after_repair_count": 20,
+  "well_formed_after_repair_rate": 1.0,
+  "failure_counts": {
+    "malformed_arguments": 0,
+    "unknown_tool": 0,
+    "text_when_tool_required": 0,
+    "lost_multi_step_chain": 0
+  },
+  "total_tool_calls": 46,
+  "think": false,
+  "num_ctx": 4096
+}

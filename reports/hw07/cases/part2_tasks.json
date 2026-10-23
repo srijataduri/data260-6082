@@ -1,0 +1,20 @@
+[
+  {
+    "task_id": "A",
+    "name": "search_then_detail",
+    "minimum_tool_calls": 2,
+    "prompt": "Complete this verification without follow-up questions. First call search_incidents with query Service Delay and limit 3. Take the incident_id from the first returned incident and call incident_detail for that ID. Only after both calls, summarize the incident code, route, category, and agency."
+  },
+  {
+    "task_id": "B",
+    "name": "aggregate_then_example",
+    "minimum_tool_calls": 2,
+    "prompt": "Complete this verification without follow-up questions. First call aggregate_incidents with group_by category. Identify the category with the highest incident count from that observation. Then call search_incidents using that category as the query and limit 2. Only after both calls, report the aggregate count and one supporting incident example."
+  },
+  {
+    "task_id": "C",
+    "name": "compare_two_incidents",
+    "minimum_tool_calls": 3,
+    "prompt": "Complete this verification without follow-up questions. First call search_incidents with query Vehicle Breakdown and limit 3. Select the first two different incident IDs from the result. Call incident_detail separately for each ID. Only after all three calls, compare their routes, categories, agencies, and affected vehicle counts."
+  }
+]
