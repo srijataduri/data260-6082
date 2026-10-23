@@ -72,3 +72,39 @@ Reliability experiment:
 No reliability attempt required repair. The one-repair path remains
 implemented and bounded, but all 20 fixed attempts were well formed
 on their initial paths.
+
+PART 3: BOUNDED REFLEXION
+==========================
+
+The original and Reflexion agents were evaluated on the same three
+fixed multi-step tasks using qwen3:8b, temperature 0.0, context size
+4096, and extended thinking disabled.
+
+Original loop:
+- Tasks passed: 3/3
+- Unsupported claims: 0
+- Tool calls: 7
+- Tokens: 8,793
+- Total latency: 60,092.52 ms
+- Verifier false rejections: 0
+
+Reflexion loop:
+- Tasks passed: 3/3
+- Unsupported claims: 0
+- Retry rate on fixed tasks: 0.0%
+- Tool calls: 7
+- Tokens: 8,793
+- Total latency: 50,716.72 ms
+- Verifier false rejections: 0
+
+A controlled failed-then-retried test used a two-iteration ceiling
+for the first attempt. The first attempt stopped at the iteration
+ceiling after completing two tool calls but before producing a final
+answer. The stored reflection recorded the failure evidence and a
+revised strategy. The second attempt completed successfully.
+
+The Reflexion implementation permits at most two retries and enforces
+hard tool and token budgets. Its stop reasons are success,
+budget_exhausted, and human_review. Reflections are stored as
+untrusted run-local data and cannot modify system instructions,
+approved tools, permissions, budgets, or safety requirements.

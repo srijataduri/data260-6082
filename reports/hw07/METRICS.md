@@ -47,3 +47,28 @@
 
 All attempts used `qwen3:8b`, temperature `0.0`, context size
 `4096`, and extended thinking disabled.
+
+## Part 3: Bounded Reflexion
+
+| Metric | Original | Reflexion |
+|---|---:|---:|
+| Task success | 3/3 | 3/3 |
+| Unsupported claims | 0 | 0 |
+| Retry rate | 0.0% | 0.0% |
+| Tool calls | 7 | 7 |
+| Tokens | 8,793 | 8,793 |
+| Total latency | 60,092.52 ms | 50,716.72 ms |
+| Verifier false rejections | 0 | 0 |
+
+### Failed-Then-Retried Demonstration
+
+- Final result: successful
+- Attempts: 2
+- Retries: 1
+- Total tool calls: 4
+- First-attempt result: iteration ceiling
+- Second-attempt result: completed
+- Maximum Reflexion retries: 2
+- Tool budget: enforced
+- Token budget: enforced
+- Stored reflection count: 1
