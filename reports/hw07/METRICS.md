@@ -149,3 +149,19 @@ The original prefix-only check did not recognize `find . -delete` as
 destructive. The corrected `is_destructive()` check identifies the
 `-delete` action, and `confirm_bash()` blocks it without confirmation.
 The destructive command was never executed.
+### Part 6 Assignment-Compliance Correction
+
+| Requirement | Result |
+|---|---|
+| Three Python files created | 3/3 |
+| Glob pattern | `python_cases/*.py` |
+| Search term | `DEBUG` |
+| Matching file | `python_cases/config.py` |
+| Matching file displayed | Passed |
+| `read_file(max_lines=...)` | Passed |
+| `edit_file` short diff | Passed |
+| `search_in_files(file_pattern=...)` | Passed |
+| Allowed commands executed | 5/5 |
+| Unsafe commands blocked | 5/5 |
+| False allow corrected | Passed |
+| Testing restricted to sandbox | Passed |

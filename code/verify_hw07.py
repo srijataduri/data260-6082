@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import py_compile
 import re
+import subprocess
 from pathlib import Path
 from typing import Any
 
@@ -40,6 +41,19 @@ def load_json(relative_path: str) -> Any:
     """Load one repository JSON file."""
 
     return json.loads((ROOT / relative_path).read_text(encoding="utf-8"))
+
+
+def current_commit_hash() -> str:
+    """Return the Git commit tested by this verification run."""
+
+    completed = subprocess.run(
+        ["git", "rev-parse", "HEAD"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    return completed.stdout.strip()
 
 
 def verify_required_files() -> None:
@@ -238,9 +252,21 @@ def verify_part6() -> None:
 
     evidence = load_json("reports/hw07/raw/part6/file_tool_results.json")
 
+    file_tools = evidence["file_tools"]
+    search = file_tools["search"]
+    read = file_tools["read"]
+    edit = file_tools["edit"]
+
     passed = (
         evidence["sandbox_only"] is True
-        and evidence["file_tools"]["integration_passed"] is True
+        and file_tools["integration_passed"] is True
+        and len(file_tools["python_setup"]) == 3
+        and file_tools["glob"]["count"] == 3
+        and search["count"] >= 1
+        and search["file_pattern"] == "python_cases/*.py"
+        and "DEBUG" in read["content"]
+        and "lines_returned" in read
+        and bool(edit["diff"])
         and evidence["bash_safety"]["allowed_count"] == 5
         and evidence["bash_safety"]["blocked_count"] == 5
         and evidence["false_allow_correction"]["corrected_destructive"] is True
@@ -250,7 +276,11 @@ def verify_part6() -> None:
     record(
         "Part 6 file-tool safety",
         passed,
-        "integration passed, 5 allowed, 5 blocked, false allow corrected",
+        (
+            "3 Python files, DEBUG integration, max_lines, "
+            "edit diff, file_pattern, 5 allowed, 5 blocked, "
+            "and false-allow correction verified"
+        ),
     )
 
 
@@ -356,6 +386,21 @@ def main() -> None:
         },
         "repository": ("https://github.com/srijataduri/data260-6082"),
         "branch": "hw7-work",
+        "commit_hash": current_commit_hash(),
+        "configuration": {
+            "SID4": 6082,
+            "PORT_BASE": 8682,
+            "PREFIX": "s6082",
+            "SEED": 6082,
+            "VERIFY_SEED": 266082,
+            "DOMAIN_ID": 2,
+        },
+        "model_configuration": {
+            "model": "qwen3:8b",
+            "temperature": 0.0,
+            "num_ctx": 4096,
+            "extended_thinking": False,
+        },
         "all_passed": passed_count == len(results),
         "passed_checks": passed_count,
         "total_checks": len(results),

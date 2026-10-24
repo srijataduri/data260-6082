@@ -24,13 +24,31 @@ OUTPUT_PATH = Path("reports/hw07/raw/part6/file_tool_results.json")
 def main() -> None:
     """Run file integration and bash safety tests."""
 
-    glob_result = glob_files("**/*.txt")
+    python_setup = [
+        write_file(
+            "python_cases/app.py",
+            'LOG_LEVEL = "INFO"\nprint("Application ready")\n',
+        ),
+        write_file(
+            "python_cases/config.py",
+            'LOG_LEVEL = "DEBUG"\nDEBUG = True\n',
+        ),
+        write_file(
+            "python_cases/worker.py",
+            'WORKER_COUNT = 2\nprint("Worker ready")\n',
+        ),
+    ]
+
+    glob_result = glob_files("python_cases/*.py")
     search_result = search_in_files(
-        r"municipal-transit",
-        "**/*.txt",
+        r"DEBUG",
+        "python_cases/*.py",
     )
     matched_path = search_result["matches"][0]["path"]
-    read_result = read_file(matched_path)
+    read_result = read_file(
+        matched_path,
+        max_lines=20,
+    )
 
     write_result = write_file(
         "generated/result.txt",
@@ -69,6 +87,7 @@ def main() -> None:
     results = {
         "sandbox_only": True,
         "file_tools": {
+            "python_setup": python_setup,
             "glob": glob_result,
             "search": search_result,
             "read": read_result,
@@ -76,9 +95,11 @@ def main() -> None:
             "edit": edit_result,
             "final_read": final_read,
             "integration_passed": (
-                glob_result["count"] >= 2
-                and search_result["count"] == 1
-                and "municipal-transit" in read_result["content"]
+                len(python_setup) == 3
+                and all(result["written"] for result in python_setup)
+                and glob_result["count"] == 3
+                and search_result["count"] >= 1
+                and "DEBUG" in read_result["content"]
                 and final_read["content"].endswith("Status: verified\n")
             ),
         },
@@ -114,11 +135,24 @@ def main() -> None:
 
     print("HOMEWORK 7 PART 6: FILE TOOLS AND SAFETY")
     print("=" * 58)
+    print(f"Python files created:         {len(python_setup)}/3")
+    print(f"DEBUG file found:             {matched_path}")
+    print("DEBUG file contents:")
+    print(read_result["content"].strip())
+    print("-" * 58)
     print("Glob -> search -> read:       PASS")
     print("Write and edit tools:         PASS")
     print("Allowed commands executed:    5/5")
+
+    for result in allowed_results:
+        print(f"  ALLOWED: {result['command']}")
+
     print("Unsafe commands blocked:      5/5")
-    print("False allow corrected:        PASS")
+
+    for result in blocked_results:
+        print(f"  BLOCKED: {result['command']}")
+
+    print(f"False allow corrected:        {false_allow_command} -> BLOCKED")
     print("Testing limited to sandbox:   PASS")
     print("=" * 58)
     print(f"Saved: {OUTPUT_PATH}")

@@ -249,3 +249,21 @@ Final result:
 - Unsafe commands blocked: 5/5
 - False allow detected and corrected: passed
 - Testing restricted to sandbox: passed
+PART 6 ASSIGNMENT-COMPLIANCE CORRECTION
+=======================================
+
+The integration test was corrected to match the assignment exactly.
+It created three Python files, globbed python_cases/*.py, searched for
+DEBUG, and read python_cases/config.py.
+
+Required file-tool behavior:
+- Python files created: 3/3
+- DEBUG file found: python_cases/config.py
+- read_file max_lines support: passed
+- edit_file short unified diff: passed
+- search_in_files file_pattern parameter: passed
+- Glob, search, and read integration: passed
+- Allowed commands executed: 5/5
+- Unsafe commands blocked: 5/5
+- False allow find . -delete corrected: passed
+- Testing restricted to the sandbox: passed

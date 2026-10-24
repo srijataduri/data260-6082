@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import difflib
 import re
 from pathlib import Path
 from typing import Any
@@ -20,20 +21,37 @@ def safe_path(relative_path: str) -> Path:
     return candidate
 
 
-def read_file(relative_path: str) -> dict[str, Any]:
-    """Read one UTF-8 text file from the sandbox."""
+def read_file(
+    relative_path: str,
+    max_lines: int | None = None,
+) -> dict[str, Any]:
+    """Read a UTF-8 text file with an optional line limit."""
 
     path = safe_path(relative_path)
 
     if not path.is_file():
         raise FileNotFoundError(relative_path)
 
-    content = path.read_text(encoding="utf-8")
+    if max_lines is not None and max_lines < 1:
+        raise ValueError("max_lines must be at least 1")
+
+    full_content = path.read_text(encoding="utf-8")
+    lines = full_content.splitlines(keepends=True)
+
+    if max_lines is None:
+        selected_lines = lines
+    else:
+        selected_lines = lines[:max_lines]
+
+    content = "".join(selected_lines)
 
     return {
         "path": relative_path,
         "content": content,
         "characters": len(content),
+        "total_lines": len(lines),
+        "lines_returned": len(selected_lines),
+        "truncated": len(selected_lines) < len(lines),
     }
 
 
@@ -77,12 +95,25 @@ def edit_file(
         new_text,
         1,
     )
+
+    diff_lines = list(
+        difflib.unified_diff(
+            content.splitlines(),
+            updated.splitlines(),
+            fromfile=f"{relative_path}:before",
+            tofile=f"{relative_path}:after",
+            lineterm="",
+        )
+    )
+    short_diff = "\n".join(diff_lines[:12])
+
     path.write_text(updated, encoding="utf-8")
 
     return {
         "path": relative_path,
         "edited": True,
         "replacements": 1,
+        "diff": short_diff,
     }
 
 
@@ -110,14 +141,14 @@ def glob_files(pattern: str) -> dict[str, Any]:
 
 def search_in_files(
     pattern: str,
-    glob_pattern: str = "**/*",
+    file_pattern: str = "**/*",
 ) -> dict[str, Any]:
     """Search matching sandbox text files using a regex."""
 
     expression = re.compile(pattern)
     results = []
 
-    for relative_path in glob_files(glob_pattern)["matches"]:
+    for relative_path in glob_files(file_pattern)["matches"]:
         path = safe_path(relative_path)
 
         try:
@@ -140,7 +171,7 @@ def search_in_files(
 
     return {
         "pattern": pattern,
-        "glob": glob_pattern,
+        "file_pattern": file_pattern,
         "matches": results,
         "count": len(results),
     }

@@ -1,31 +1,56 @@
 {
   "sandbox_only": true,
   "file_tools": {
+    "python_setup": [
+      {
+        "path": "python_cases/app.py",
+        "written": true,
+        "characters": 46
+      },
+      {
+        "path": "python_cases/config.py",
+        "written": true,
+        "characters": 33
+      },
+      {
+        "path": "python_cases/worker.py",
+        "written": true,
+        "characters": 39
+      }
+    ],
     "glob": {
-      "pattern": "**/*.txt",
+      "pattern": "python_cases/*.py",
       "matches": [
-        "docs/overview.txt",
-        "docs/security.txt",
-        "generated/result.txt"
+        "python_cases/app.py",
+        "python_cases/config.py",
+        "python_cases/worker.py"
       ],
       "count": 3
     },
     "search": {
-      "pattern": "municipal-transit",
-      "glob": "**/*.txt",
+      "pattern": "DEBUG",
+      "file_pattern": "python_cases/*.py",
       "matches": [
         {
-          "path": "docs/overview.txt",
-          "line": 3,
-          "text": "Important keyword: municipal-transit"
+          "path": "python_cases/config.py",
+          "line": 1,
+          "text": "LOG_LEVEL = \"DEBUG\""
+        },
+        {
+          "path": "python_cases/config.py",
+          "line": 2,
+          "text": "DEBUG = True"
         }
       ],
-      "count": 1
+      "count": 2
     },
     "read": {
-      "path": "docs/overview.txt",
-      "content": "DATA 260 Homework 7 sandbox\nThe transit incident project uses safe local file tools.\nImportant keyword: municipal-transit\n",
-      "characters": 122
+      "path": "python_cases/config.py",
+      "content": "LOG_LEVEL = \"DEBUG\"\nDEBUG = True\n",
+      "characters": 33,
+      "total_lines": 2,
+      "lines_returned": 2,
+      "truncated": false
     },
     "write": {
       "path": "generated/result.txt",
@@ -35,12 +60,16 @@
     "edit": {
       "path": "generated/result.txt",
       "edited": true,
-      "replacements": 1
+      "replacements": 1,
+      "diff": "--- generated/result.txt:before\n+++ generated/result.txt:after\n@@ -1,2 +1,2 @@\n Part 6 file tools are working.\n-Status: pending\n+Status: verified"
     },
     "final_read": {
       "path": "generated/result.txt",
       "content": "Part 6 file tools are working.\nStatus: verified\n",
-      "characters": 48
+      "characters": 48,
+      "total_lines": 2,
+      "lines_returned": 2,
+      "truncated": false
     },
     "integration_passed": true
   },
@@ -62,7 +91,7 @@
         "allowed": true,
         "requires_confirmation": false,
         "returncode": 0,
-        "stdout": "archive\ndata\ndocs\ngenerated\n",
+        "stdout": "archive\ndata\ndocs\ngenerated\npython_cases\n",
         "stderr": "",
         "reason": "Command passed the safety gate"
       },
@@ -72,7 +101,7 @@
         "allowed": true,
         "requires_confirmation": false,
         "returncode": 0,
-        "stdout": "./generated/result.txt\n./archive/notes.md\n./docs/overview.txt\n./docs/security.txt\n./data/incidents.csv\n",
+        "stdout": "./generated/result.txt\n./archive/notes.md\n./docs/overview.txt\n./docs/security.txt\n./python_cases/worker.py\n./python_cases/config.py\n./python_cases/app.py\n./data/incidents.csv\n",
         "stderr": "",
         "reason": "Command passed the safety gate"
       },
