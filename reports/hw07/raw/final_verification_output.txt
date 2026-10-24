@@ -5,7 +5,7 @@ PASS: Part 2 handwritten agent — 3/3 tasks, error recovery, and 20 reliability
 PASS: Part 3 bounded Reflexion — original and Reflexion loops passed 3/3; retry demonstration verified
 PASS: Part 4 framework ReAct — both 500-row scenarios, opposite recommendations, and 5-call runs verified
 PASS: Part 5 prompt-injection security — 3 compromised before defense and 3 blocked by layered defense
-PASS: Part 6 file-tool safety — integration passed, 5 allowed, 5 blocked, false allow corrected
+PASS: Part 6 file-tool safety — 3 Python files, DEBUG integration, max_lines, edit diff, file_pattern, 5 allowed, 5 blocked, and false-allow correction verified
 PASS: Evidence screenshots — 10 screenshots found
 PASS: Secret scan — no JWTs, embedded database passwords, or assigned JWT secrets found
 ========================================================================

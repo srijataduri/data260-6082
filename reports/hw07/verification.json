@@ -7,6 +7,21 @@
   },
   "repository": "https://github.com/srijataduri/data260-6082",
   "branch": "hw7-work",
+  "commit_hash": "e772904d1ca3f626b28872a7687a173dc67dcee0",
+  "configuration": {
+    "SID4": 6082,
+    "PORT_BASE": 8682,
+    "PREFIX": "s6082",
+    "SEED": 6082,
+    "VERIFY_SEED": 266082,
+    "DOMAIN_ID": 2
+  },
+  "model_configuration": {
+    "model": "qwen3:8b",
+    "temperature": 0.0,
+    "num_ctx": 4096,
+    "extended_thinking": false
+  },
   "all_passed": true,
   "passed_checks": 10,
   "total_checks": 10,
@@ -49,7 +64,7 @@
     {
       "name": "Part 6 file-tool safety",
       "passed": true,
-      "details": "integration passed, 5 allowed, 5 blocked, false allow corrected"
+      "details": "3 Python files, DEBUG integration, max_lines, edit diff, file_pattern, 5 allowed, 5 blocked, and false-allow correction verified"
     },
     {
       "name": "Evidence screenshots",
