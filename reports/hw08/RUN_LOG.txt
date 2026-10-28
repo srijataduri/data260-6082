@@ -1,0 +1,43 @@
+HOMEWORK 8 PART 1: KAFKA REQUEST/RESPONSE
+=========================================
+
+Run date: 2026-10-27
+Student: Srija Taduri
+SID4: 6082
+Domain: Municipal Transit Incidents
+
+Docker services:
+- s6082-kafka: running and healthy
+- s6082-worker: running
+- s6082-api: running on port 8682
+
+Kafka topics:
+- s6082_entity_requests
+- s6082_entity_responses
+
+Operations tested:
+- CREATE_INCIDENT
+- GET_INCIDENT
+
+The CREATE_INCIDENT request validated the incident data, generated a
+UUID, stored the incident in the worker's in-memory dictionary, and
+returned success=true.
+
+The GET_INCIDENT request used the generated UUID and returned the
+complete incident. The same correlation_id was preserved through the
+client, FastAPI wrapper, request topic, worker, response topic, and
+final client response.
+
+Additional worker tests verified:
+- Missing entity: clean Entity not found response
+- Unknown operation: clean Unknown operation response
+- Invalid incident data: clean validation error
+- Worker offset committed after successful response publication
+
+Final result:
+- CREATE_INCIDENT: PASS
+- GET_INCIDENT: PASS
+- UUID generation: PASS
+- Correlation ID preservation: PASS
+- Complete Kafka message flow: PASS
+- Required topics: PASS

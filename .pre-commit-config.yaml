@@ -14,6 +14,7 @@ repos:
           code/hw7_agent
           code/hw7_react
           code/hw7_file_tools
+          code/hw8_kafka
           src/model_client.py
         language: system
         pass_filenames: false
@@ -31,6 +32,7 @@ repos:
           code/hw7_agent
           code/hw7_react
           code/hw7_file_tools
+          code/hw8_kafka
           src/model_client.py
         language: system
         pass_filenames: false

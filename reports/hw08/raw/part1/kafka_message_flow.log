@@ -1,0 +1,37 @@
+s6082-api  | INFO:     Started server process [1]
+s6082-api  | INFO:     Waiting for application startup.
+s6082-api  | [API] Kafka RPC started
+s6082-api  | [API] Listening on s6082_entity_responses
+s6082-api  | [API] Server started at http://127.0.0.1:8682
+s6082-api  | INFO:     Application startup complete.
+s6082-api  | INFO:     Uvicorn running on http://0.0.0.0:8682 (Press CTRL+C to quit)
+s6082-api  | INFO:     192.168.65.1:31736 - "GET /health HTTP/1.1" 200 OK
+s6082-api  | INFO:     192.168.65.1:59578 - "GET / HTTP/1.1" 200 OK
+s6082-api  | [API] REQUEST SEND topic=s6082_entity_requests operation=CREATE_INCIDENT correlation_id=bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e
+s6082-api  | [API] REQUEST {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "data": {"affected_vehicle_count": 2, "category": "Service Delay", "description": "Road construction caused a major delay near downtown San Jose.", "incident_title": "Route 22 Downtown Service Delay", "route_number": "22"}, "operation": "CREATE_INCIDENT", "reply_to": "s6082_entity_responses"}
+s6082-api  | [API] REQUEST SENT topic=s6082_entity_requests partition=0 offset=0
+s6082-api  | [API] RESPONSE RECEIVED topic=s6082_entity_responses partition=0 offset=0
+s6082-api  | [API] RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "message": "Entity created", "success": true}
+s6082-api  | [API] CLIENT RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "message": "Entity created", "success": true}
+s6082-api  | INFO:     192.168.65.1:30010 - "POST /api/hw8/incidents HTTP/1.1" 200 OK
+s6082-api  | [API] REQUEST SEND topic=s6082_entity_requests operation=GET_INCIDENT correlation_id=bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e
+s6082-api  | [API] REQUEST {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "data": {"entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595"}, "operation": "GET_INCIDENT", "reply_to": "s6082_entity_responses"}
+s6082-api  | [API] REQUEST SENT topic=s6082_entity_requests partition=0 offset=1
+s6082-api  | [API] RESPONSE RECEIVED topic=s6082_entity_responses partition=0 offset=1
+s6082-api  | [API] RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity": {"affected_vehicle_count": 2, "category": "Service Delay", "description": "Road construction caused a major delay near downtown San Jose.", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "incident_title": "Route 22 Downtown Service Delay", "route_number": "22"}, "success": true}
+s6082-api  | [API] CLIENT RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity": {"affected_vehicle_count": 2, "category": "Service Delay", "description": "Road construction caused a major delay near downtown San Jose.", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "incident_title": "Route 22 Downtown Service Delay", "route_number": "22"}, "success": true}
+s6082-api  | INFO:     192.168.65.1:35038 - "POST /api/hw8/incidents HTTP/1.1" 200 OK
+s6082-worker  | Consumer is ready and listening...
+s6082-worker  | [WORKER] Request topic: s6082_entity_requests
+s6082-worker  | [WORKER] RECEIVED topic=s6082_entity_requests partition=0 offset=0
+s6082-worker  | [WORKER] REQUEST {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "data": {"affected_vehicle_count": 2, "category": "Service Delay", "description": "Road construction caused a major delay near downtown San Jose.", "incident_title": "Route 22 Downtown Service Delay", "route_number": "22"}, "operation": "CREATE_INCIDENT", "reply_to": "s6082_entity_responses"}
+s6082-worker  | [WORKER] PROCESSED operation=CREATE_INCIDENT correlation_id=bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e success=True
+s6082-worker  | [WORKER] REPLIED topic=s6082_entity_responses partition=0 offset=0
+s6082-worker  | [WORKER] RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "message": "Entity created", "success": true}
+s6082-worker  | [WORKER] OFFSET COMMITTED
+s6082-worker  | [WORKER] RECEIVED topic=s6082_entity_requests partition=0 offset=1
+s6082-worker  | [WORKER] REQUEST {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "data": {"entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595"}, "operation": "GET_INCIDENT", "reply_to": "s6082_entity_responses"}
+s6082-worker  | [WORKER] PROCESSED operation=GET_INCIDENT correlation_id=bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e success=True
+s6082-worker  | [WORKER] REPLIED topic=s6082_entity_responses partition=0 offset=1
+s6082-worker  | [WORKER] RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity": {"affected_vehicle_count": 2, "category": "Service Delay", "description": "Road construction caused a major delay near downtown San Jose.", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "incident_title": "Route 22 Downtown Service Delay", "route_number": "22"}, "success": true}
+s6082-worker  | [WORKER] OFFSET COMMITTED

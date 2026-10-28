@@ -1,0 +1,26 @@
+{
+  "student": "Srija Taduri",
+  "sid4": 6082,
+  "request_topic": "s6082_entity_requests",
+  "response_topic": "s6082_entity_responses",
+  "correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e",
+  "create_response": {
+    "correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e",
+    "success": true,
+    "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595",
+    "message": "Entity created"
+  },
+  "get_response": {
+    "correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e",
+    "success": true,
+    "entity": {
+      "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595",
+      "incident_title": "Route 22 Downtown Service Delay",
+      "category": "Service Delay",
+      "route_number": "22",
+      "description": "Road construction caused a major delay near downtown San Jose.",
+      "affected_vehicle_count": 2
+    }
+  },
+  "correlation_id_preserved": true
+}
