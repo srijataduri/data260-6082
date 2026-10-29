@@ -1,0 +1,15 @@
+[RETRY] attempt=1 error=Missing question
+[RETRY] attempt=2 error=Missing question
+[RETRY] attempt=3 error=Missing question
+HOMEWORK 8 PART 3: POISON MESSAGE AND DLQ
+============================================================
+Retry attempts:          3/3
+Final error:             Missing question
+Source offset committed: True
+Dead-letter status:      dead_letter
+Dead-letter topic:       s6082_dead_letter
+Correlation ID preserved: True
+============================================================
+PASS: POISON MESSAGE RETRIED THREE TIMES
+PASS: FAILED MESSAGE SENT TO DEAD-LETTER TOPIC
+Saved: reports/hw08/raw/part3/poison_result.json

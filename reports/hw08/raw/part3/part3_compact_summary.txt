@@ -1,0 +1,30 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 8 PART 3: KAFKA RELIABILITY
+====================================================================
+DUPLICATE DELIVERY
+  Messages delivered:       2
+  Business actions:         1
+  Duplicates suppressed:    1
+
+WORKER DEATH
+  Original/recovered offset: 1
+  Redelivery verified:      True
+  Manual commit verified:   True
+
+POISON MESSAGE
+  Retry attempts:           3/3
+  Dead-letter status:       dead_letter
+  Correlation preserved:    True
+
+ORDERING WITH TWO WRITERS
+  Messages per run:         20
+  VERIFY_SEED:              266082
+  Unkeyed partitions:       [0, 1]
+  Unkeyed order preserved:  False
+  Keyed partition:          [1]
+  Keyed order preserved:    True
+====================================================================
+PASS: DUPLICATE SUPPRESSION
+PASS: WORKER-DEATH RECOVERY
+PASS: RETRIES AND DEAD LETTER
+PASS: KEYED ORDERING 20/20

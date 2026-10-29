@@ -1,0 +1,21 @@
+{
+  "topic": "s6082_reliability_test",
+  "group_id": "s6082_crash_4b5470e8-5acf-4b44-b522-8c85d2c1f9e0",
+  "correlation_id": "crash-3b914123-4013-4340-80d0-78863efde176",
+  "published_partition": 1,
+  "published_offset": 1,
+  "first_worker": {
+    "topic": "s6082_reliability_test",
+    "partition": 1,
+    "offset": 1,
+    "correlation_id": "crash-3b914123-4013-4340-80d0-78863efde176",
+    "offset_committed": false
+  },
+  "worker_exit_code": -15,
+  "recovered_partition": 1,
+  "recovered_offset": 1,
+  "recovered_correlation_id": "crash-3b914123-4013-4340-80d0-78863efde176",
+  "committed_position": 2,
+  "redelivery_verified": true,
+  "manual_commit_verified": true
+}

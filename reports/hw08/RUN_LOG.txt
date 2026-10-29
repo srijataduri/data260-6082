@@ -81,3 +81,54 @@ The corrected run produced:
 - Correlation ID preserved: true
 
 Final result: PASS
+
+PART 3: KAFKA RELIABILITY AND ORDERING
+======================================
+
+Part 3 used dedicated Kafka experiment topics:
+
+- s6082_reliability_test: 2 partitions
+- s6082_dead_letter: 1 partition
+- s6082_ordering_results: 1 partition
+
+Duplicate and idempotency test:
+Two messages with the same correlation ID were published to the same
+partition. Both messages were delivered, but the durable idempotency
+store allowed only one business action and suppressed the duplicate.
+
+Worker-death and manual-offset test:
+A separate worker received a message and was terminated before
+committing its offset. A replacement consumer in the same group
+received the same partition, offset, and correlation ID. It committed
+the offset only after recovery processing completed.
+
+The first recovery attempt restarted at an older offset because the
+new consumer group did not have a committed baseline. The test was
+corrected by committing the current end position before publishing the
+failure-test message. The test message itself remained uncommitted
+until the recovery worker processed it.
+
+Poison-message test:
+A message with a blank question failed validation three times. After
+the third failure, a structured dead-letter message was published to
+s6082_dead_letter. The dead-letter message preserved the correlation
+ID, source topic, attempt count, error, and original payload.
+
+Ordering test:
+Twenty messages were generated with VERIFY_SEED 266082 and processed
+by two separate Writer processes. In the unkeyed run, messages used two
+partitions and completion order was not preserved. In the keyed run,
+all messages used the same key and partition, preserving sequence
+positions 0 through 19.
+
+Final results:
+- Duplicate messages delivered: 2
+- Business actions performed: 1
+- Duplicates suppressed: 1
+- Uncommitted message redelivered: passed
+- Manual commit after recovery: passed
+- Poison-message attempts: 3/3
+- Dead-letter publication: passed
+- Unkeyed ordering preserved: false
+- Keyed ordering preserved: true
+- Keyed positions preserved: 20/20

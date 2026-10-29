@@ -1,0 +1,11 @@
+HOMEWORK 8 PART 3: DUPLICATE AND IDEMPOTENCY
+============================================================
+Messages published:      2
+Messages received:       2
+Business actions:        1
+Duplicates suppressed:   1
+Same partition:          True
+Correlation ID:          duplicate-69e750af-6bfd-46af-b14b-101b837faf82
+============================================================
+PASS: DUPLICATE DELIVERY PRODUCED ONE BUSINESS ACTION
+Saved: reports/hw08/raw/part3/duplicate_result.json

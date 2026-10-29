@@ -1,0 +1,612 @@
+{
+  "message_count_per_run": 20,
+  "verify_seed": 266082,
+  "writer_processes": 2,
+  "unkeyed": {
+    "label": "unkeyed",
+    "keyed": false,
+    "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+    "message_count": 20,
+    "verify_seed": 266082,
+    "input_order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "completion_order": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "partitions_used": [
+      0,
+      1
+    ],
+    "workers_used": [
+      "WRITER-1",
+      "WRITER-2"
+    ],
+    "published": [
+      {
+        "sequence": 0,
+        "partition": 0,
+        "offset": 4
+      },
+      {
+        "sequence": 1,
+        "partition": 1,
+        "offset": 2
+      },
+      {
+        "sequence": 2,
+        "partition": 0,
+        "offset": 5
+      },
+      {
+        "sequence": 3,
+        "partition": 1,
+        "offset": 3
+      },
+      {
+        "sequence": 4,
+        "partition": 0,
+        "offset": 6
+      },
+      {
+        "sequence": 5,
+        "partition": 1,
+        "offset": 4
+      },
+      {
+        "sequence": 6,
+        "partition": 0,
+        "offset": 7
+      },
+      {
+        "sequence": 7,
+        "partition": 1,
+        "offset": 5
+      },
+      {
+        "sequence": 8,
+        "partition": 0,
+        "offset": 8
+      },
+      {
+        "sequence": 9,
+        "partition": 1,
+        "offset": 6
+      },
+      {
+        "sequence": 10,
+        "partition": 0,
+        "offset": 9
+      },
+      {
+        "sequence": 11,
+        "partition": 1,
+        "offset": 7
+      },
+      {
+        "sequence": 12,
+        "partition": 0,
+        "offset": 10
+      },
+      {
+        "sequence": 13,
+        "partition": 1,
+        "offset": 8
+      },
+      {
+        "sequence": 14,
+        "partition": 0,
+        "offset": 11
+      },
+      {
+        "sequence": 15,
+        "partition": 1,
+        "offset": 9
+      },
+      {
+        "sequence": 16,
+        "partition": 0,
+        "offset": 12
+      },
+      {
+        "sequence": 17,
+        "partition": 1,
+        "offset": 10
+      },
+      {
+        "sequence": 18,
+        "partition": 0,
+        "offset": 13
+      },
+      {
+        "sequence": 19,
+        "partition": 1,
+        "offset": 11
+      }
+    ],
+    "completed": [
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 1,
+        "input_partition": 1,
+        "input_offset": 2
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 3,
+        "input_partition": 1,
+        "input_offset": 3
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 5,
+        "input_partition": 1,
+        "input_offset": 4
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 7,
+        "input_partition": 1,
+        "input_offset": 5
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 9,
+        "input_partition": 1,
+        "input_offset": 6
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 11,
+        "input_partition": 1,
+        "input_offset": 7
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 13,
+        "input_partition": 1,
+        "input_offset": 8
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 15,
+        "input_partition": 1,
+        "input_offset": 9
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 17,
+        "input_partition": 1,
+        "input_offset": 10
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-1",
+        "sequence": 19,
+        "input_partition": 1,
+        "input_offset": 11
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 0,
+        "input_partition": 0,
+        "input_offset": 4
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 2,
+        "input_partition": 0,
+        "input_offset": 5
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 4,
+        "input_partition": 0,
+        "input_offset": 6
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 6,
+        "input_partition": 0,
+        "input_offset": 7
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 8,
+        "input_partition": 0,
+        "input_offset": 8
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 10,
+        "input_partition": 0,
+        "input_offset": 9
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 12,
+        "input_partition": 0,
+        "input_offset": 10
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 14,
+        "input_partition": 0,
+        "input_offset": 11
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 16,
+        "input_partition": 0,
+        "input_offset": 12
+      },
+      {
+        "run_id": "unkeyed-562be68b-9bb3-4f9a-b72b-5eee6c6cec98",
+        "worker": "WRITER-2",
+        "sequence": 18,
+        "input_partition": 0,
+        "input_offset": 13
+      }
+    ],
+    "order_preserved": false
+  },
+  "keyed": {
+    "label": "keyed",
+    "keyed": true,
+    "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+    "message_count": 20,
+    "verify_seed": 266082,
+    "input_order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "completion_order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "partitions_used": [
+      1
+    ],
+    "workers_used": [
+      "WRITER-1"
+    ],
+    "published": [
+      {
+        "sequence": 0,
+        "partition": 1,
+        "offset": 12
+      },
+      {
+        "sequence": 1,
+        "partition": 1,
+        "offset": 13
+      },
+      {
+        "sequence": 2,
+        "partition": 1,
+        "offset": 14
+      },
+      {
+        "sequence": 3,
+        "partition": 1,
+        "offset": 15
+      },
+      {
+        "sequence": 4,
+        "partition": 1,
+        "offset": 16
+      },
+      {
+        "sequence": 5,
+        "partition": 1,
+        "offset": 17
+      },
+      {
+        "sequence": 6,
+        "partition": 1,
+        "offset": 18
+      },
+      {
+        "sequence": 7,
+        "partition": 1,
+        "offset": 19
+      },
+      {
+        "sequence": 8,
+        "partition": 1,
+        "offset": 20
+      },
+      {
+        "sequence": 9,
+        "partition": 1,
+        "offset": 21
+      },
+      {
+        "sequence": 10,
+        "partition": 1,
+        "offset": 22
+      },
+      {
+        "sequence": 11,
+        "partition": 1,
+        "offset": 23
+      },
+      {
+        "sequence": 12,
+        "partition": 1,
+        "offset": 24
+      },
+      {
+        "sequence": 13,
+        "partition": 1,
+        "offset": 25
+      },
+      {
+        "sequence": 14,
+        "partition": 1,
+        "offset": 26
+      },
+      {
+        "sequence": 15,
+        "partition": 1,
+        "offset": 27
+      },
+      {
+        "sequence": 16,
+        "partition": 1,
+        "offset": 28
+      },
+      {
+        "sequence": 17,
+        "partition": 1,
+        "offset": 29
+      },
+      {
+        "sequence": 18,
+        "partition": 1,
+        "offset": 30
+      },
+      {
+        "sequence": 19,
+        "partition": 1,
+        "offset": 31
+      }
+    ],
+    "completed": [
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 0,
+        "input_partition": 1,
+        "input_offset": 12
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 1,
+        "input_partition": 1,
+        "input_offset": 13
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 2,
+        "input_partition": 1,
+        "input_offset": 14
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 3,
+        "input_partition": 1,
+        "input_offset": 15
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 4,
+        "input_partition": 1,
+        "input_offset": 16
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 5,
+        "input_partition": 1,
+        "input_offset": 17
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 6,
+        "input_partition": 1,
+        "input_offset": 18
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 7,
+        "input_partition": 1,
+        "input_offset": 19
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 8,
+        "input_partition": 1,
+        "input_offset": 20
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 9,
+        "input_partition": 1,
+        "input_offset": 21
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 10,
+        "input_partition": 1,
+        "input_offset": 22
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 11,
+        "input_partition": 1,
+        "input_offset": 23
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 12,
+        "input_partition": 1,
+        "input_offset": 24
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 13,
+        "input_partition": 1,
+        "input_offset": 25
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 14,
+        "input_partition": 1,
+        "input_offset": 26
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 15,
+        "input_partition": 1,
+        "input_offset": 27
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 16,
+        "input_partition": 1,
+        "input_offset": 28
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 17,
+        "input_partition": 1,
+        "input_offset": 29
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 18,
+        "input_partition": 1,
+        "input_offset": 30
+      },
+      {
+        "run_id": "keyed-969d725b-2d23-4adf-b85d-2091c92b4309",
+        "worker": "WRITER-1",
+        "sequence": 19,
+        "input_partition": 1,
+        "input_offset": 31
+      }
+    ],
+    "order_preserved": true
+  },
+  "comparison_passed": true
+}

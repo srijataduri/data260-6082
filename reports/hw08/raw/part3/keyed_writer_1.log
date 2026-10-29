@@ -1,0 +1,21 @@
+[WRITER-1] READY group=s6082_ordering_keyed_fc2e7b08-6cfc-4a66-ab40-4dfcd1be2e04
+[WRITER-1] COMPLETED sequence=0 input_partition=1 result_offset=20
+[WRITER-1] COMPLETED sequence=1 input_partition=1 result_offset=21
+[WRITER-1] COMPLETED sequence=2 input_partition=1 result_offset=22
+[WRITER-1] COMPLETED sequence=3 input_partition=1 result_offset=23
+[WRITER-1] COMPLETED sequence=4 input_partition=1 result_offset=24
+[WRITER-1] COMPLETED sequence=5 input_partition=1 result_offset=25
+[WRITER-1] COMPLETED sequence=6 input_partition=1 result_offset=26
+[WRITER-1] COMPLETED sequence=7 input_partition=1 result_offset=27
+[WRITER-1] COMPLETED sequence=8 input_partition=1 result_offset=28
+[WRITER-1] COMPLETED sequence=9 input_partition=1 result_offset=29
+[WRITER-1] COMPLETED sequence=10 input_partition=1 result_offset=30
+[WRITER-1] COMPLETED sequence=11 input_partition=1 result_offset=31
+[WRITER-1] COMPLETED sequence=12 input_partition=1 result_offset=32
+[WRITER-1] COMPLETED sequence=13 input_partition=1 result_offset=33
+[WRITER-1] COMPLETED sequence=14 input_partition=1 result_offset=34
+[WRITER-1] COMPLETED sequence=15 input_partition=1 result_offset=35
+[WRITER-1] COMPLETED sequence=16 input_partition=1 result_offset=36
+[WRITER-1] COMPLETED sequence=17 input_partition=1 result_offset=37
+[WRITER-1] COMPLETED sequence=18 input_partition=1 result_offset=38
+[WRITER-1] COMPLETED sequence=19 input_partition=1 result_offset=39

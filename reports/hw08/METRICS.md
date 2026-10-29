@@ -65,3 +65,34 @@ published its response before committing the consumed request offset.
 | Correlation ID preserved | Passed |
 | Heartbeat errors after correction | 0 |
 | Duplicate processing after correction | 0 |
+
+## Part 3: Reliability and Ordering
+
+### Failure and Recovery Results
+
+| Experiment | Metric | Result |
+|---|---|---|
+| Duplicate delivery | Messages delivered | 2 |
+| Duplicate delivery | Business actions | 1 |
+| Duplicate delivery | Duplicates suppressed | 1 |
+| Worker death | Same offset redelivered | Passed |
+| Worker death | Correlation ID preserved | Passed |
+| Worker death | Manual commit after recovery | Passed |
+| Poison message | Retry attempts | 3/3 |
+| Poison message | Dead-letter publication | Passed |
+| Poison message | Dead-letter correlation preserved | Passed |
+
+### Ordering Results
+
+| Metric | Unkeyed | Keyed |
+|---|---:|---:|
+| Messages | 20 | 20 |
+| Writer processes configured | 2 | 2 |
+| Partitions used | 2 | 1 |
+| Order preserved | No | Yes |
+| Ordered positions | Not 20/20 | 20/20 |
+
+The ordering workload used `VERIFY_SEED=266082`. The unkeyed run used
+both partitions and produced cross-partition reordering. The keyed run
+placed all messages with the same key into one partition and preserved
+all sequence positions from 0 through 19.

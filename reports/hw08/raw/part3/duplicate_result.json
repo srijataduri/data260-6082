@@ -1,0 +1,35 @@
+{
+  "topic": "s6082_reliability_test",
+  "correlation_id": "duplicate-69e750af-6bfd-46af-b14b-101b837faf82",
+  "messages_published": 2,
+  "messages_received": 2,
+  "business_actions": 1,
+  "duplicates_suppressed": 1,
+  "published": [
+    {
+      "copy": 1,
+      "partition": 0,
+      "offset": 0
+    },
+    {
+      "copy": 2,
+      "partition": 0,
+      "offset": 1
+    }
+  ],
+  "received": [
+    {
+      "partition": 0,
+      "offset": 0,
+      "correlation_id": "duplicate-69e750af-6bfd-46af-b14b-101b837faf82",
+      "action": "processed"
+    },
+    {
+      "partition": 0,
+      "offset": 1,
+      "correlation_id": "duplicate-69e750af-6bfd-46af-b14b-101b837faf82",
+      "action": "duplicate_suppressed"
+    }
+  ],
+  "idempotency_passed": true
+}
