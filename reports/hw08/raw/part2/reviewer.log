@@ -1,0 +1,5 @@
+[REVIEWER] READY input=s6082_drafts output=s6082_final
+[REVIEWER] RECEIVED topic=s6082_drafts partition=0 offset=2 correlation_id=8ecb6129-8420-415e-96d7-90eda1256f2c
+[REVIEWER] SENT topic=s6082_final partition=0 offset=2 correlation_id=8ecb6129-8420-415e-96d7-90eda1256f2c
+[REVIEWER] MESSAGE {"answer": "The dispatcher should first notify the nearest transit authority or emergency response team. They should record the exact location, time, route, number of passengers, and any injuries or urgent needs. Coordination with the vehicle's operator is essential to ensure passenger safety. Real-time updates should be provided to the transit control center.", "correlation_id": "8ecb6129-8420-415e-96d7-90eda1256f2c", "review": "Checked for clarity, safety, relevance, and unsupported claims.", "status": "approved"}
+[REVIEWER] OFFSET COMMITTED

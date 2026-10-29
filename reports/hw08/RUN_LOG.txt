@@ -41,3 +41,43 @@ Final result:
 - Correlation ID preservation: PASS
 - Complete Kafka message flow: PASS
 - Required topics: PASS
+
+PART 2: MULTI-AGENT KAFKA PIPELINE
+==================================
+
+Implemented three separate agent processes using the local Ollama
+qwen3:8b model:
+
+- Planner: s6082_inbox -> s6082_tasks
+- Writer: s6082_tasks -> s6082_drafts
+- Reviewer: s6082_drafts -> s6082_final
+
+Kafka topic configuration:
+
+- s6082_inbox: 1 partition
+- s6082_tasks: 2 partitions
+- s6082_drafts: 1 partition
+- s6082_final: 1 partition
+
+One municipal-transit question was submitted through the complete
+pipeline. The Planner created a three-step plan, the Writer produced a
+draft, and the Reviewer returned an approved final answer.
+
+The same correlation ID was preserved through all four topics. The
+final JSON response contained the required status and answer fields.
+
+During the initial run, local model processing caused Kafka's default
+consumer heartbeat to expire, resulting in duplicate delivery. The
+consumer configuration was corrected with a 45-second session timeout,
+a 3-second heartbeat interval, and a 15-minute maximum poll interval.
+
+The corrected run produced:
+
+- Planner messages processed: 1
+- Writer messages processed: 1
+- Reviewer messages processed: 1
+- Heartbeat errors: 0
+- Final status: approved
+- Correlation ID preserved: true
+
+Final result: PASS

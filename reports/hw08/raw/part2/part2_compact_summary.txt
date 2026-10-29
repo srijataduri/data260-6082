@@ -1,0 +1,21 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 8 PART 2: MULTI-AGENT PIPELINE
+================================================================
+s6082_inbox -> Planner -> s6082_tasks
+s6082_tasks -> Writer -> s6082_drafts
+s6082_drafts -> Reviewer -> s6082_final
+----------------------------------------------------------------
+Separate processes:          3/3
+Planner messages processed:  1
+Writer messages processed:   1
+Reviewer messages processed: 1
+Heartbeat errors:             0
+Final status:                 approved
+Correlation ID preserved:     True
+
+FINAL ANSWER
+The dispatcher should first notify the nearest transit authority or emergency response team. They should record the exact location, time, route, number of passengers, and any injuries or urgent needs. Coordination with the vehicle's operator is essential to ensure passenger safety. Real-time updates should be provided to the transit control center.
+================================================================
+PASS: PLANNER -> WRITER -> REVIEWER
+PASS: FINAL STATUS AND ANSWER RETURNED
+PASS: CORRELATION ID PRESERVED
