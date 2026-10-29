@@ -1,0 +1,11 @@
+HOMEWORK 7 PART 4: PUBLIC DATA SOURCES
+
+System: Bay Wheels, now branded Lyft Bike
+Trip-data index:
+https://s3.amazonaws.com/baywheels-data/index.html
+
+Downloaded trip archive:
+https://s3.amazonaws.com/baywheels-data/202609-lyftbikes-tripdata.zip
+
+Official pricing page:
+https://lyftbikes.com/pricing

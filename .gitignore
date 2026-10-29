@@ -4,3 +4,7 @@ __pycache__/
 .DS_Store
 .env
 .venv/
+# HW7 Part 4 large downloaded source data
+reports/hw07/raw/part4/202609-lyftbikes-tripdata.zip
+reports/hw07/raw/part4/source/
+reports/hw07/tmp/

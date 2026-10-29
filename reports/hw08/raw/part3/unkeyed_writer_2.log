@@ -1,0 +1,11 @@
+[WRITER-2] READY group=s6082_ordering_unkeyed_b0a0fe55-331c-4c35-80bf-80d269a75da3
+[WRITER-2] COMPLETED sequence=0 input_partition=0 result_offset=10
+[WRITER-2] COMPLETED sequence=2 input_partition=0 result_offset=11
+[WRITER-2] COMPLETED sequence=4 input_partition=0 result_offset=12
+[WRITER-2] COMPLETED sequence=6 input_partition=0 result_offset=13
+[WRITER-2] COMPLETED sequence=8 input_partition=0 result_offset=14
+[WRITER-2] COMPLETED sequence=10 input_partition=0 result_offset=15
+[WRITER-2] COMPLETED sequence=12 input_partition=0 result_offset=16
+[WRITER-2] COMPLETED sequence=14 input_partition=0 result_offset=17
+[WRITER-2] COMPLETED sequence=16 input_partition=0 result_offset=18
+[WRITER-2] COMPLETED sequence=18 input_partition=0 result_offset=19

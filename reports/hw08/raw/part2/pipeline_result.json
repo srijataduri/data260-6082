@@ -1,0 +1,13 @@
+{
+  "student": "Srija Taduri",
+  "sid4": 6082,
+  "question": "A municipal transit vehicle breaks down while carrying passengers. What should the dispatcher do first, and what information should be recorded?",
+  "correlation_id": "8ecb6129-8420-415e-96d7-90eda1256f2c",
+  "final_result": {
+    "correlation_id": "8ecb6129-8420-415e-96d7-90eda1256f2c",
+    "status": "approved",
+    "answer": "The dispatcher should first notify the nearest transit authority or emergency response team. They should record the exact location, time, route, number of passengers, and any injuries or urgent needs. Coordination with the vehicle's operator is essential to ensure passenger safety. Real-time updates should be provided to the transit control center.",
+    "review": "Checked for clarity, safety, relevance, and unsupported claims."
+  },
+  "correlation_id_preserved": true
+}

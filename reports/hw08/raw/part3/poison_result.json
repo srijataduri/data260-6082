@@ -1,0 +1,38 @@
+{
+  "correlation_id": "poison-49f54a38-08ad-4f09-a19d-7ee835d89603",
+  "source_topic": "s6082_reliability_test",
+  "source_partition": 0,
+  "source_offset": 3,
+  "max_attempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "error": "Missing question"
+    },
+    {
+      "attempt": 2,
+      "error": "Missing question"
+    },
+    {
+      "attempt": 3,
+      "error": "Missing question"
+    }
+  ],
+  "source_offset_committed": true,
+  "dead_letter_topic": "s6082_dead_letter",
+  "dead_letter_partition": 0,
+  "dead_letter_offset": 0,
+  "dead_letter_message": {
+    "correlation_id": "poison-49f54a38-08ad-4f09-a19d-7ee835d89603",
+    "status": "dead_letter",
+    "source_topic": "s6082_reliability_test",
+    "attempts": 3,
+    "error": "Missing question",
+    "original_message": {
+      "correlation_id": "poison-49f54a38-08ad-4f09-a19d-7ee835d89603",
+      "question": "",
+      "status": "submitted"
+    }
+  },
+  "dead_letter_verified": true
+}

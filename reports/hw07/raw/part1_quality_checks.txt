@@ -1,0 +1,7 @@
+HOMEWORK 7 PART 1: QUALITY CHECKS
+==================================
+Ruff lint for HW7 application............................................Passed
+Ruff format check for HW7 application....................................Passed
+
+ruff 0.17.2
+pre-commit 4.7.0

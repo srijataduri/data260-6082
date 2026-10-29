@@ -1,0 +1,9 @@
+Topic: s6082_inbox	TopicId: pVya9G9HReWjmn_lQurCKw	PartitionCount: 1	ReplicationFactor: 1	Configs:
+	Topic: s6082_inbox	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+Topic: s6082_tasks	TopicId: Rz725CEEQx6JzXuq57rK2Q	PartitionCount: 2	ReplicationFactor: 1	Configs:
+	Topic: s6082_tasks	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+	Topic: s6082_tasks	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+Topic: s6082_drafts	TopicId: oJ1bW5O_SBeWtY597UzHJw	PartitionCount: 1	ReplicationFactor: 1	Configs:
+	Topic: s6082_drafts	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+Topic: s6082_final	TopicId: DxQCoREfSZyl9KYFCnLqPA	PartitionCount: 1	ReplicationFactor: 1	Configs:
+	Topic: s6082_final	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:

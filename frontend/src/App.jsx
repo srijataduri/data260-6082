@@ -20,6 +20,7 @@ import {
 } from "./api";
 
 import Agencies from "./pages/Agencies";
+import BikeCostAgent from "./pages/BikeCostAgent";
 import CreateRecord from "./pages/CreateRecord";
 import DeleteRecord from "./pages/DeleteRecord";
 import Home from "./pages/Home";
@@ -183,6 +184,18 @@ function App() {
                 incidents={incidents}
                 refreshIncidents={refreshIncidents}
                 onDelete={handleDelete}
+                onLogout={handleLogout}
+              />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/bike-cost"
+          element={
+            <ProtectedRoute user={user}>
+              <BikeCostAgent
+                user={user}
                 onLogout={handleLogout}
               />
             </ProtectedRoute>

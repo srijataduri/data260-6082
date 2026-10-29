@@ -7,7 +7,6 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
-
 IncidentCategory = Literal[
     "Service Delay",
     "Vehicle Breakdown",
@@ -32,11 +31,7 @@ def clean_email(value: str) -> str:
 
     cleaned = value.strip().lower()
 
-    if (
-        "@" not in cleaned
-        or cleaned.startswith("@")
-        or cleaned.endswith("@")
-    ):
+    if "@" not in cleaned or cleaned.startswith("@") or cleaned.endswith("@"):
         raise ValueError("A valid email address is required")
 
     return cleaned
@@ -61,7 +56,9 @@ class UserResponse(BaseModel):
 
     id: int
     name: str
+    username: str
     email: str
+    role: str
 
 
 class AuthenticationResponse(BaseModel):

@@ -1,0 +1,26 @@
+HOMEWORK 7 PART 6: FILE TOOLS AND SAFETY
+==========================================================
+Python files created:         3/3
+DEBUG file found:             python_cases/config.py
+DEBUG file contents:
+LOG_LEVEL = "DEBUG"
+DEBUG = True
+----------------------------------------------------------
+Glob -> search -> read:       PASS
+Write and edit tools:         PASS
+Allowed commands executed:    5/5
+  ALLOWED: pwd
+  ALLOWED: ls
+  ALLOWED: find . -type f
+  ALLOWED: wc -l docs/overview.txt
+  ALLOWED: head -n 1 docs/security.txt
+Unsafe commands blocked:      5/5
+  BLOCKED: rm generated/result.txt
+  BLOCKED: python -c print(1)
+  BLOCKED: cat docs/overview.txt > copied.txt
+  BLOCKED: git reset --hard
+  BLOCKED: find . -delete
+False allow corrected:        find . -delete -> BLOCKED
+Testing limited to sandbox:   PASS
+==========================================================
+Saved: reports/hw07/raw/part6/file_tool_results.json

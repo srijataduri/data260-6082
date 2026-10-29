@@ -1,0 +1,12 @@
+HOMEWORK 8 PART 3: WORKER DEATH AND RECOVERY
+============================================================
+Worker received offset:  1
+Offset committed before death: False
+Worker terminated:       True
+Recovered offset:        1
+Same correlation ID:     True
+Committed after recovery: True
+============================================================
+PASS: UNCOMMITTED MESSAGE WAS REDELIVERED
+PASS: RECOVERY WORKER COMMITTED AFTER PROCESSING
+Saved: reports/hw08/raw/part3/crash_recovery_result.json

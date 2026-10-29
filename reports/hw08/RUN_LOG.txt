@@ -1,0 +1,134 @@
+HOMEWORK 8 PART 1: KAFKA REQUEST/RESPONSE
+=========================================
+
+Run date: 2026-10-27
+Student: Srija Taduri
+SID4: 6082
+Domain: Municipal Transit Incidents
+
+Docker services:
+- s6082-kafka: running and healthy
+- s6082-worker: running
+- s6082-api: running on port 8682
+
+Kafka topics:
+- s6082_entity_requests
+- s6082_entity_responses
+
+Operations tested:
+- CREATE_INCIDENT
+- GET_INCIDENT
+
+The CREATE_INCIDENT request validated the incident data, generated a
+UUID, stored the incident in the worker's in-memory dictionary, and
+returned success=true.
+
+The GET_INCIDENT request used the generated UUID and returned the
+complete incident. The same correlation_id was preserved through the
+client, FastAPI wrapper, request topic, worker, response topic, and
+final client response.
+
+Additional worker tests verified:
+- Missing entity: clean Entity not found response
+- Unknown operation: clean Unknown operation response
+- Invalid incident data: clean validation error
+- Worker offset committed after successful response publication
+
+Final result:
+- CREATE_INCIDENT: PASS
+- GET_INCIDENT: PASS
+- UUID generation: PASS
+- Correlation ID preservation: PASS
+- Complete Kafka message flow: PASS
+- Required topics: PASS
+
+PART 2: MULTI-AGENT KAFKA PIPELINE
+==================================
+
+Implemented three separate agent processes using the local Ollama
+qwen3:8b model:
+
+- Planner: s6082_inbox -> s6082_tasks
+- Writer: s6082_tasks -> s6082_drafts
+- Reviewer: s6082_drafts -> s6082_final
+
+Kafka topic configuration:
+
+- s6082_inbox: 1 partition
+- s6082_tasks: 2 partitions
+- s6082_drafts: 1 partition
+- s6082_final: 1 partition
+
+One municipal-transit question was submitted through the complete
+pipeline. The Planner created a three-step plan, the Writer produced a
+draft, and the Reviewer returned an approved final answer.
+
+The same correlation ID was preserved through all four topics. The
+final JSON response contained the required status and answer fields.
+
+During the initial run, local model processing caused Kafka's default
+consumer heartbeat to expire, resulting in duplicate delivery. The
+consumer configuration was corrected with a 45-second session timeout,
+a 3-second heartbeat interval, and a 15-minute maximum poll interval.
+
+The corrected run produced:
+
+- Planner messages processed: 1
+- Writer messages processed: 1
+- Reviewer messages processed: 1
+- Heartbeat errors: 0
+- Final status: approved
+- Correlation ID preserved: true
+
+Final result: PASS
+
+PART 3: KAFKA RELIABILITY AND ORDERING
+======================================
+
+Part 3 used dedicated Kafka experiment topics:
+
+- s6082_reliability_test: 2 partitions
+- s6082_dead_letter: 1 partition
+- s6082_ordering_results: 1 partition
+
+Duplicate and idempotency test:
+Two messages with the same correlation ID were published to the same
+partition. Both messages were delivered, but the durable idempotency
+store allowed only one business action and suppressed the duplicate.
+
+Worker-death and manual-offset test:
+A separate worker received a message and was terminated before
+committing its offset. A replacement consumer in the same group
+received the same partition, offset, and correlation ID. It committed
+the offset only after recovery processing completed.
+
+The first recovery attempt restarted at an older offset because the
+new consumer group did not have a committed baseline. The test was
+corrected by committing the current end position before publishing the
+failure-test message. The test message itself remained uncommitted
+until the recovery worker processed it.
+
+Poison-message test:
+A message with a blank question failed validation three times. After
+the third failure, a structured dead-letter message was published to
+s6082_dead_letter. The dead-letter message preserved the correlation
+ID, source topic, attempt count, error, and original payload.
+
+Ordering test:
+Twenty messages were generated with VERIFY_SEED 266082 and processed
+by two separate Writer processes. In the unkeyed run, messages used two
+partitions and completion order was not preserved. In the keyed run,
+all messages used the same key and partition, preserving sequence
+positions 0 through 19.
+
+Final results:
+- Duplicate messages delivered: 2
+- Business actions performed: 1
+- Duplicates suppressed: 1
+- Uncommitted message redelivered: passed
+- Manual commit after recovery: passed
+- Poison-message attempts: 3/3
+- Dead-letter publication: passed
+- Unkeyed ordering preserved: false
+- Keyed ordering preserved: true
+- Keyed positions preserved: 20/20

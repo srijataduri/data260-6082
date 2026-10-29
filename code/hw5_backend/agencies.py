@@ -2,13 +2,9 @@
 
 from __future__ import annotations
 
-from fastapi import APIRouter, Depends, HTTPException, Query, status
-from sqlalchemy import or_, select
-from sqlalchemy.exc import IntegrityError
-from sqlalchemy.orm import Session as DatabaseSession
-from sqlalchemy.orm import selectinload
+from typing import Annotated
 
-from hw4_backend.auth import get_current_user
+from fastapi import APIRouter, Depends, HTTPException, Query, status
 from hw4_backend.database import get_db
 from hw4_backend.models import Incident, TransitAgency, User
 from hw4_backend.schemas import (
@@ -18,12 +14,33 @@ from hw4_backend.schemas import (
     TransitAgencyResponse,
     TransitAgencyUpdate,
 )
-
+from hw7_backend.auth import require_roles
+from sqlalchemy import or_, select
+from sqlalchemy.exc import IntegrityError
+from sqlalchemy.orm import Session as DatabaseSession
+from sqlalchemy.orm import selectinload
 
 router = APIRouter(
     prefix="/api/hw5/agencies",
     tags=["HW5 transit agencies"],
 )
+
+ReadAuthorizedUser = Annotated[
+    User,
+    Depends(require_roles("reader", "writer", "moderator")),
+]
+WriteAuthorizedUser = Annotated[
+    User,
+    Depends(require_roles("writer", "moderator")),
+]
+ModeratorUser = Annotated[
+    User,
+    Depends(require_roles("moderator")),
+]
+DatabaseDependency = Annotated[
+    DatabaseSession,
+    Depends(get_db),
+]
 
 
 @router.get(
@@ -31,17 +48,15 @@ router = APIRouter(
     response_model=list[TransitAgencyResponse],
 )
 def list_agencies(
+    _user: ReadAuthorizedUser,
+    database: DatabaseDependency,
     page: int = Query(default=1, ge=1),
     page_size: int = Query(default=20, ge=1, le=100),
     search: str = Query(default="", max_length=100),
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> list[TransitAgency]:
     """Return a paginated and searchable agency list."""
 
-    statement = select(TransitAgency).order_by(
-        TransitAgency.id
-    )
+    statement = select(TransitAgency).order_by(TransitAgency.id)
 
     cleaned_search = search.strip()
 
@@ -56,9 +71,7 @@ def list_agencies(
             )
         )
 
-    statement = statement.offset(
-        (page - 1) * page_size
-    ).limit(page_size)
+    statement = statement.offset((page - 1) * page_size).limit(page_size)
 
     return list(database.scalars(statement).all())
 
@@ -68,9 +81,9 @@ def list_agencies(
     response_model=TransitAgencyResponse,
 )
 def get_agency(
+    _user: ReadAuthorizedUser,
+    database: DatabaseDependency,
     agency_id: int,
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> TransitAgency:
     """Return one transit agency."""
 
@@ -90,11 +103,11 @@ def get_agency(
     response_model=list[IncidentResponse],
 )
 def list_agency_incidents(
+    _user: ReadAuthorizedUser,
+    database: DatabaseDependency,
     agency_id: int,
     page: int = Query(default=1, ge=1),
     page_size: int = Query(default=50, ge=1, le=200),
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> list[Incident]:
     """Return incidents belonging to one transit agency."""
 
@@ -127,9 +140,9 @@ def list_agency_incidents(
     status_code=status.HTTP_201_CREATED,
 )
 def create_agency(
+    _user: WriteAuthorizedUser,
+    database: DatabaseDependency,
     data: TransitAgencyCreate,
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> TransitAgency:
     """Create a transit agency."""
 
@@ -154,10 +167,10 @@ def create_agency(
     response_model=TransitAgencyResponse,
 )
 def update_agency(
+    _user: WriteAuthorizedUser,
+    database: DatabaseDependency,
     agency_id: int,
     data: TransitAgencyUpdate,
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> TransitAgency:
     """Update a transit agency."""
 
@@ -191,9 +204,9 @@ def update_agency(
     response_model=DeleteAgencyResponse,
 )
 def delete_agency(
+    _user: ModeratorUser,
+    database: DatabaseDependency,
     agency_id: int,
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> DeleteAgencyResponse:
     """Delete an unused agency and protect related incidents."""
 
@@ -206,18 +219,13 @@ def delete_agency(
         )
 
     related_incident_id = database.scalar(
-        select(Incident.id)
-        .where(Incident.agency_id == agency_id)
-        .limit(1)
+        select(Incident.id).where(Incident.agency_id == agency_id).limit(1)
     )
 
     if related_incident_id is not None:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT,
-            detail=(
-                "This agency cannot be deleted because it has "
-                "related incidents"
-            ),
+            detail=("This agency cannot be deleted because it has related incidents"),
         )
 
     database.delete(agency)

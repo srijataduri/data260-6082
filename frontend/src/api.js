@@ -136,3 +136,22 @@ export function deleteAgency(agencyId) {
     method: "DELETE",
   });
 }
+
+export function runBikeCostAgent(
+  csvFile,
+  pricingUrl,
+) {
+  const formData = new FormData();
+
+  formData.append("csv_file", csvFile);
+  formData.append("pricing_url", pricingUrl);
+
+  return apiRequest({
+    url: "/api/hw7/bike-cost/run",
+    method: "POST",
+    data: formData,
+    headers: {
+      "Content-Type": "multipart/form-data",
+    },
+  });
+}

@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 from datetime import datetime
-from typing import Optional
 
 from sqlalchemy import (
     DateTime,
@@ -33,6 +32,11 @@ class User(Base):
         String(100),
         nullable=False,
     )
+    username: Mapped[str] = mapped_column(
+        String(100),
+        nullable=False,
+        unique=True,
+    )
     email: Mapped[str] = mapped_column(
         String(255),
         nullable=False,
@@ -42,8 +46,14 @@ class User(Base):
         String(255),
         nullable=False,
     )
+    role: Mapped[str] = mapped_column(
+        String(20),
+        nullable=False,
+        default="reader",
+        server_default="reader",
+    )
 
-    sessions: Mapped[list["UserSession"]] = relationship(
+    sessions: Mapped[list[UserSession]] = relationship(
         back_populates="user",
         cascade="all, delete-orphan",
     )
@@ -77,7 +87,7 @@ class UserSession(Base):
         nullable=False,
     )
 
-    user: Mapped["User"] = relationship(
+    user: Mapped[User] = relationship(
         back_populates="sessions",
     )
 
@@ -116,7 +126,7 @@ class TransitAgency(Base):
         onupdate=func.now(),
     )
 
-    incidents: Mapped[list["Incident"]] = relationship(
+    incidents: Mapped[list[Incident]] = relationship(
         back_populates="agency",
         passive_deletes=True,
     )
@@ -126,9 +136,7 @@ class Incident(Base):
     """Primary municipal-transit incident entity."""
 
     __tablename__ = "incidents"
-    __table_args__ = (
-        Index("idx_incidents_category", "category"),
-    )
+    __table_args__ = (Index("idx_incidents_category", "category"),)
 
     id: Mapped[int] = mapped_column(
         primary_key=True,
@@ -184,10 +192,10 @@ class Incident(Base):
         onupdate=func.now(),
     )
 
-    agency: Mapped["TransitAgency"] = relationship(
+    agency: Mapped[TransitAgency] = relationship(
         back_populates="incidents",
     )
-    notes: Mapped[list["IncidentNote"]] = relationship(
+    notes: Mapped[list[IncidentNote]] = relationship(
         back_populates="incident",
         cascade="all, delete-orphan",
     )
@@ -216,6 +224,6 @@ class IncidentNote(Base):
         server_default=func.now(),
     )
 
-    incident: Mapped[Optional["Incident"]] = relationship(
+    incident: Mapped[Incident | None] = relationship(
         back_populates="notes",
     )

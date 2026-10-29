@@ -1,0 +1,59 @@
+HOMEWORK 7 PART 3: BOUNDED REFLEXION
+========================================================================
+Model: qwen3:8b
+Temperature: 0.0
+Maximum Reflexion retries: 2
+
+ORIGINAL LOOP
+--------------------------------------------------------------------
+Task A: success=True tools=2 tokens=2628 latency_ms=24227.07
+Task B: success=True tools=2 tokens=1891 latency_ms=14091.4
+Task C: success=True tools=3 tokens=4274 latency_ms=21774.05
+
+REFLEXION LOOP
+--------------------------------------------------------------------
+Task A: success=True stop=success retries=0 tools=2 tokens=2628 latency_ms=15310.56
+Task B: success=True stop=success retries=0 tools=2 tokens=1891 latency_ms=13737.3
+Task C: success=True stop=success retries=0 tools=3 tokens=4274 latency_ms=21668.86
+
+ORIGINAL VS. REFLEXION COMPARISON
+========================================================================
+Metric                                  Original         Reflexion
+------------------------------------------------------------------------
+Task success                                 3/3               3/3
+Unsupported claims                             0                 0
+Retry rate                                  0.0%              0.0%
+Tool calls                                     7                 7
+Tokens                                      8793              8793
+Latency (ms)                            60092.52          50716.72
+Verifier false rejections                      0                 0
+========================================================================
+
+FAILED-THEN-RETRIED REFLEXION DEMONSTRATION
+====================================================================
+First attempt ceiling: 2 iterations (two tools, no final-answer iteration)
+Retry ceiling: 7 iterations
+Task: A
+Final success: True
+Stop reason: success
+Attempts: 2
+Retries: 1
+Total tool calls: 4
+Attempt 1: status=iteration_ceiling success=False verifier=Agent status was iteration_ceiling.
+Attempt 2: status=completed success=True verifier=Search followed by detail lookup.
+Stored reflection:
+  Failure: The deterministic verifier did not accept the run.
+  Evidence status: iteration_ceiling
+  Revised strategy: Complete search_incidents, use the first returned ID with incident_detail, and then provide the final answer.
+====================================================================
+
+SAVED PART 3 EVIDENCE
+--------------------------------------------------------------------
+reports/hw07/raw/part3_original_results.json
+reports/hw07/raw/part3_reflexion_results.json
+reports/hw07/raw/part3_comparison.json
+reports/hw07/raw/part3_failed_then_retried.json
+reports/hw07/raw/part3_reflections.jsonl
+PASS: Original and Reflexion loops compared on 3 tasks.
+PASS: Failed-then-retried reflection was stored.
+PASS: Retry, tool, and token budgets were bounded.

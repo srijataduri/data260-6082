@@ -2,13 +2,15 @@
 
 from __future__ import annotations
 
+from typing import Annotated
+
 from fastapi import APIRouter, Depends, HTTPException, Query, status
+from hw7_backend.auth import require_roles
 from sqlalchemy import or_, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session as DatabaseSession
 from sqlalchemy.orm import selectinload
 
-from hw4_backend.auth import get_current_user
 from hw4_backend.database import get_db
 from hw4_backend.models import Incident, TransitAgency, User
 from hw4_backend.schemas import (
@@ -18,11 +20,27 @@ from hw4_backend.schemas import (
     IncidentUpdate,
 )
 
-
 router = APIRouter(
     prefix="/api/hw5/incidents",
     tags=["HW5 incidents"],
 )
+
+ReadAuthorizedUser = Annotated[
+    User,
+    Depends(require_roles("reader", "writer", "moderator")),
+]
+WriteAuthorizedUser = Annotated[
+    User,
+    Depends(require_roles("writer", "moderator")),
+]
+ModeratorUser = Annotated[
+    User,
+    Depends(require_roles("moderator")),
+]
+DatabaseDependency = Annotated[
+    DatabaseSession,
+    Depends(get_db),
+]
 
 
 def incident_with_relationships(incident_id: int):
@@ -60,12 +78,12 @@ def require_agency(
     response_model=list[IncidentResponse],
 )
 def list_incidents(
+    _user: ReadAuthorizedUser,
+    database: DatabaseDependency,
     page: int = Query(default=1, ge=1),
     page_size: int = Query(default=50, ge=1, le=200),
     search: str = Query(default="", max_length=100),
     agency_id: int | None = Query(default=None, gt=0),
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> list[Incident]:
     """Return a paginated and searchable incident list."""
 
@@ -93,13 +111,9 @@ def list_incidents(
         )
 
     if agency_id is not None:
-        statement = statement.where(
-            Incident.agency_id == agency_id
-        )
+        statement = statement.where(Incident.agency_id == agency_id)
 
-    statement = statement.offset(
-        (page - 1) * page_size
-    ).limit(page_size)
+    statement = statement.offset((page - 1) * page_size).limit(page_size)
 
     return list(database.scalars(statement).all())
 
@@ -109,15 +123,13 @@ def list_incidents(
     response_model=IncidentResponse,
 )
 def get_incident(
+    _user: ReadAuthorizedUser,
+    database: DatabaseDependency,
     incident_id: int,
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> Incident:
     """Return one incident with its agency and notes."""
 
-    incident = database.scalar(
-        incident_with_relationships(incident_id)
-    )
+    incident = database.scalar(incident_with_relationships(incident_id))
 
     if incident is None:
         raise HTTPException(
@@ -134,9 +146,9 @@ def get_incident(
     status_code=status.HTTP_201_CREATED,
 )
 def create_incident(
+    _user: WriteAuthorizedUser,
+    database: DatabaseDependency,
     data: IncidentCreate,
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> Incident:
     """Create a municipal-transit incident."""
 
@@ -154,9 +166,7 @@ def create_incident(
             detail="An incident with this incident code already exists",
         ) from None
 
-    return database.scalar(
-        incident_with_relationships(incident.id)
-    )
+    return database.scalar(incident_with_relationships(incident.id))
 
 
 @router.put(
@@ -164,10 +174,10 @@ def create_incident(
     response_model=IncidentResponse,
 )
 def update_incident(
+    _user: WriteAuthorizedUser,
+    database: DatabaseDependency,
     incident_id: int,
     data: IncidentUpdate,
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> Incident:
     """Update all editable fields of an incident."""
 
@@ -193,9 +203,7 @@ def update_incident(
             detail="An incident with this incident code already exists",
         ) from None
 
-    return database.scalar(
-        incident_with_relationships(incident_id)
-    )
+    return database.scalar(incident_with_relationships(incident_id))
 
 
 @router.delete(
@@ -203,9 +211,9 @@ def update_incident(
     response_model=DeleteResponse,
 )
 def delete_incident(
+    _user: ModeratorUser,
+    database: DatabaseDependency,
     incident_id: int,
-    database: DatabaseSession = Depends(get_db),
-    _user: User = Depends(get_current_user),
 ) -> DeleteResponse:
     """Delete an incident and its related notes."""
 

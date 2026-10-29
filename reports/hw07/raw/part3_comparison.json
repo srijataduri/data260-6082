@@ -1,0 +1,33 @@
+{
+  "configuration": {
+    "model": "qwen3:8b",
+    "temperature": 0.0,
+    "think": false,
+    "num_ctx": 4096,
+    "max_reflexion_retries": 2,
+    "tool_budget_per_task": 12,
+    "token_budget_per_task": 12000
+  },
+  "original": {
+    "task_success_count": 3,
+    "task_count": 3,
+    "unsupported_claims": 0,
+    "retry_count": 0,
+    "retry_rate": 0.0,
+    "tool_calls": 7,
+    "tokens": 8793,
+    "latency_ms": 60092.52,
+    "verifier_false_rejections": 0
+  },
+  "reflexion": {
+    "task_success_count": 3,
+    "task_count": 3,
+    "unsupported_claims": 0,
+    "retry_count": 0,
+    "retry_rate": 0.0,
+    "tool_calls": 7,
+    "tokens": 8793,
+    "latency_ms": 50716.72,
+    "verifier_false_rejections": 0
+  }
+}

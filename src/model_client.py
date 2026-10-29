@@ -8,7 +8,6 @@ from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-
 DEFAULT_MODEL = "qwen3:8b"
 DEFAULT_BASE_URL = "http://localhost:11434"
 
@@ -26,11 +25,13 @@ class ModelClient:
         base_url: str = DEFAULT_BASE_URL,
         temperature: float = 0.0,
         num_ctx: int = 4096,
+        think: bool | None = None,
     ) -> None:
         self.model = model
         self.base_url = base_url.rstrip("/")
         self.temperature = temperature
         self.num_ctx = num_ctx
+        self.think = think
 
     def complete(
         self,
@@ -55,11 +56,7 @@ class ModelClient:
         if not messages:
             raise ValueError("messages must contain at least one message")
 
-        request_temperature = (
-            self.temperature
-            if temperature is None
-            else temperature
-        )
+        request_temperature = self.temperature if temperature is None else temperature
 
         payload: dict[str, Any] = {
             "model": self.model,
@@ -70,6 +67,9 @@ class ModelClient:
                 "num_ctx": self.num_ctx,
             },
         }
+
+        if self.think is not None:
+            payload["think"] = self.think
 
         if tools:
             payload["tools"] = tools
@@ -88,9 +88,7 @@ class ModelClient:
 
         try:
             with urlopen(request, timeout=300) as response:
-                response_data = json.loads(
-                    response.read().decode("utf-8")
-                )
+                response_data = json.loads(response.read().decode("utf-8"))
         except HTTPError as error:
             details = error.read().decode("utf-8", errors="replace")
 
@@ -108,20 +106,11 @@ class ModelClient:
             2,
         )
 
-        content = (
-            response_data
-            .get("message", {})
-            .get("content", "")
-            .strip()
-        )
+        content = response_data.get("message", {}).get("content", "").strip()
 
-        input_tokens = int(
-            response_data.get("prompt_eval_count", 0)
-        )
+        input_tokens = int(response_data.get("prompt_eval_count", 0))
 
-        output_tokens = int(
-            response_data.get("eval_count", 0)
-        )
+        output_tokens = int(response_data.get("eval_count", 0))
 
         return {
             "content": content,
@@ -141,6 +130,7 @@ def complete(
     base_url: str = DEFAULT_BASE_URL,
     temperature: float = 0.0,
     json_format: bool = False,
+    think: bool | None = None,
 ) -> dict[str, Any]:
     """Convenience interface matching complete(messages, tools=None)."""
 
@@ -148,6 +138,7 @@ def complete(
         model=model,
         base_url=base_url,
         temperature=temperature,
+        think=think,
     )
 
     return client.complete(

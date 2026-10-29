@@ -1,0 +1,12 @@
+HOMEWORK 7 PART 2: ERROR RECOVERY
+============================================================
+===== NONEXISTENT INCIDENT 999999 =====
+Status: completed
+Tool calls: 1
+Repair used: False
+  Step 1: incident_detail {'incident_id': 999999}
+    Observation: ERROR: Incident 999999 was not found
+Final answer: The incident with ID 999999 could not be found in the system. Please verify the incident ID and try again.
+
+Handled without crash: True
+Saved: reports/hw07/raw/part2_error_recovery.json

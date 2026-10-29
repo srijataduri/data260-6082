@@ -1,0 +1,16 @@
+2026-10-28T03:09:23.356340792Z [API] REQUEST SEND topic=s6082_entity_requests operation=CREATE_INCIDENT correlation_id=bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e
+2026-10-28T03:09:23.382298375Z [API] REQUEST SENT topic=s6082_entity_requests partition=0 offset=0
+2026-10-28T03:09:23.389888625Z [WORKER] RECEIVED topic=s6082_entity_requests partition=0 offset=0
+2026-10-28T03:09:23.390668833Z [WORKER] PROCESSED operation=CREATE_INCIDENT correlation_id=bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e success=True
+2026-10-28T03:09:23.395520542Z [WORKER] REPLIED topic=s6082_entity_responses partition=0 offset=0
+2026-10-28T03:09:23.396821792Z [API] RESPONSE RECEIVED topic=s6082_entity_responses partition=0 offset=0
+2026-10-28T03:09:23.396925958Z [API] CLIENT RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "message": "Entity created", "success": true}
+2026-10-28T03:09:23.396935458Z [WORKER] OFFSET COMMITTED
+2026-10-28T03:09:23.400728750Z [API] REQUEST SEND topic=s6082_entity_requests operation=GET_INCIDENT correlation_id=bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e
+2026-10-28T03:09:23.401611708Z [API] REQUEST SENT topic=s6082_entity_requests partition=0 offset=1
+2026-10-28T03:09:23.401860167Z [WORKER] RECEIVED topic=s6082_entity_requests partition=0 offset=1
+2026-10-28T03:09:23.401870958Z [WORKER] PROCESSED operation=GET_INCIDENT correlation_id=bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e success=True
+2026-10-28T03:09:23.402631667Z [WORKER] REPLIED topic=s6082_entity_responses partition=0 offset=1
+2026-10-28T03:09:23.402801917Z [API] RESPONSE RECEIVED topic=s6082_entity_responses partition=0 offset=1
+2026-10-28T03:09:23.402889417Z [API] CLIENT RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity": {"affected_vehicle_count": 2, "category": "Service Delay", "description": "Road construction caused a major delay near downtown San Jose.", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "incident_title": "Route 22 Downtown Service Delay", "route_number": "22"}, "success": true}
+2026-10-28T03:09:23.403594958Z [WORKER] OFFSET COMMITTED

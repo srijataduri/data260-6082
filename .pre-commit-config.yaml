@@ -1,0 +1,38 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: Ruff lint for HW7 application
+        entry: >-
+          ruff check
+          code/main.py
+          code/hw4_backend/crud.py
+          code/hw4_backend/models.py
+          code/hw4_backend/schemas.py
+          code/hw5_backend/agencies.py
+          code/hw7_backend
+          code/hw7_agent
+          code/hw7_react
+          code/hw7_file_tools
+          code/hw8_kafka
+          src/model_client.py
+        language: system
+        pass_filenames: false
+
+      - id: ruff-format
+        name: Ruff format check for HW7 application
+        entry: >-
+          ruff format --check
+          code/main.py
+          code/hw4_backend/crud.py
+          code/hw4_backend/models.py
+          code/hw4_backend/schemas.py
+          code/hw5_backend/agencies.py
+          code/hw7_backend
+          code/hw7_agent
+          code/hw7_react
+          code/hw7_file_tools
+          code/hw8_kafka
+          src/model_client.py
+        language: system
+        pass_filenames: false

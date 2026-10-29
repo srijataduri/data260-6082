@@ -1,0 +1,7 @@
+HOMEWORK 7 PART 4: PRICING SNAPSHOT
+====================================
+System: Bay Wheels / Lyft Bike
+Source URL: https://lyftbikes.com/pricing
+Accessed: 2026-10-23T05:08:47Z
+
+cfcbc9d7eefb1a4567b644f1af74542e4eb717ec9d90d6e0a71700f9405115a8  reports/hw07/raw/part4/pricing_page.html

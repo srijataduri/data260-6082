@@ -1,0 +1,24 @@
+HOMEWORK 8 PART 1: KAFKA REQUEST/RESPONSE
+====================================================================
+Student: Srija Taduri
+SID4: 6082
+Request topic: s6082_entity_requests
+Response topic: s6082_entity_responses
+Correlation ID: bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e
+
+1. CREATE_INCIDENT
+[DEMO] HTTP REQUEST {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "data": {"affected_vehicle_count": 2, "category": "Service Delay", "description": "Road construction caused a major delay near downtown San Jose.", "incident_title": "Route 22 Downtown Service Delay", "route_number": "22"}, "operation": "CREATE_INCIDENT"}
+[DEMO] HTTP RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "message": "Entity created", "success": true}
+[DEMO] Generated entity_id: cea542cf-8a6f-47f8-92e5-f52f0b6eb595
+
+2. GET_INCIDENT
+[DEMO] HTTP REQUEST {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "data": {"entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595"}, "operation": "GET_INCIDENT"}
+[DEMO] HTTP RESPONSE {"correlation_id": "bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e", "entity": {"affected_vehicle_count": 2, "category": "Service Delay", "description": "Road construction caused a major delay near downtown San Jose.", "entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "incident_title": "Route 22 Downtown Service Delay", "route_number": "22"}, "success": true}
+
+====================================================================
+PASS: CREATE_INCIDENT
+PASS: GET_INCIDENT
+PASS: GENERATED UUID RETURNED
+PASS: CORRELATION ID PRESERVED
+Retrieved entity: {"entity_id": "cea542cf-8a6f-47f8-92e5-f52f0b6eb595", "incident_title": "Route 22 Downtown Service Delay", "category": "Service Delay", "route_number": "22", "description": "Road construction caused a major delay near downtown San Jose.", "affected_vehicle_count": 2}
+Saved: reports/hw08/raw/part1/homework_demo_result.json

@@ -1,0 +1,23 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 8 PART 1: CREATE -> GET
+================================================================
+Correlation ID: bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e
+
+CREATE_INCIDENT
+  success:      True
+  entity_id:    cea542cf-8a6f-47f8-92e5-f52f0b6eb595
+  message:      Entity created
+  correlation:  bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e
+
+GET_INCIDENT
+  success:      True
+  entity_id:    cea542cf-8a6f-47f8-92e5-f52f0b6eb595
+  title:        Route 22 Downtown Service Delay
+  category:     Service Delay
+  route:        22
+  vehicles:     2
+  correlation:  bcac8f3e-107f-4d14-b0a9-7c7fdcb3112e
+
+PASS: UUID generated
+PASS: Entity retrieved
+PASS: Correlation ID preserved

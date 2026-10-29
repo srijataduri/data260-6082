@@ -1,0 +1,5 @@
+Topic: s6082_reliability_test	TopicId: tqyScWVOTTqZYvjGwEFgYA	PartitionCount: 2	ReplicationFactor: 1	Configs:
+	Topic: s6082_reliability_test	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+	Topic: s6082_reliability_test	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+Topic: s6082_dead_letter	TopicId: rB_DdQtASAmLbWn-k7ahWg	PartitionCount: 1	ReplicationFactor: 1	Configs:
+	Topic: s6082_dead_letter	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:

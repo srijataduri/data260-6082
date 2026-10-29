@@ -1,0 +1,36 @@
+HOMEWORK 7 PART 2: RELIABILITY EXPERIMENT
+============================================================
+Attempts: 20
+Model: qwen3:8b
+Temperature: 0.0
+
+Attempt 01 task=A verified=True repair=False failure=none
+Attempt 02 task=B verified=True repair=False failure=none
+Attempt 03 task=C verified=True repair=False failure=none
+Attempt 04 task=A verified=True repair=False failure=none
+Attempt 05 task=B verified=True repair=False failure=none
+Attempt 06 task=C verified=True repair=False failure=none
+Attempt 07 task=A verified=True repair=False failure=none
+Attempt 08 task=B verified=True repair=False failure=none
+Attempt 09 task=C verified=True repair=False failure=none
+Attempt 10 task=A verified=True repair=False failure=none
+Attempt 11 task=B verified=True repair=False failure=none
+Attempt 12 task=C verified=True repair=False failure=none
+Attempt 13 task=A verified=True repair=False failure=none
+Attempt 14 task=B verified=True repair=False failure=none
+Attempt 15 task=C verified=True repair=False failure=none
+Attempt 16 task=A verified=True repair=False failure=none
+Attempt 17 task=B verified=True repair=False failure=none
+Attempt 18 task=C verified=True repair=False failure=none
+Attempt 19 task=A verified=True repair=False failure=none
+Attempt 20 task=B verified=True repair=False failure=none
+
+===== RELIABILITY SUMMARY =====
+Well-formed before repair: 20/20 (100.0%)
+Well-formed after repair:  20/20 (100.0%)
+malformed_arguments: 0
+unknown_tool: 0
+text_when_tool_required: 0
+lost_multi_step_chain: 0
+Saved: reports/hw07/raw/part2_reliability_results.json
+Saved: reports/hw07/raw/part2_reliability_summary.json

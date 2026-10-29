@@ -1,0 +1,2 @@
+Topic: s6082_ordering_results	TopicId: Bq7Y53OQQPuXW6dodZ1RVA	PartitionCount: 1	ReplicationFactor: 1	Configs:
+	Topic: s6082_ordering_results	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
