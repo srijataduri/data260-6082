@@ -1,0 +1,85 @@
+{
+  "homework": 8,
+  "student": {
+    "name": "Srija Taduri",
+    "student_id": "019166082",
+    "student_id_suffix": "6082"
+  },
+  "repository": "https://github.com/srijataduri/data260-6082",
+  "branch": "hw8",
+  "commit_hash": "a5890a0b17b8029eb2c0807472b3c39e52799884",
+  "configuration": {
+    "SID4": 6082,
+    "PORT_BASE": 8682,
+    "PREFIX": "s6082",
+    "SEED": 6082,
+    "VERIFY_SEED": 266082,
+    "DOMAIN_ID": 2
+  },
+  "model_configuration": {
+    "model": "qwen3:8b",
+    "temperature": 0.0,
+    "num_ctx": 4096,
+    "extended_thinking": false
+  },
+  "all_passed": true,
+  "passed_checks": 11,
+  "total_checks": 11,
+  "checks": [
+    {
+      "name": "Required files",
+      "passed": true,
+      "details": "all required implementation files exist"
+    },
+    {
+      "name": "Python compilation",
+      "passed": true,
+      "details": "21 Python files compiled"
+    },
+    {
+      "name": "Personal configuration",
+      "passed": true,
+      "details": "SID4, port, prefix, seeds, and domain verified"
+    },
+    {
+      "name": "Part 1 request-response",
+      "passed": true,
+      "details": "CREATE, GET, UUID, topics, and correlation verified"
+    },
+    {
+      "name": "Part 1 message flow",
+      "passed": true,
+      "details": "complete request, worker, response, and commit flow found"
+    },
+    {
+      "name": "Part 2 multi-agent pipeline",
+      "passed": true,
+      "details": "Planner, Writer, Reviewer, final answer, and correlation verified"
+    },
+    {
+      "name": "Part 3 failure recovery",
+      "passed": true,
+      "details": "duplicate suppression, redelivery, manual commit, retries, and DLQ verified"
+    },
+    {
+      "name": "Part 3 ordering",
+      "passed": true,
+      "details": "20-message unkeyed reorder and keyed 20/20 ordering verified"
+    },
+    {
+      "name": "Evidence screenshots",
+      "passed": true,
+      "details": "11 screenshots found"
+    },
+    {
+      "name": "Documentation",
+      "passed": true,
+      "details": "RUN_LOG, METRICS, and AI_USE are populated"
+    },
+    {
+      "name": "Secret scan",
+      "passed": true,
+      "details": "no bearer tokens, assigned JWT secrets, or database passwords found"
+    }
+  ]
+}
