@@ -1,0 +1,16 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 9 PART 1: REDIS INCIDENT VIEW COUNTER
+================================================================
+Incident ID:              incident-6082-001
+Redis key:                s6082:views:incident:incident-6082-001
+----------------------------------------------------------------
+Accesses recorded:        25/25
+Synchronization interval: 10
+Database sync points:     [10, 20]
+Redis current count:      25
+Database persisted count: 20
+All Redis keys prefixed:  True
+================================================================
+PASS: 25 ACCESSES RECORDED
+PASS: DATABASE SYNCED AT 10 AND 20
+PASS: ALL REDIS KEYS USE s6082 PREFIX

@@ -1,0 +1,143 @@
+{
+  "student": "Srija Taduri",
+  "sid4": 6082,
+  "prefix": "s6082",
+  "entity_id": "incident-6082-001",
+  "redis_key": "s6082:views:incident:incident-6082-001",
+  "accesses": 25,
+  "redis_count": 25,
+  "database_count": 20,
+  "sync_interval": 10,
+  "synchronization_points": [
+    10,
+    20
+  ],
+  "all_keys_prefixed": true,
+  "records": [
+    {
+      "access_number": 1,
+      "redis_count": 1,
+      "database_count": 0
+    },
+    {
+      "access_number": 2,
+      "redis_count": 2,
+      "database_count": 0
+    },
+    {
+      "access_number": 3,
+      "redis_count": 3,
+      "database_count": 0
+    },
+    {
+      "access_number": 4,
+      "redis_count": 4,
+      "database_count": 0
+    },
+    {
+      "access_number": 5,
+      "redis_count": 5,
+      "database_count": 0
+    },
+    {
+      "access_number": 6,
+      "redis_count": 6,
+      "database_count": 0
+    },
+    {
+      "access_number": 7,
+      "redis_count": 7,
+      "database_count": 0
+    },
+    {
+      "access_number": 8,
+      "redis_count": 8,
+      "database_count": 0
+    },
+    {
+      "access_number": 9,
+      "redis_count": 9,
+      "database_count": 0
+    },
+    {
+      "access_number": 10,
+      "redis_count": 10,
+      "database_count": 10
+    },
+    {
+      "access_number": 11,
+      "redis_count": 11,
+      "database_count": 10
+    },
+    {
+      "access_number": 12,
+      "redis_count": 12,
+      "database_count": 10
+    },
+    {
+      "access_number": 13,
+      "redis_count": 13,
+      "database_count": 10
+    },
+    {
+      "access_number": 14,
+      "redis_count": 14,
+      "database_count": 10
+    },
+    {
+      "access_number": 15,
+      "redis_count": 15,
+      "database_count": 10
+    },
+    {
+      "access_number": 16,
+      "redis_count": 16,
+      "database_count": 10
+    },
+    {
+      "access_number": 17,
+      "redis_count": 17,
+      "database_count": 10
+    },
+    {
+      "access_number": 18,
+      "redis_count": 18,
+      "database_count": 10
+    },
+    {
+      "access_number": 19,
+      "redis_count": 19,
+      "database_count": 10
+    },
+    {
+      "access_number": 20,
+      "redis_count": 20,
+      "database_count": 20
+    },
+    {
+      "access_number": 21,
+      "redis_count": 21,
+      "database_count": 20
+    },
+    {
+      "access_number": 22,
+      "redis_count": 22,
+      "database_count": 20
+    },
+    {
+      "access_number": 23,
+      "redis_count": 23,
+      "database_count": 20
+    },
+    {
+      "access_number": 24,
+      "redis_count": 24,
+      "database_count": 20
+    },
+    {
+      "access_number": 25,
+      "redis_count": 25,
+      "database_count": 20
+    }
+  ]
+}
