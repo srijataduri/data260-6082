@@ -1,0 +1,27 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 9 PART 2: SEMANTIC RESPONSE CACHE
+======================================================================
+Similarity threshold:      0.85
+Queries completed:         10/10
+Cache hits:                6
+Cache misses:              4
+Paraphrase hits:           2
+Hit rate:                  60.00%
+Average cache-hit latency: 19.929 ms
+Average pipeline latency: 19732.048 ms
+Cached documents:          4
+----------------------------------------------------------------------
+01. MISS similarity=0.0000 latency=28306.926 ms delay_new
+02. HIT  similarity=1.0000 latency=15.432 ms delay_exact
+03. HIT  similarity=0.8801 latency=8.570 ms delay_paraphrase
+04. MISS similarity=0.4044 latency=17192.886 ms breakdown_new
+05. HIT  similarity=1.0000 latency=10.402 ms breakdown_exact
+06. HIT  similarity=0.8824 latency=47.572 ms breakdown_paraphrase
+07. MISS similarity=0.4772 latency=14955.166 ms lost_child_new
+08. HIT  similarity=1.0000 latency=18.284 ms lost_child_exact
+09. MISS similarity=0.8070 latency=18473.213 ms lost_child_paraphrase
+10. HIT  similarity=1.0000 latency=19.315 ms lost_child_repeat
+======================================================================
+PASS: 10 QUERIES COMPLETED
+PASS: EXACT AND PARAPHRASE CACHE HITS
+PASS: CACHE HIT/MISS AND LATENCY RECORDED

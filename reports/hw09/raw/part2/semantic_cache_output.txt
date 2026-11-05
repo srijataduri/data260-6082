@@ -1,0 +1,49 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 9 PART 2: SEMANTIC RESPONSE CACHE
+========================================================================
+Threshold: 0.85
+Cleared documents: 0
+Queries: 10
+========================================================================
+[INGRESS] CACHE MISS - sent to HW8 pipeline partition=0 offset=3 correlation_id=4af518c6-7061-4893-880e-583c3e9bf05b
+[INGRESS] Final answer received correlation_id=4af518c6-7061-4893-880e-583c3e9bf05b
+[CACHE] MISS best_similarity=0.0000 stored=s6082:semantic:document:862928c9e4745cf63ed3
+01. MISS similarity=0.0000 latency_ms=28306.926 case=delay_new
+[CACHE] HIT similarity=1.0000 query=What information should a dispatcher record for a Route 22 service delay?
+02. HIT  similarity=1.0000 latency_ms=15.432 case=delay_exact
+[CACHE] HIT similarity=0.8801 query=What details should the dispatcher document about the Route 22 service delay?
+03. HIT  similarity=0.8801 latency_ms=8.570 case=delay_paraphrase
+[INGRESS] CACHE MISS - sent to HW8 pipeline partition=0 offset=4 correlation_id=f1a12ad5-2fdf-42df-9904-cb20e7230abf
+[INGRESS] Final answer received correlation_id=f1a12ad5-2fdf-42df-9904-cb20e7230abf
+[CACHE] MISS best_similarity=0.4044 stored=s6082:semantic:document:18f856bafab9258d4c29
+04. MISS similarity=0.4044 latency_ms=17192.886 case=breakdown_new
+[CACHE] HIT similarity=1.0000 query=What should dispatch do first when a transit vehicle breaks down with passengers?
+05. HIT  similarity=1.0000 latency_ms=10.402 case=breakdown_exact
+[CACHE] HIT similarity=0.8824 query=When a transit vehicle carrying passengers breaks down, what is dispatch's first action?
+06. HIT  similarity=0.8824 latency_ms=47.572 case=breakdown_paraphrase
+[INGRESS] CACHE MISS - sent to HW8 pipeline partition=0 offset=5 correlation_id=8a48d5c5-a3e2-4df6-a41c-f5336810ffdb
+[INGRESS] Final answer received correlation_id=8a48d5c5-a3e2-4df6-a41c-f5336810ffdb
+[CACHE] MISS best_similarity=0.4772 stored=s6082:semantic:document:0d16ed02609feb88eb5a
+07. MISS similarity=0.4772 latency_ms=14955.166 case=lost_child_new
+[CACHE] HIT similarity=1.0000 query=What should transit staff record after a lost child is reported at a station?
+08. HIT  similarity=1.0000 latency_ms=18.284 case=lost_child_exact
+[INGRESS] CACHE MISS - sent to HW8 pipeline partition=0 offset=6 correlation_id=0b9e1ad7-7dd8-4d4d-b965-1a79919f08d7
+[INGRESS] Final answer received correlation_id=0b9e1ad7-7dd8-4d4d-b965-1a79919f08d7
+[CACHE] MISS best_similarity=0.8070 stored=s6082:semantic:document:020777332a95c579afda
+09. MISS similarity=0.8070 latency_ms=18473.213 case=lost_child_paraphrase
+[CACHE] HIT similarity=1.0000 query=What should transit staff record after a lost child is reported at a station?
+10. HIT  similarity=1.0000 latency_ms=19.315 case=lost_child_repeat
+========================================================================
+FINAL CACHE METRICS
+Cache hits:              6
+Cache misses:            4
+Paraphrase hits:         2
+Hit rate:                60.00%
+Average hit latency:     19.929 ms
+Average miss latency:    19732.048 ms
+Cached documents:        4
+========================================================================
+PASS: 10 QUERIES COMPLETED
+PASS: CACHE HITS AND MISSES RECORDED
+PASS: SEMANTIC PARAPHRASE HIT RECORDED
+Saved: reports/hw09/raw/part2/semantic_cache_result.json

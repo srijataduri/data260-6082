@@ -1,0 +1,15 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 9 PART 2: REDIS VECTOR INDEX
+============================================================
+
+INDEXES
+s6082:semantic:index
+
+SEMANTIC DOCUMENT KEYS
+s6082:semantic:document:020777332a95c579afda
+s6082:semantic:document:0d16ed02609feb88eb5a
+s6082:semantic:document:18f856bafab9258d4c29
+s6082:semantic:document:862928c9e4745cf63ed3
+
+DOCUMENT COUNT
+4

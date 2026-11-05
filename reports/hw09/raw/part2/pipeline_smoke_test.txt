@@ -1,0 +1,15 @@
+[INGRESS] CACHE MISS - sent to HW8 pipeline partition=0 offset=2 correlation_id=a98e6f37-e456-486a-ba4c-2e8085a6830a
+[INGRESS] Final answer received correlation_id=a98e6f37-e456-486a-ba4c-2e8085a6830a
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 9 PART 2: HW8 PIPELINE SMOKE TEST
+================================================================
+Question: What information should a dispatcher record for a Route 22 service delay?
+
+{
+  "correlation_id": "a98e6f37-e456-486a-ba4c-2e8085a6830a",
+  "status": "approved",
+  "answer": "The dispatcher should record the exact time and location of the delay. They should note the cause, such as a vehicle breakdown or weather, if known. It's important to document the estimated time for service to resume. Additionally, any alternative routes or schedule adjustments should be noted.",
+  "review": "Checked for clarity, safety, relevance, and unsupported claims."
+}
+================================================================
+PASS: PLANNER -> WRITER -> REVIEWER RETURNED AN ANSWER
