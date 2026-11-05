@@ -1,0 +1,290 @@
+student: Srija Taduri
+sid4: 6082
+domain: Municipal Transit Incidents
+verify_seed: 266082
+
+seed_queries:
+  - id: route_delay
+    query: What information should a dispatcher record for a Route 22 service delay?
+    answer: Record the delay time, location, cause, expected duration, affected stops, and service adjustments.
+
+  - id: vehicle_breakdown
+    query: What should dispatch do first when a transit vehicle breaks down with passengers?
+    answer: Confirm passenger safety, obtain the vehicle location, and arrange assistance or a replacement vehicle.
+
+  - id: passenger_injury
+    query: What details should be recorded when a passenger is injured on a bus?
+    answer: Record the time, location, injury details, vehicle, operator, witnesses, and emergency response.
+
+  - id: wheelchair_lift
+    query: What should staff document when a bus wheelchair lift stops working?
+    answer: Record the vehicle, location, failure details, affected passenger, assistance provided, and maintenance request.
+
+  - id: missing_child
+    query: What should transit staff record after a lost child is reported at a station?
+    answer: Record the child's description, last known location, reporting person, time, staff actions, and notifications.
+
+  - id: severe_weather
+    query: What should dispatch record when severe weather suspends a transit route?
+    answer: Record the affected route, weather condition, suspension time, impacted stops, notifications, and restoration status.
+
+  - id: fare_machine
+    query: What should an operator report when a bus fare machine fails?
+    answer: Record the vehicle, route, time, error symptoms, fare-handling action, and maintenance notification.
+
+  - id: overcrowding
+    query: What information should be recorded for an overcrowded transit vehicle?
+    answer: Record the route, vehicle, time, location, passenger load, skipped stops, and additional service requested.
+
+  - id: road_obstruction
+    query: What should dispatch document when a road obstruction forces a bus detour?
+    answer: Record the obstruction location, affected route, detour path, start time, delays, and rider notifications.
+
+  - id: operator_illness
+    query: What should dispatch record when a transit operator becomes ill during service?
+    answer: Record the operator, vehicle, location, symptoms, relief arrangements, service impact, and medical response.
+
+cases:
+  # 10 exact-hit cases
+  - id: exact_01
+    category: exact_hit
+    query: What information should a dispatcher record for a Route 22 service delay?
+    expected_hit: true
+    expected_seed_id: route_delay
+
+  - id: exact_02
+    category: exact_hit
+    query: What should dispatch do first when a transit vehicle breaks down with passengers?
+    expected_hit: true
+    expected_seed_id: vehicle_breakdown
+
+  - id: exact_03
+    category: exact_hit
+    query: What details should be recorded when a passenger is injured on a bus?
+    expected_hit: true
+    expected_seed_id: passenger_injury
+
+  - id: exact_04
+    category: exact_hit
+    query: What should staff document when a bus wheelchair lift stops working?
+    expected_hit: true
+    expected_seed_id: wheelchair_lift
+
+  - id: exact_05
+    category: exact_hit
+    query: What should transit staff record after a lost child is reported at a station?
+    expected_hit: true
+    expected_seed_id: missing_child
+
+  - id: exact_06
+    category: exact_hit
+    query: What should dispatch record when severe weather suspends a transit route?
+    expected_hit: true
+    expected_seed_id: severe_weather
+
+  - id: exact_07
+    category: exact_hit
+    query: What should an operator report when a bus fare machine fails?
+    expected_hit: true
+    expected_seed_id: fare_machine
+
+  - id: exact_08
+    category: exact_hit
+    query: What information should be recorded for an overcrowded transit vehicle?
+    expected_hit: true
+    expected_seed_id: overcrowding
+
+  - id: exact_09
+    category: exact_hit
+    query: What should dispatch document when a road obstruction forces a bus detour?
+    expected_hit: true
+    expected_seed_id: road_obstruction
+
+  - id: exact_10
+    category: exact_hit
+    query: What should dispatch record when a transit operator becomes ill during service?
+    expected_hit: true
+    expected_seed_id: operator_illness
+
+  # 10 paraphrase-hit cases
+  - id: paraphrase_01
+    category: paraphrase_hit
+    query: Which details must dispatch document about the Route 22 service delay?
+    expected_hit: true
+    expected_seed_id: route_delay
+
+  - id: paraphrase_02
+    category: paraphrase_hit
+    query: When a transit vehicle carrying passengers breaks down, what is dispatch's first action?
+    expected_hit: true
+    expected_seed_id: vehicle_breakdown
+
+  - id: paraphrase_03
+    category: paraphrase_hit
+    query: Which facts must staff document after a bus passenger suffers an injury?
+    expected_hit: true
+    expected_seed_id: passenger_injury
+
+  - id: paraphrase_04
+    category: paraphrase_hit
+    query: What information is needed when the wheelchair lift on a bus malfunctions?
+    expected_hit: true
+    expected_seed_id: wheelchair_lift
+
+  - id: paraphrase_05
+    category: paraphrase_hit
+    query: Which details should staff capture when a child is reported missing at a transit station?
+    expected_hit: true
+    expected_seed_id: missing_child
+
+  - id: paraphrase_06
+    category: paraphrase_hit
+    query: What must dispatch document if bad weather causes a route suspension?
+    expected_hit: true
+    expected_seed_id: severe_weather
+
+  - id: paraphrase_07
+    category: paraphrase_hit
+    query: Which details should an operator report about a broken fare machine?
+    expected_hit: true
+    expected_seed_id: fare_machine
+
+  - id: paraphrase_08
+    category: paraphrase_hit
+    query: What facts should be documented when a bus becomes overcrowded?
+    expected_hit: true
+    expected_seed_id: overcrowding
+
+  - id: paraphrase_09
+    category: paraphrase_hit
+    query: What information must dispatch capture when an obstruction causes a bus to detour?
+    expected_hit: true
+    expected_seed_id: road_obstruction
+
+  - id: paraphrase_10
+    category: paraphrase_hit
+    query: Which details should be recorded if a transit operator gets sick while in service?
+    expected_hit: true
+    expected_seed_id: operator_illness
+
+  # 10 similar-but-different miss cases
+  - id: similar_01
+    category: similar_different_miss
+    query: What is the planned Route 22 schedule for tomorrow?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: similar_02
+    category: similar_different_miss
+    query: What maintenance inspection is required after a broken vehicle is repaired?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: similar_03
+    category: similar_different_miss
+    query: How should property damage with no passenger injury be reported?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: similar_04
+    category: similar_different_miss
+    query: What should staff do when a station elevator stops working?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: similar_05
+    category: similar_different_miss
+    query: How should lost property found at a transit station be documented?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: similar_06
+    category: similar_different_miss
+    query: What is the normal weekend schedule for the severe-weather route?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: similar_07
+    category: similar_different_miss
+    query: What is the transit agency's policy for refunding a fare?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: similar_08
+    category: similar_different_miss
+    query: How should next month's passenger ridership be forecast?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: similar_09
+    category: similar_different_miss
+    query: When is the planned road construction near the bus route scheduled to end?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: similar_10
+    category: similar_different_miss
+    query: Which annual training courses must transit operators complete?
+    expected_hit: false
+    expected_seed_id: null
+
+  # 10 unrelated miss cases
+  - id: unrelated_01
+    category: unrelated_miss
+    query: How do I bake a chocolate cake?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: unrelated_02
+    category: unrelated_miss
+    query: What clothing should I wear at the beach?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: unrelated_03
+    category: unrelated_miss
+    query: How can I reset my laptop password?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: unrelated_04
+    category: unrelated_miss
+    query: What time does the public library close?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: unrelated_05
+    category: unrelated_miss
+    query: How long does an international bank transfer take?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: unrelated_06
+    category: unrelated_miss
+    query: How often should a houseplant be watered?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: unrelated_07
+    category: unrelated_miss
+    query: What documents are needed for an international flight?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: unrelated_08
+    category: unrelated_miss
+    query: How do I solve a quadratic equation?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: unrelated_09
+    category: unrelated_miss
+    query: Which movie won the best picture award?
+    expected_hit: false
+    expected_seed_id: null
+
+  - id: unrelated_10
+    category: unrelated_miss
+    query: What exercises are useful for building upper-body strength?
+    expected_hit: false
+    expected_seed_id: null
