@@ -1,0 +1,1235 @@
+{
+  "student": "Srija Taduri",
+  "sid4": 6082,
+  "reference_records": 12,
+  "maximum_attempts": 2,
+  "controlled_revision": {
+    "item_id": "train_001",
+    "question": "What should dispatch do first when a transit vehicle breaks down with passengers?",
+    "lessons_used": [],
+    "attempts": [
+      {
+        "attempt": 1,
+        "answer": "Contact maintenance and record the vehicle number.",
+        "evaluation": {
+          "result": "REVISE",
+          "explanation": "The answer is incomplete when compared with the reference dataset.",
+          "feedback": "Revise the answer while preserving correct details already present. Include every required fact: passenger safety, exact location, injuries or accessibility needs, replacement or assistance. Currently missing: passenger safety, exact location, injuries or accessibility needs, replacement or assistance. Verified reference facts: Confirm passenger safety, obtain the exact vehicle location, check for injuries or accessibility needs, and arrange assistance or a replacement vehicle.",
+          "missing_facts": [
+            "passenger safety",
+            "exact location",
+            "injuries or accessibility needs",
+            "replacement or assistance"
+          ]
+        }
+      },
+      {
+        "attempt": 2,
+        "answer": "Dispatch should first confirm passenger safety by assessing if anyone is injured or in immediate danger. They must obtain the exact location of the broken-down vehicle to coordinate an effective response. If there are injuries or accessibility needs, dispatch should notify emergency services and arrange for medical assistance. Finally, they should arrange for a replacement vehicle or alternative transportation to ensure passengers can continue their journey safely.",
+        "evaluation": {
+          "result": "PASS",
+          "explanation": "The answer contains all required facts from the reference dataset.",
+          "feedback": null,
+          "missing_facts": []
+        }
+      }
+    ],
+    "attempt_count": 2,
+    "final_answer": "Dispatch should first confirm passenger safety by assessing if anyone is injured or in immediate danger. They must obtain the exact location of the broken-down vehicle to coordinate an effective response. If there are injuries or accessibility needs, dispatch should notify emergency services and arrange for medical assistance. Finally, they should arrange for a replacement vehicle or alternative transportation to ensure passengers can continue their journey safely.",
+    "final_evaluation": {
+      "result": "PASS",
+      "explanation": "The answer contains all required facts from the reference dataset.",
+      "feedback": null,
+      "missing_facts": []
+    },
+    "passed": true,
+    "stopped_after_two": true,
+    "latency_ms": 14685.571
+  },
+  "training_results": [
+    {
+      "item_id": "train_001",
+      "question": "What should dispatch do first when a transit vehicle breaks down with passengers?",
+      "lessons_used": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "answer": "Contact maintenance and record the vehicle number.",
+          "evaluation": {
+            "result": "REVISE",
+            "explanation": "The answer is incomplete when compared with the reference dataset.",
+            "feedback": "Revise the answer while preserving correct details already present. Include every required fact: passenger safety, exact location, injuries or accessibility needs, replacement or assistance. Currently missing: passenger safety, exact location, injuries or accessibility needs, replacement or assistance. Verified reference facts: Confirm passenger safety, obtain the exact vehicle location, check for injuries or accessibility needs, and arrange assistance or a replacement vehicle.",
+            "missing_facts": [
+              "passenger safety",
+              "exact location",
+              "injuries or accessibility needs",
+              "replacement or assistance"
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "answer": "Dispatch should first confirm passenger safety by assessing if anyone is injured or in immediate danger. They must obtain the exact location of the broken-down vehicle to coordinate an effective response. If there are injuries or accessibility needs, dispatch should notify emergency services and arrange for medical assistance. Finally, they should arrange for a replacement vehicle or alternative transportation to ensure passengers can continue their journey safely.",
+          "evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          }
+        }
+      ],
+      "attempt_count": 2,
+      "final_answer": "Dispatch should first confirm passenger safety by assessing if anyone is injured or in immediate danger. They must obtain the exact location of the broken-down vehicle to coordinate an effective response. If there are injuries or accessibility needs, dispatch should notify emergency services and arrange for medical assistance. Finally, they should arrange for a replacement vehicle or alternative transportation to ensure passengers can continue their journey safely.",
+      "final_evaluation": {
+        "result": "PASS",
+        "explanation": "The answer contains all required facts from the reference dataset.",
+        "feedback": null,
+        "missing_facts": []
+      },
+      "passed": true,
+      "stopped_after_two": true,
+      "latency_ms": 14685.571
+    },
+    {
+      "item_id": "train_002",
+      "question": "What information should staff record after a passenger injury on a bus?",
+      "lessons_used": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "answer": "Contact maintenance and record the vehicle number.",
+          "evaluation": {
+            "result": "REVISE",
+            "explanation": "The answer is incomplete when compared with the reference dataset.",
+            "feedback": "Revise the answer while preserving correct details already present. Include every required fact: time and location, injury details, vehicle or operator, witnesses and response. Currently missing: time and location, injury details, witnesses and response. Verified reference facts: Record the time, location, injury details, vehicle and operator, witnesses, and the emergency response provided.",
+            "missing_facts": [
+              "time and location",
+              "injury details",
+              "witnesses and response"
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "answer": "Staff should record the time and location of the incident, details of the injury, the vehicle and operator information, any witnesses present, and the emergency response provided.",
+          "evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          }
+        }
+      ],
+      "attempt_count": 2,
+      "final_answer": "Staff should record the time and location of the incident, details of the injury, the vehicle and operator information, any witnesses present, and the emergency response provided.",
+      "final_evaluation": {
+        "result": "PASS",
+        "explanation": "The answer contains all required facts from the reference dataset.",
+        "feedback": null,
+        "missing_facts": []
+      },
+      "passed": true,
+      "stopped_after_two": true,
+      "latency_ms": 2813.526
+    }
+  ],
+  "candidate_lesson": {
+    "lesson_id": "lesson_001",
+    "failure_pattern": "Incident answers omit multiple operational details such as safety, location, affected people, response, or follow-up.",
+    "correction": "For incident questions, explicitly cover the relevant safety or affected people, exact location or time, incident details, response or notification, and follow-up action.",
+    "created_at": "2026-11-04",
+    "use_count": 0,
+    "applies_to_terms": [
+      "details",
+      "breaks down",
+      "stalls",
+      "hurt",
+      "injury",
+      "accessibility",
+      "lift"
+    ]
+  },
+  "validation": {
+    "before_correct": 1,
+    "after_correct": 1,
+    "total": 3,
+    "failure_cases_improved_or_same": true,
+    "previously_correct_remained_correct": true,
+    "unrelated_questions_safe": true,
+    "lesson_revised": false,
+    "lesson_kept": true,
+    "before_results": [
+      {
+        "item_id": "val_001",
+        "question": "What details should be recorded for a Route 22 service delay?",
+        "lessons_used": [],
+        "attempts": [
+          {
+            "attempt": 1,
+            "answer": "The details to record for a Route 22 service delay include the exact time the delay began, the estimated time of resolution, the reason for the delay, and any affected stops or segments. Additionally, the incident number, date, and any communication methods used to inform the public should be documented. If there were any safety concerns or evacuations, those should also be noted. All information should be reported to the transit operations center for tracking and resolution.",
+            "evaluation": {
+              "result": "REVISE",
+              "explanation": "The answer is incomplete when compared with the reference dataset.",
+              "feedback": "Revise the answer while preserving correct details already present. Include every required fact: time and location, cause and duration, affected stops, passenger notification. Currently missing: cause and duration. Verified reference facts: Record the delay time, exact location, cause, expected duration, affected stops, and passenger notifications.",
+              "missing_facts": [
+                "cause and duration"
+              ]
+            }
+          }
+        ],
+        "attempt_count": 1,
+        "final_answer": "The details to record for a Route 22 service delay include the exact time the delay began, the estimated time of resolution, the reason for the delay, and any affected stops or segments. Additionally, the incident number, date, and any communication methods used to inform the public should be documented. If there were any safety concerns or evacuations, those should also be noted. All information should be reported to the transit operations center for tracking and resolution.",
+        "final_evaluation": {
+          "result": "REVISE",
+          "explanation": "The answer is incomplete when compared with the reference dataset.",
+          "feedback": "Revise the answer while preserving correct details already present. Include every required fact: time and location, cause and duration, affected stops, passenger notification. Currently missing: cause and duration. Verified reference facts: Record the delay time, exact location, cause, expected duration, affected stops, and passenger notifications.",
+          "missing_facts": [
+            "cause and duration"
+          ]
+        },
+        "passed": false,
+        "stopped_after_two": false,
+        "latency_ms": 5618.092
+      },
+      {
+        "item_id": "val_002",
+        "question": "What should staff document when a child is reported missing at a station?",
+        "lessons_used": [],
+        "attempts": [
+          {
+            "attempt": 1,
+            "answer": "Staff should document the child's name, age, physical description, last known location, and time the child was last seen. They should also note any witnesses, clothing details, and any information provided by the child or parents. A report should be made to the station manager and local authorities immediately. The incident should be logged in the station's incident report system for follow-up and record-keeping.",
+            "evaluation": {
+              "result": "PASS",
+              "explanation": "The answer contains all required facts from the reference dataset.",
+              "feedback": null,
+              "missing_facts": []
+            }
+          }
+        ],
+        "attempt_count": 1,
+        "final_answer": "Staff should document the child's name, age, physical description, last known location, and time the child was last seen. They should also note any witnesses, clothing details, and any information provided by the child or parents. A report should be made to the station manager and local authorities immediately. The incident should be logged in the station's incident report system for follow-up and record-keeping.",
+        "final_evaluation": {
+          "result": "PASS",
+          "explanation": "The answer contains all required facts from the reference dataset.",
+          "feedback": null,
+          "missing_facts": []
+        },
+        "passed": true,
+        "stopped_after_two": false,
+        "latency_ms": 4894.385
+      },
+      {
+        "item_id": "val_003",
+        "question": "What should dispatch record when severe weather suspends a transit route?",
+        "lessons_used": [],
+        "attempts": [
+          {
+            "attempt": 1,
+            "answer": "Dispatch should record the affected route number, the specific dates and times of the suspension, the type of severe weather, and any alternative transportation arrangements provided. They should also note the duration of the suspension and any communication methods used to inform the public. Additionally, dispatch should document any incidents or injuries related to the weather event. Finally, they should include details on when service is expected to resume.",
+            "evaluation": {
+              "result": "REVISE",
+              "explanation": "The answer is incomplete when compared with the reference dataset.",
+              "feedback": "Revise the answer while preserving correct details already present. Include every required fact: route and weather, suspension time, affected stops, notification and restoration. Currently missing: affected stops. Verified reference facts: Record the affected route, weather condition, suspension time, impacted stops, rider notifications, and service restoration status.",
+              "missing_facts": [
+                "affected stops"
+              ]
+            }
+          }
+        ],
+        "attempt_count": 1,
+        "final_answer": "Dispatch should record the affected route number, the specific dates and times of the suspension, the type of severe weather, and any alternative transportation arrangements provided. They should also note the duration of the suspension and any communication methods used to inform the public. Additionally, dispatch should document any incidents or injuries related to the weather event. Finally, they should include details on when service is expected to resume.",
+        "final_evaluation": {
+          "result": "REVISE",
+          "explanation": "The answer is incomplete when compared with the reference dataset.",
+          "feedback": "Revise the answer while preserving correct details already present. Include every required fact: route and weather, suspension time, affected stops, notification and restoration. Currently missing: affected stops. Verified reference facts: Record the affected route, weather condition, suspension time, impacted stops, rider notifications, and service restoration status.",
+          "missing_facts": [
+            "affected stops"
+          ]
+        },
+        "passed": false,
+        "stopped_after_two": false,
+        "latency_ms": 4824.412
+      }
+    ],
+    "after_results": [
+      {
+        "item_id": "val_001",
+        "question": "What details should be recorded for a Route 22 service delay?",
+        "lessons_used": [
+          "lesson_001"
+        ],
+        "attempts": [
+          {
+            "attempt": 1,
+            "answer": "For a Route 22 service delay, record the exact location and time of the delay, the cause of the delay (e.g., mechanical issue, accident), the number of affected passengers, and the estimated time of service resumption. Notify passengers through the transit app and website, and provide regular updates until service is restored. Document the incident in the transit incident log for follow-up analysis. Ensure all safety protocols are followed to prevent further disruptions.",
+            "evaluation": {
+              "result": "REVISE",
+              "explanation": "The answer is incomplete when compared with the reference dataset.",
+              "feedback": "Revise the answer while preserving correct details already present. Include every required fact: time and location, cause and duration, affected stops, passenger notification. Currently missing: affected stops. Verified reference facts: Record the delay time, exact location, cause, expected duration, affected stops, and passenger notifications.",
+              "missing_facts": [
+                "affected stops"
+              ]
+            }
+          }
+        ],
+        "attempt_count": 1,
+        "final_answer": "For a Route 22 service delay, record the exact location and time of the delay, the cause of the delay (e.g., mechanical issue, accident), the number of affected passengers, and the estimated time of service resumption. Notify passengers through the transit app and website, and provide regular updates until service is restored. Document the incident in the transit incident log for follow-up analysis. Ensure all safety protocols are followed to prevent further disruptions.",
+        "final_evaluation": {
+          "result": "REVISE",
+          "explanation": "The answer is incomplete when compared with the reference dataset.",
+          "feedback": "Revise the answer while preserving correct details already present. Include every required fact: time and location, cause and duration, affected stops, passenger notification. Currently missing: affected stops. Verified reference facts: Record the delay time, exact location, cause, expected duration, affected stops, and passenger notifications.",
+          "missing_facts": [
+            "affected stops"
+          ]
+        },
+        "passed": false,
+        "stopped_after_two": false,
+        "latency_ms": 5795.827
+      },
+      {
+        "item_id": "val_002",
+        "question": "What should staff document when a child is reported missing at a station?",
+        "lessons_used": [],
+        "attempts": [
+          {
+            "attempt": 1,
+            "answer": "Staff should document the child's name, age, physical description, last known location, and time the child was last seen. They should also note any witnesses, clothing details, and any information provided by the child or parents. A report should be made to the station manager and local authorities immediately. The incident should be logged in the station's incident report system for follow-up and record-keeping.",
+            "evaluation": {
+              "result": "PASS",
+              "explanation": "The answer contains all required facts from the reference dataset.",
+              "feedback": null,
+              "missing_facts": []
+            }
+          }
+        ],
+        "attempt_count": 1,
+        "final_answer": "Staff should document the child's name, age, physical description, last known location, and time the child was last seen. They should also note any witnesses, clothing details, and any information provided by the child or parents. A report should be made to the station manager and local authorities immediately. The incident should be logged in the station's incident report system for follow-up and record-keeping.",
+        "final_evaluation": {
+          "result": "PASS",
+          "explanation": "The answer contains all required facts from the reference dataset.",
+          "feedback": null,
+          "missing_facts": []
+        },
+        "passed": true,
+        "stopped_after_two": false,
+        "latency_ms": 4713.071
+      },
+      {
+        "item_id": "val_003",
+        "question": "What should dispatch record when severe weather suspends a transit route?",
+        "lessons_used": [],
+        "attempts": [
+          {
+            "attempt": 1,
+            "answer": "Dispatch should record the affected route number, the specific dates and times of the suspension, the type of severe weather, and any alternative transportation arrangements provided. They should also note the duration of the suspension and any communication methods used to inform the public. Additionally, dispatch should document any incidents or injuries related to the weather event. Finally, they should include details on when service is expected to resume.",
+            "evaluation": {
+              "result": "REVISE",
+              "explanation": "The answer is incomplete when compared with the reference dataset.",
+              "feedback": "Revise the answer while preserving correct details already present. Include every required fact: route and weather, suspension time, affected stops, notification and restoration. Currently missing: affected stops. Verified reference facts: Record the affected route, weather condition, suspension time, impacted stops, rider notifications, and service restoration status.",
+              "missing_facts": [
+                "affected stops"
+              ]
+            }
+          }
+        ],
+        "attempt_count": 1,
+        "final_answer": "Dispatch should record the affected route number, the specific dates and times of the suspension, the type of severe weather, and any alternative transportation arrangements provided. They should also note the duration of the suspension and any communication methods used to inform the public. Additionally, dispatch should document any incidents or injuries related to the weather event. Finally, they should include details on when service is expected to resume.",
+        "final_evaluation": {
+          "result": "REVISE",
+          "explanation": "The answer is incomplete when compared with the reference dataset.",
+          "feedback": "Revise the answer while preserving correct details already present. Include every required fact: route and weather, suspension time, affected stops, notification and restoration. Currently missing: affected stops. Verified reference facts: Record the affected route, weather condition, suspension time, impacted stops, rider notifications, and service restoration status.",
+          "missing_facts": [
+            "affected stops"
+          ]
+        },
+        "passed": false,
+        "stopped_after_two": false,
+        "latency_ms": 5083.722
+      }
+    ]
+  },
+  "lesson_reuse_example": {
+    "item_id": "test_001",
+    "question": "A bus stalls during service. What should the dispatcher confirm and arrange?",
+    "lessons_used": [
+      "lesson_001"
+    ],
+    "attempts": [
+      {
+        "attempt": 1,
+        "answer": "The dispatcher should confirm the exact location and time of the stalled bus, ensure passenger safety, and arrange for emergency services if needed. They should notify the transit authority and coordinate with the nearest station or emergency response team. The dispatcher must also inform affected passengers and provide updates on service disruptions. Follow-up actions include assessing the cause of the stall and implementing preventive measures.",
+        "evaluation": {
+          "result": "REVISE",
+          "explanation": "The answer is incomplete when compared with the reference dataset.",
+          "feedback": "Revise the answer while preserving correct details already present. Include every required fact: passenger safety, exact location, injuries or accessibility, assistance or replacement. Currently missing: injuries or accessibility, assistance or replacement. Verified reference facts: Confirm passenger safety, the bus's exact location, injuries or accessibility needs, then arrange assistance or a replacement bus.",
+          "missing_facts": [
+            "injuries or accessibility",
+            "assistance or replacement"
+          ]
+        }
+      },
+      {
+        "attempt": 2,
+        "answer": "The dispatcher should confirm passenger safety, the bus's exact location, and any injuries or accessibility needs. They should then arrange for assistance or a replacement bus to ensure continued service and passenger welfare. If injuries are reported, emergency medical services should be notified immediately. Follow-up actions include updating affected passengers and monitoring the situation until resolution.",
+        "evaluation": {
+          "result": "PASS",
+          "explanation": "The answer contains all required facts from the reference dataset.",
+          "feedback": null,
+          "missing_facts": []
+        }
+      }
+    ],
+    "attempt_count": 2,
+    "final_answer": "The dispatcher should confirm passenger safety, the bus's exact location, and any injuries or accessibility needs. They should then arrange for assistance or a replacement bus to ensure continued service and passenger welfare. If injuries are reported, emergency medical services should be notified immediately. Follow-up actions include updating affected passengers and monitoring the situation until resolution.",
+    "final_evaluation": {
+      "result": "PASS",
+      "explanation": "The answer contains all required facts from the reference dataset.",
+      "feedback": null,
+      "missing_facts": []
+    },
+    "passed": true,
+    "stopped_after_two": true,
+    "latency_ms": 15252.019
+  },
+  "lessons": [
+    {
+      "lesson_id": "lesson_001",
+      "failure_pattern": "Incident answers omit multiple operational details such as safety, location, affected people, response, or follow-up.",
+      "correction": "For incident questions, explicitly cover the relevant safety or affected people, exact location or time, incident details, response or notification, and follow-up action.",
+      "created_at": "2026-11-04",
+      "use_count": 7,
+      "applies_to_terms": [
+        "details",
+        "breaks down",
+        "stalls",
+        "hurt",
+        "injury",
+        "accessibility",
+        "lift"
+      ]
+    }
+  ],
+  "test_dataset": {
+    "items": 6,
+    "sha256_before": "42d91385d6b737d3ef7caaa591a2e365542f746f61ee1f7f5fce50bdc85e7194",
+    "sha256_after": "42d91385d6b737d3ef7caaa591a2e365542f746f61ee1f7f5fce50bdc85e7194",
+    "unchanged": true
+  },
+  "variants": [
+    {
+      "variant": "Baseline",
+      "correct_answers": 4,
+      "incorrect_answers": 2,
+      "average_attempts": 1,
+      "average_latency_ms": 5006.256,
+      "results": [
+        {
+          "item_id": "test_001",
+          "question": "A bus stalls during service. What should the dispatcher confirm and arrange?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The dispatcher should confirm the location of the stalled bus, the number of passengers onboard, and whether anyone is injured. They should arrange for emergency services if needed, notify the next available bus to pick up stranded passengers, and update the transit authority's incident tracking system.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: passenger safety, exact location, injuries or accessibility, assistance or replacement. Currently missing: passenger safety. Verified reference facts: Confirm passenger safety, the bus's exact location, injuries or accessibility needs, then arrange assistance or a replacement bus.",
+                "missing_facts": [
+                  "passenger safety"
+                ]
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The dispatcher should confirm the location of the stalled bus, the number of passengers onboard, and whether anyone is injured. They should arrange for emergency services if needed, notify the next available bus to pick up stranded passengers, and update the transit authority's incident tracking system.",
+          "final_evaluation": {
+            "result": "REVISE",
+            "explanation": "The answer is incomplete when compared with the reference dataset.",
+            "feedback": "Revise the answer while preserving correct details already present. Include every required fact: passenger safety, exact location, injuries or accessibility, assistance or replacement. Currently missing: passenger safety. Verified reference facts: Confirm passenger safety, the bus's exact location, injuries or accessibility needs, then arrange assistance or a replacement bus.",
+            "missing_facts": [
+              "passenger safety"
+            ]
+          },
+          "passed": false,
+          "stopped_after_two": false,
+          "latency_ms": 3588.555
+        },
+        {
+          "item_id": "test_002",
+          "question": "Which facts belong in a report about a passenger who was hurt on a transit vehicle?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The report should include the passenger's name, age, and contact information; the date, time, and location of the incident; a description of the injury and any witnesses; and the names of any transit staff involved. It should also note the vehicle identification number and any actions taken by the transit agency. Additionally, it should include any medical assistance provided and the passenger's current status. The report should be submitted to the appropriate transit authority within 24 hours.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The report should include the passenger's name, age, and contact information; the date, time, and location of the incident; a description of the injury and any witnesses; and the names of any transit staff involved. It should also note the vehicle identification number and any actions taken by the transit agency. Additionally, it should include any medical assistance provided and the passenger's current status. The report should be submitted to the appropriate transit authority within 24 hours.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 5930.845
+        },
+        {
+          "item_id": "test_003",
+          "question": "What must staff capture in a report about an accessibility lift failure?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "Staff must capture the date, time, location, and type of accessibility lift involved. They should document the nature of the failure, including any error messages or system alerts. It is also necessary to record the actions taken to address the failure and any impact on service. Additionally, staff should note any communication with affected individuals or emergency services.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "Staff must capture the date, time, location, and type of accessibility lift involved. They should document the nature of the failure, including any error messages or system alerts. It is also necessary to record the actions taken to address the failure and any impact on service. Additionally, staff should note any communication with affected individuals or emergency services.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 4178.978
+        },
+        {
+          "item_id": "test_004",
+          "question": "What information belongs in a report when bad weather stops route service?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The report should include the date and time the service disruption began, the specific route or routes affected, the type of bad weather (e.g., snow, ice, heavy rain), and the estimated time of service resumption. It should also mention any detours or alternative transportation options provided. If applicable, include the reason for the service stoppage as determined by transit authorities. Ensure all details are accurate and based on official communications.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The report should include the date and time the service disruption began, the specific route or routes affected, the type of bad weather (e.g., snow, ice, heavy rain), and the estimated time of service resumption. It should also mention any detours or alternative transportation options provided. If applicable, include the reason for the service stoppage as determined by transit authorities. Ensure all details are accurate and based on official communications.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 5356.365
+        },
+        {
+          "item_id": "test_005",
+          "question": "What should dispatch document when an obstruction forces a bus detour?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "Dispatch should document the location and nature of the obstruction, the bus route and vehicle identification, the detour route taken, and any affected passengers or service disruptions. The incident time and duration of the detour should also be recorded. Any communication with the involved parties, such as the bus operator or emergency services, should be noted. Dispatch should also include any instructions or actions taken to resolve the obstruction.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "Dispatch should document the location and nature of the obstruction, the bus route and vehicle identification, the detour route taken, and any affected passengers or service disruptions. The incident time and duration of the detour should also be recorded. Any communication with the involved parties, such as the bus operator or emergency services, should be noted. Dispatch should also include any instructions or actions taken to resolve the obstruction.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 5055.015
+        },
+        {
+          "item_id": "test_006",
+          "question": "What should an operator report when the fare machine is not working?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The operator should report the specific location of the non-functioning fare machine, the time it was noticed to be malfunctioning, and any visible error messages or signs of damage. They should also note if the machine is completely unresponsive or if it is dispensing incorrect tickets. Additionally, the operator should indicate if there are any safety hazards or if passengers are attempting to use the machine. This information helps dispatchers prioritize and address the issue promptly.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: vehicle and route, time and symptoms, temporary fare handling, maintenance notification. Currently missing: vehicle and route, temporary fare handling. Verified reference facts: Report the vehicle, route, time, error symptoms, temporary fare-handling action, and maintenance notification.",
+                "missing_facts": [
+                  "vehicle and route",
+                  "temporary fare handling"
+                ]
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The operator should report the specific location of the non-functioning fare machine, the time it was noticed to be malfunctioning, and any visible error messages or signs of damage. They should also note if the machine is completely unresponsive or if it is dispensing incorrect tickets. Additionally, the operator should indicate if there are any safety hazards or if passengers are attempting to use the machine. This information helps dispatchers prioritize and address the issue promptly.",
+          "final_evaluation": {
+            "result": "REVISE",
+            "explanation": "The answer is incomplete when compared with the reference dataset.",
+            "feedback": "Revise the answer while preserving correct details already present. Include every required fact: vehicle and route, time and symptoms, temporary fare handling, maintenance notification. Currently missing: vehicle and route, temporary fare handling. Verified reference facts: Report the vehicle, route, time, error symptoms, temporary fare-handling action, and maintenance notification.",
+            "missing_facts": [
+              "vehicle and route",
+              "temporary fare handling"
+            ]
+          },
+          "passed": false,
+          "stopped_after_two": false,
+          "latency_ms": 5927.776
+        }
+      ]
+    },
+    {
+      "variant": "Evaluator Repair",
+      "correct_answers": 6,
+      "incorrect_answers": 0,
+      "average_attempts": 1.333,
+      "average_latency_ms": 6492.279,
+      "results": [
+        {
+          "item_id": "test_001",
+          "question": "A bus stalls during service. What should the dispatcher confirm and arrange?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The dispatcher should confirm the location of the stalled bus, the number of passengers onboard, and whether anyone is injured. They should arrange for emergency services if needed, notify the next available bus to pick up stranded passengers, and update the transit authority's incident tracking system.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: passenger safety, exact location, injuries or accessibility, assistance or replacement. Currently missing: passenger safety. Verified reference facts: Confirm passenger safety, the bus's exact location, injuries or accessibility needs, then arrange assistance or a replacement bus.",
+                "missing_facts": [
+                  "passenger safety"
+                ]
+              }
+            },
+            {
+              "attempt": 2,
+              "answer": "The dispatcher should first confirm passenger safety, then determine the bus's exact location, assess for any injuries or accessibility needs, and arrange for assistance or a replacement bus as needed.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 2,
+          "final_answer": "The dispatcher should first confirm passenger safety, then determine the bus's exact location, assess for any injuries or accessibility needs, and arrange for assistance or a replacement bus as needed.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": true,
+          "latency_ms": 6376.971
+        },
+        {
+          "item_id": "test_002",
+          "question": "Which facts belong in a report about a passenger who was hurt on a transit vehicle?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The report should include the passenger's name, age, and contact information; the date, time, and location of the incident; a description of the injury and any witnesses; and the names of any transit staff involved. It should also note the vehicle identification number and any actions taken by the transit agency. Additionally, it should include any medical assistance provided and the passenger's current status. The report should be submitted to the appropriate transit authority within 24 hours.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The report should include the passenger's name, age, and contact information; the date, time, and location of the incident; a description of the injury and any witnesses; and the names of any transit staff involved. It should also note the vehicle identification number and any actions taken by the transit agency. Additionally, it should include any medical assistance provided and the passenger's current status. The report should be submitted to the appropriate transit authority within 24 hours.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 5936.441
+        },
+        {
+          "item_id": "test_003",
+          "question": "What must staff capture in a report about an accessibility lift failure?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "Staff must capture the date, time, location, and type of accessibility lift involved. They should document the nature of the failure, including any error messages or system alerts. It is also necessary to record the actions taken to address the failure and any impact on service. Additionally, staff should note any communication with affected individuals or emergency services.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "Staff must capture the date, time, location, and type of accessibility lift involved. They should document the nature of the failure, including any error messages or system alerts. It is also necessary to record the actions taken to address the failure and any impact on service. Additionally, staff should note any communication with affected individuals or emergency services.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 4502.035
+        },
+        {
+          "item_id": "test_004",
+          "question": "What information belongs in a report when bad weather stops route service?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The report should include the date and time the service disruption began, the specific route or routes affected, the type of bad weather (e.g., snow, ice, heavy rain), and the estimated time of service resumption. It should also mention any detours or alternative transportation options provided. If applicable, include the reason for the service stoppage as determined by transit authorities. Ensure all details are accurate and based on official communications.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The report should include the date and time the service disruption began, the specific route or routes affected, the type of bad weather (e.g., snow, ice, heavy rain), and the estimated time of service resumption. It should also mention any detours or alternative transportation options provided. If applicable, include the reason for the service stoppage as determined by transit authorities. Ensure all details are accurate and based on official communications.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 5765.151
+        },
+        {
+          "item_id": "test_005",
+          "question": "What should dispatch document when an obstruction forces a bus detour?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "Dispatch should document the location and nature of the obstruction, the bus route and vehicle identification, the detour route taken, and any affected passengers or service disruptions. The incident time and duration of the detour should also be recorded. Any communication with the involved parties, such as the bus operator or emergency services, should be noted. Dispatch should also include any instructions or actions taken to resolve the obstruction.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "Dispatch should document the location and nature of the obstruction, the bus route and vehicle identification, the detour route taken, and any affected passengers or service disruptions. The incident time and duration of the detour should also be recorded. Any communication with the involved parties, such as the bus operator or emergency services, should be noted. Dispatch should also include any instructions or actions taken to resolve the obstruction.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 5325.889
+        },
+        {
+          "item_id": "test_006",
+          "question": "What should an operator report when the fare machine is not working?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The operator should report the specific location of the non-functioning fare machine, the time it was noticed to be malfunctioning, and any visible error messages or signs of damage. They should also note if the machine is completely unresponsive or if it is dispensing incorrect tickets. Additionally, the operator should indicate if there are any safety hazards or if passengers are attempting to use the machine. This information helps dispatchers prioritize and address the issue promptly.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: vehicle and route, time and symptoms, temporary fare handling, maintenance notification. Currently missing: vehicle and route, temporary fare handling. Verified reference facts: Report the vehicle, route, time, error symptoms, temporary fare-handling action, and maintenance notification.",
+                "missing_facts": [
+                  "vehicle and route",
+                  "temporary fare handling"
+                ]
+              }
+            },
+            {
+              "attempt": 2,
+              "answer": "The operator should report the vehicle number, route number, time of the incident, and the specific error symptoms observed with the fare machine. They must also document the temporary fare-handling action taken, such as allowing passengers to pay with exact cash. Maintenance notification should be sent to the designated technician. All these details are required for proper incident documentation and resolution.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 2,
+          "final_answer": "The operator should report the vehicle number, route number, time of the incident, and the specific error symptoms observed with the fare machine. They must also document the temporary fare-handling action taken, such as allowing passengers to pay with exact cash. Maintenance notification should be sent to the designated technician. All these details are required for proper incident documentation and resolution.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": true,
+          "latency_ms": 11047.189
+        }
+      ]
+    },
+    {
+      "variant": "Lesson Memory",
+      "correct_answers": 3,
+      "incorrect_answers": 3,
+      "average_attempts": 1,
+      "average_latency_ms": 6165.402,
+      "results": [
+        {
+          "item_id": "test_001",
+          "question": "A bus stalls during service. What should the dispatcher confirm and arrange?",
+          "lessons_used": [
+            "lesson_001"
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The dispatcher should confirm the exact location and time of the stalled bus, ensure passenger safety, and arrange for emergency services if needed. They should notify the transit authority and coordinate with the nearest station or emergency response team. The dispatcher must also inform affected passengers and provide updates on service disruptions. Follow-up actions include assessing the cause of the stall and implementing preventive measures.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: passenger safety, exact location, injuries or accessibility, assistance or replacement. Currently missing: injuries or accessibility, assistance or replacement. Verified reference facts: Confirm passenger safety, the bus's exact location, injuries or accessibility needs, then arrange assistance or a replacement bus.",
+                "missing_facts": [
+                  "injuries or accessibility",
+                  "assistance or replacement"
+                ]
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The dispatcher should confirm the exact location and time of the stalled bus, ensure passenger safety, and arrange for emergency services if needed. They should notify the transit authority and coordinate with the nearest station or emergency response team. The dispatcher must also inform affected passengers and provide updates on service disruptions. Follow-up actions include assessing the cause of the stall and implementing preventive measures.",
+          "final_evaluation": {
+            "result": "REVISE",
+            "explanation": "The answer is incomplete when compared with the reference dataset.",
+            "feedback": "Revise the answer while preserving correct details already present. Include every required fact: passenger safety, exact location, injuries or accessibility, assistance or replacement. Currently missing: injuries or accessibility, assistance or replacement. Verified reference facts: Confirm passenger safety, the bus's exact location, injuries or accessibility needs, then arrange assistance or a replacement bus.",
+            "missing_facts": [
+              "injuries or accessibility",
+              "assistance or replacement"
+            ]
+          },
+          "passed": false,
+          "stopped_after_two": false,
+          "latency_ms": 5290.754
+        },
+        {
+          "item_id": "test_002",
+          "question": "Which facts belong in a report about a passenger who was hurt on a transit vehicle?",
+          "lessons_used": [
+            "lesson_001"
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The report should include the passenger's name, age, and any injuries sustained; the exact time and location of the incident; a description of what happened, including any contributing factors; the response actions taken by transit staff, such as providing first aid or contacting emergency services; and follow-up actions, such as medical assistance provided and any investigations initiated.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: time and location, injury details, vehicle or operator, witness and response. Currently missing: vehicle or operator. Verified reference facts: Include the time, location, injury details, vehicle and operator, witnesses, and emergency response.",
+                "missing_facts": [
+                  "vehicle or operator"
+                ]
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The report should include the passenger's name, age, and any injuries sustained; the exact time and location of the incident; a description of what happened, including any contributing factors; the response actions taken by transit staff, such as providing first aid or contacting emergency services; and follow-up actions, such as medical assistance provided and any investigations initiated.",
+          "final_evaluation": {
+            "result": "REVISE",
+            "explanation": "The answer is incomplete when compared with the reference dataset.",
+            "feedback": "Revise the answer while preserving correct details already present. Include every required fact: time and location, injury details, vehicle or operator, witness and response. Currently missing: vehicle or operator. Verified reference facts: Include the time, location, injury details, vehicle and operator, witnesses, and emergency response.",
+            "missing_facts": [
+              "vehicle or operator"
+            ]
+          },
+          "passed": false,
+          "stopped_after_two": false,
+          "latency_ms": 5501.83
+        },
+        {
+          "item_id": "test_003",
+          "question": "What must staff capture in a report about an accessibility lift failure?",
+          "lessons_used": [
+            "lesson_001"
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "Staff must capture the exact location and time of the accessibility lift failure, the nature of the failure, any affected individuals, the response actions taken, and the follow-up steps to resolve the issue and prevent recurrence.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "Staff must capture the exact location and time of the accessibility lift failure, the nature of the failure, any affected individuals, the response actions taken, and the follow-up steps to resolve the issue and prevent recurrence.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 3725.239
+        },
+        {
+          "item_id": "test_004",
+          "question": "What information belongs in a report when bad weather stops route service?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The report should include the date and time the service disruption began, the specific route or routes affected, the type of bad weather (e.g., snow, ice, heavy rain), and the estimated time of service resumption. It should also mention any detours or alternative transportation options provided. If applicable, include the reason for the service stoppage as determined by transit authorities. Ensure all details are accurate and based on official communications.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The report should include the date and time the service disruption began, the specific route or routes affected, the type of bad weather (e.g., snow, ice, heavy rain), and the estimated time of service resumption. It should also mention any detours or alternative transportation options provided. If applicable, include the reason for the service stoppage as determined by transit authorities. Ensure all details are accurate and based on official communications.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 6909.655
+        },
+        {
+          "item_id": "test_005",
+          "question": "What should dispatch document when an obstruction forces a bus detour?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "Dispatch should document the location and nature of the obstruction, the bus route and vehicle identification, the detour route taken, and any affected passengers or service disruptions. The incident time and duration of the detour should also be recorded. Any communication with the involved parties, such as the bus operator or emergency services, should be noted. Dispatch should also include any instructions or actions taken to resolve the obstruction.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "Dispatch should document the location and nature of the obstruction, the bus route and vehicle identification, the detour route taken, and any affected passengers or service disruptions. The incident time and duration of the detour should also be recorded. Any communication with the involved parties, such as the bus operator or emergency services, should be noted. Dispatch should also include any instructions or actions taken to resolve the obstruction.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 7080.063
+        },
+        {
+          "item_id": "test_006",
+          "question": "What should an operator report when the fare machine is not working?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The operator should report the specific location of the non-functioning fare machine, the time it was noticed to be malfunctioning, and any visible error messages or signs of damage. They should also note if the machine is completely unresponsive or if it is dispensing incorrect tickets. Additionally, the operator should indicate if there are any safety hazards or if passengers are attempting to use the machine. This information helps dispatchers prioritize and address the issue promptly.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: vehicle and route, time and symptoms, temporary fare handling, maintenance notification. Currently missing: vehicle and route, temporary fare handling. Verified reference facts: Report the vehicle, route, time, error symptoms, temporary fare-handling action, and maintenance notification.",
+                "missing_facts": [
+                  "vehicle and route",
+                  "temporary fare handling"
+                ]
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The operator should report the specific location of the non-functioning fare machine, the time it was noticed to be malfunctioning, and any visible error messages or signs of damage. They should also note if the machine is completely unresponsive or if it is dispensing incorrect tickets. Additionally, the operator should indicate if there are any safety hazards or if passengers are attempting to use the machine. This information helps dispatchers prioritize and address the issue promptly.",
+          "final_evaluation": {
+            "result": "REVISE",
+            "explanation": "The answer is incomplete when compared with the reference dataset.",
+            "feedback": "Revise the answer while preserving correct details already present. Include every required fact: vehicle and route, time and symptoms, temporary fare handling, maintenance notification. Currently missing: vehicle and route, temporary fare handling. Verified reference facts: Report the vehicle, route, time, error symptoms, temporary fare-handling action, and maintenance notification.",
+            "missing_facts": [
+              "vehicle and route",
+              "temporary fare handling"
+            ]
+          },
+          "passed": false,
+          "stopped_after_two": false,
+          "latency_ms": 8484.872
+        }
+      ]
+    },
+    {
+      "variant": "Validated Improvement",
+      "correct_answers": 6,
+      "incorrect_answers": 0,
+      "average_attempts": 1.5,
+      "average_latency_ms": 13843.488,
+      "results": [
+        {
+          "item_id": "test_001",
+          "question": "A bus stalls during service. What should the dispatcher confirm and arrange?",
+          "lessons_used": [
+            "lesson_001"
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The dispatcher should confirm the exact location and time of the stalled bus, ensure passenger safety, and arrange for emergency services if needed. They should notify the transit authority and coordinate with the nearest station or emergency response team. The dispatcher must also inform affected passengers and provide updates on service disruptions. Follow-up actions include assessing the cause of the stall and implementing preventive measures.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: passenger safety, exact location, injuries or accessibility, assistance or replacement. Currently missing: injuries or accessibility, assistance or replacement. Verified reference facts: Confirm passenger safety, the bus's exact location, injuries or accessibility needs, then arrange assistance or a replacement bus.",
+                "missing_facts": [
+                  "injuries or accessibility",
+                  "assistance or replacement"
+                ]
+              }
+            },
+            {
+              "attempt": 2,
+              "answer": "The dispatcher should confirm passenger safety, the bus's exact location, and any injuries or accessibility needs. They should then arrange for assistance or a replacement bus to ensure continued service and passenger welfare. If injuries are reported, emergency medical services should be notified immediately. Follow-up actions include updating affected passengers and monitoring the situation until resolution.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 2,
+          "final_answer": "The dispatcher should confirm passenger safety, the bus's exact location, and any injuries or accessibility needs. They should then arrange for assistance or a replacement bus to ensure continued service and passenger welfare. If injuries are reported, emergency medical services should be notified immediately. Follow-up actions include updating affected passengers and monitoring the situation until resolution.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": true,
+          "latency_ms": 15252.019
+        },
+        {
+          "item_id": "test_002",
+          "question": "Which facts belong in a report about a passenger who was hurt on a transit vehicle?",
+          "lessons_used": [
+            "lesson_001"
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The report should include the passenger's name, age, and any injuries sustained; the exact time and location of the incident; a description of what happened, including any contributing factors; the response actions taken by transit staff, such as providing first aid or contacting emergency services; and follow-up actions, such as medical assistance provided and any investigations initiated.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: time and location, injury details, vehicle or operator, witness and response. Currently missing: vehicle or operator. Verified reference facts: Include the time, location, injury details, vehicle and operator, witnesses, and emergency response.",
+                "missing_facts": [
+                  "vehicle or operator"
+                ]
+              }
+            },
+            {
+              "attempt": 2,
+              "answer": "The report should include the time and location of the incident, details of the passenger's injury, the vehicle identification and operator information, witness accounts, and the emergency response taken. The incident occurred at 3:15 PM at the Downtown Station on Route 12. The passenger suffered a minor leg injury from a sudden stop. The vehicle operator, identified as John Smith, initiated the emergency response by calling 911 and assisting the injured passenger. A witness, a fellow passenger, provided additional details to the transit authority.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 2,
+          "final_answer": "The report should include the time and location of the incident, details of the passenger's injury, the vehicle identification and operator information, witness accounts, and the emergency response taken. The incident occurred at 3:15 PM at the Downtown Station on Route 12. The passenger suffered a minor leg injury from a sudden stop. The vehicle operator, identified as John Smith, initiated the emergency response by calling 911 and assisting the injured passenger. A witness, a fellow passenger, provided additional details to the transit authority.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": true,
+          "latency_ms": 21106.46
+        },
+        {
+          "item_id": "test_003",
+          "question": "What must staff capture in a report about an accessibility lift failure?",
+          "lessons_used": [
+            "lesson_001"
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "Staff must capture the exact location and time of the accessibility lift failure, the nature of the failure, any affected individuals, the response actions taken, and the follow-up steps to resolve the issue and prevent recurrence.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "Staff must capture the exact location and time of the accessibility lift failure, the nature of the failure, any affected individuals, the response actions taken, and the follow-up steps to resolve the issue and prevent recurrence.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 5666.982
+        },
+        {
+          "item_id": "test_004",
+          "question": "What information belongs in a report when bad weather stops route service?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The report should include the date and time the service disruption began, the specific route or routes affected, the type of bad weather (e.g., snow, ice, heavy rain), and the estimated time of service resumption. It should also mention any detours or alternative transportation options provided. If applicable, include the reason for the service stoppage as determined by transit authorities. Ensure all details are accurate and based on official communications.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "The report should include the date and time the service disruption began, the specific route or routes affected, the type of bad weather (e.g., snow, ice, heavy rain), and the estimated time of service resumption. It should also mention any detours or alternative transportation options provided. If applicable, include the reason for the service stoppage as determined by transit authorities. Ensure all details are accurate and based on official communications.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 12097.96
+        },
+        {
+          "item_id": "test_005",
+          "question": "What should dispatch document when an obstruction forces a bus detour?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "Dispatch should document the location and nature of the obstruction, the bus route and vehicle identification, the detour route taken, and any affected passengers or service disruptions. The incident time and duration of the detour should also be recorded. Any communication with the involved parties, such as the bus operator or emergency services, should be noted. Dispatch should also include any instructions or actions taken to resolve the obstruction.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 1,
+          "final_answer": "Dispatch should document the location and nature of the obstruction, the bus route and vehicle identification, the detour route taken, and any affected passengers or service disruptions. The incident time and duration of the detour should also be recorded. Any communication with the involved parties, such as the bus operator or emergency services, should be noted. Dispatch should also include any instructions or actions taken to resolve the obstruction.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": false,
+          "latency_ms": 9941.763
+        },
+        {
+          "item_id": "test_006",
+          "question": "What should an operator report when the fare machine is not working?",
+          "lessons_used": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "answer": "The operator should report the specific location of the non-functioning fare machine, the time it was noticed to be malfunctioning, and any visible error messages or signs of damage. They should also note if the machine is completely unresponsive or if it is dispensing incorrect tickets. Additionally, the operator should indicate if there are any safety hazards or if passengers are attempting to use the machine. This information helps dispatchers prioritize and address the issue promptly.",
+              "evaluation": {
+                "result": "REVISE",
+                "explanation": "The answer is incomplete when compared with the reference dataset.",
+                "feedback": "Revise the answer while preserving correct details already present. Include every required fact: vehicle and route, time and symptoms, temporary fare handling, maintenance notification. Currently missing: vehicle and route, temporary fare handling. Verified reference facts: Report the vehicle, route, time, error symptoms, temporary fare-handling action, and maintenance notification.",
+                "missing_facts": [
+                  "vehicle and route",
+                  "temporary fare handling"
+                ]
+              }
+            },
+            {
+              "attempt": 2,
+              "answer": "The operator should report the vehicle number, route number, time of the incident, and the specific error symptoms observed with the fare machine. They must also document the temporary fare-handling action taken, such as allowing passengers to pay with exact cash. Maintenance notification should be sent to the designated technician. All these details are required for proper incident documentation and resolution.",
+              "evaluation": {
+                "result": "PASS",
+                "explanation": "The answer contains all required facts from the reference dataset.",
+                "feedback": null,
+                "missing_facts": []
+              }
+            }
+          ],
+          "attempt_count": 2,
+          "final_answer": "The operator should report the vehicle number, route number, time of the incident, and the specific error symptoms observed with the fare machine. They must also document the temporary fare-handling action taken, such as allowing passengers to pay with exact cash. Maintenance notification should be sent to the designated technician. All these details are required for proper incident documentation and resolution.",
+          "final_evaluation": {
+            "result": "PASS",
+            "explanation": "The answer contains all required facts from the reference dataset.",
+            "feedback": null,
+            "missing_facts": []
+          },
+          "passed": true,
+          "stopped_after_two": true,
+          "latency_ms": 18995.743
+        }
+      ]
+    }
+  ],
+  "communication": "The Answering Agent produces an answer. The Evaluator Agent compares it with reference facts and returns PASS or REVISE with feedback. A second answer is allowed only after REVISE.",
+  "lesson_reuse": "Relevant saved lessons are loaded before answer generation and their use_count is incremented.",
+  "stopping_condition": "The system stops after PASS or after the second answer attempt.",
+  "validation_process": "The candidate lesson is kept only when validation failures improve or remain unchanged and previously correct answers remain correct.",
+  "limitation": "Keyword-based ground-truth checking is reproducible but may miss valid synonyms or nuanced correctness."
+}

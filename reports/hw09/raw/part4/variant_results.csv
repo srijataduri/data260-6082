@@ -1,0 +1,5 @@
+variant,correct_answers,incorrect_answers,average_attempts,average_latency_ms
+Baseline,4,2,1,5006.256
+Evaluator Repair,6,0,1.333,6492.279
+Lesson Memory,3,3,1,6165.402
+Validated Improvement,6,0,1.5,13843.488

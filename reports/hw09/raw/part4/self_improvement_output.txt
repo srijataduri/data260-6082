@@ -1,0 +1,27 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 9 PART 4: SELF-IMPROVING AGENTS
+============================================================================
+Controlled failures revised: 2
+Revision example final result: PASS
+Validation before: 1/3
+Validation after:  1/3
+Previously correct retained: True
+Lesson kept: True
+Lesson revised: False
+============================================================================
+Baseline                 correct=4/6 attempts=1.000 latency=5006.256 ms
+Evaluator Repair         correct=6/6 attempts=1.333 latency=6492.279 ms
+Lesson Memory            correct=3/6 attempts=1.000 latency=6165.402 ms
+Validated Improvement    correct=6/6 attempts=1.500 latency=13843.488 ms
+============================================================================
+Lesson reuse item: test_001
+Lesson loaded: ['lesson_001']
+Test dataset unchanged: True
+============================================================================
+PASS: CONTROLLED REVISION COMPLETED
+PASS: LESSON CREATED AND REUSED
+PASS: LESSON VALIDATED BEFORE KEEPING
+PASS: FOUR VARIANTS EVALUATED
+PASS: HELD-OUT TEST DATA UNCHANGED
+Saved: reports/hw09/raw/part4/self_improvement_result.json
+Saved: reports/hw09/raw/part4/variant_results.csv
