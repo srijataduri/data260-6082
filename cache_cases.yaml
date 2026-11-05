@@ -170,7 +170,7 @@ cases:
   # 10 similar-but-different miss cases
   - id: similar_01
     category: similar_different_miss
-    query: What is the planned Route 22 schedule for tomorrow?
+    query: What information should a dispatcher record for a planned Route 22 schedule change?
     expected_hit: false
     expected_seed_id: null
 
@@ -188,7 +188,7 @@ cases:
 
   - id: similar_04
     category: similar_different_miss
-    query: What should staff do when a station elevator stops working?
+    query: What should staff document when a station elevator stops working?
     expected_hit: false
     expected_seed_id: null
 
