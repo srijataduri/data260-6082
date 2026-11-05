@@ -207,6 +207,38 @@ class IncidentDatabaseWithCache:
         key = f"{INCIDENT_VIEW_KEY_PREFIX}{entity_id}"
         self.redis_client.delete(key)
 
+    def update_incident_description(
+        self,
+        entity_id: str,
+        description: str,
+    ) -> dict[str, Any]:
+        """Update an incident and increment its version."""
+
+        if self.get_incident(entity_id) is None:
+            raise KeyError(f"Incident not found: {entity_id}")
+
+        self.connection.execute(
+            """
+            UPDATE incidents
+            SET
+                description = ?,
+                data_version = data_version + 1
+            WHERE entity_id = ?
+            """,
+            (
+                description,
+                entity_id,
+            ),
+        )
+        self.connection.commit()
+
+        updated = self.get_incident(entity_id)
+
+        if updated is None:
+            raise RuntimeError("Updated incident was not found")
+
+        return updated
+
     def close(self) -> None:
         """Close SQLite and Redis connections."""
 

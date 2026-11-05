@@ -1,0 +1,38 @@
+{
+  "student": "Srija Taduri",
+  "sid4": 6082,
+  "entity_id": "incident-6082-001",
+  "relation_record_id": "s6082_rel:incident-6082-001",
+  "query": "What is the current status of the Route 22 Downtown incident?",
+  "before_update": {
+    "data_version": "1",
+    "description": "Road construction caused a major delay near downtown San Jose.",
+    "cached_answer": "Route 22 Downtown Service Delay: Road construction caused a major delay near downtown San Jose.",
+    "similarity": 1.0
+  },
+  "database_update": {
+    "data_version": "2",
+    "description": "Road construction has cleared and Route 22 service has returned to normal.",
+    "correct_answer": "Route 22 Downtown Service Delay: Road construction has cleared and Route 22 service has returned to normal."
+  },
+  "stale_hit": {
+    "occurred": true,
+    "returned_answer": "Route 22 Downtown Service Delay: Road construction caused a major delay near downtown San Jose.",
+    "cached_data_version": "1",
+    "current_data_version": "2",
+    "similarity": 1.0,
+    "stale_detected": true
+  },
+  "invalidation": {
+    "strategy": "Compare the cached data-version with the current database version and delete all semantic documents for the changed relation record.",
+    "documents_deleted": 1,
+    "cache_miss_after_delete": true
+  },
+  "refreshed_cache": {
+    "answer": "Route 22 Downtown Service Delay: Road construction has cleared and Route 22 service has returned to normal.",
+    "data_version": "2",
+    "similarity": 1.0,
+    "matches_current_record": true
+  },
+  "trade_off": "Version checking prevents stale answers, but it adds a database version lookup and invalidation work when records change."
+}

@@ -1,0 +1,10 @@
+{
+  "threshold": 0.8,
+  "case_id": "similar_01",
+  "cached_query": "What information should a dispatcher record for a Route 22 service delay?",
+  "incoming_query": "What information should a dispatcher record for a planned Route 22 schedule change?",
+  "similarity": 0.803504,
+  "cached_answer_returned": "Record the delay time, location, cause, expected duration, affected stops, and service adjustments.",
+  "correct_answer": "Record the effective date, revised schedule, affected trips, stops, and passenger notification plan.",
+  "explanation": "The two questions share transit terms and a very similar sentence structure, so the embedding places them close together even though the requested facts are different."
+}

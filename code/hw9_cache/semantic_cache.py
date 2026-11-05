@@ -271,6 +271,40 @@ class SemanticResponseCache:
 
         return int(self.redis_client.delete(*keys))
 
+    def invalidate_record(
+        self,
+        record_id: str,
+    ) -> int:
+        """Delete cached answers for one record."""
+
+        keys_to_delete: list[bytes] = []
+
+        for key in self.redis_client.scan_iter(match=(f"{SEMANTIC_DOCUMENT_PREFIX}*")):
+            cached_record_id = self.redis_client.hget(
+                key,
+                "record_id",
+            )
+
+            if cached_record_id is None:
+                continue
+
+            decoded_record_id = self._decode(cached_record_id)
+
+            if decoded_record_id == record_id:
+                keys_to_delete.append(key)
+
+        if not keys_to_delete:
+            return 0
+
+        deleted = self.redis_client.delete(*keys_to_delete)
+
+        print(
+            f"[CACHE] Invalidated record_id={record_id} documents={deleted}",
+            flush=True,
+        )
+
+        return int(deleted)
+
     def close(self) -> None:
         """Close the Redis connection."""
 
