@@ -1,0 +1,15 @@
+PASS: Required files — all HW9 implementation and evidence files exist
+PASS: Python compilation — all HW9 Python files compiled
+PASS: Personal configuration — SID4, prefix, port, domain, and models verified
+PASS: Part 1 Redis counter — 25 accesses and synchronization at 10 and 20 verified
+PASS: Part 2 semantic cache — hit, miss, paraphrase, similarity, and latency verified
+PASS: Part 3 cache cases — 40 cases with four balanced categories verified
+PASS: Part 3 threshold sweep — five thresholds, costs, selection, and false hit verified
+PASS: Part 3 invalidation — stale hit, version invalidation, and refresh verified
+PASS: Part 4 datasets — reference and input-only datasets verified
+PASS: Part 4 agent system — revision, lesson reuse, attempt limit, and variants verified
+PASS: Evidence and documentation — screenshots and documentation verified
+PASS: Secret scan — no common secrets found in HW9 files
+========================================================================
+FINAL: 12/12 checks passed
+Verification file: /Users/srijataduri/Documents/data260-6082/reports/hw09/verification.json

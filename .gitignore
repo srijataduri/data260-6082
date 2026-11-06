@@ -8,3 +8,8 @@ __pycache__/
 reports/hw07/raw/part4/202609-lyftbikes-tripdata.zip
 reports/hw07/raw/part4/source/
 reports/hw07/tmp/
+
+# HW9 runtime data
+data/hw09/*.db
+data/hw09/*.db-shm
+data/hw09/*.db-wal

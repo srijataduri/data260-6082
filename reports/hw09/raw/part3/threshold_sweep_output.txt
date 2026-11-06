@@ -1,0 +1,26 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 9 PART 3: THRESHOLD SWEEP
+==============================================================================
+Committed cases: 40
+Seed documents: 10
+Observed Part 2 cache latency: 19.929 ms
+Observed Part 2 pipeline latency: 19732.048 ms
+Cost model: miss=1 unit, false hit=10 units
+==============================================================================
+0.75 | hit= 50.00% | false_hit=  5.00% | latency= 9875.988 ms | cost= 30.0
+0.80 | hit= 47.50% | false_hit=  5.00% | latency=10368.791 ms | cost= 31.0
+0.85 | hit= 35.00% | false_hit=  0.00% | latency=12832.806 ms | cost= 26.0
+0.90 | hit= 25.00% | false_hit=  0.00% | latency=14804.018 ms | cost= 30.0
+0.95 | hit= 25.00% | false_hit=  0.00% | latency=14804.018 ms | cost= 30.0
+==============================================================================
+Selected threshold: 0.85
+Lowest total cost: 26.0
+False-hit example: similar_01
+False-hit similarity: 0.803504
+==============================================================================
+PASS: FIVE THRESHOLDS EVALUATED
+PASS: COST MODEL COMPLETED
+PASS: FALSE HIT CAPTURED IN FULL
+Saved: reports/hw09/raw/part3/threshold_sweep_result.json
+Saved: reports/hw09/raw/part3/threshold_table.csv
+Saved: reports/hw09/raw/part3/false_hit_full.json

@@ -1,0 +1,26 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 9 PART 3: THRESHOLD ECONOMICS
+============================================================================
+Threshold | Hit rate | False-hit rate | Mean latency | Total cost
+----------------------------------------------------------------------------
+  0.75    |   50.00% |          5.00% |  9875.988 ms |       30.0
+  0.80    |   47.50% |          5.00% | 10368.791 ms |       31.0
+  0.85    |   35.00% |          0.00% | 12832.806 ms |       26.0
+  0.90    |   25.00% |          0.00% | 14804.018 ms |       30.0
+  0.95    |   25.00% |          0.00% | 14804.018 ms |       30.0
+----------------------------------------------------------------------------
+Selected threshold:  0.85
+Cost model: miss=1 unit; false hit=10 units
+============================================================================
+FALSE HIT IN FULL
+Threshold:   0.8
+Similarity:  0.803504
+Cached query:   What information should a dispatcher record for a Route 22 service delay?
+Incoming query: What information should a dispatcher record for a planned Route 22 schedule change?
+Returned answer: Record the delay time, location, cause, expected duration, affected stops, and service adjustments.
+Correct answer:  Record the effective date, revised schedule, affected trips, stops, and passenger notification plan.
+Cause: Shared transit terms and sentence structure confused the embedding.
+============================================================================
+PASS: FIVE THRESHOLDS EVALUATED
+PASS: COST MODEL AND THRESHOLD SELECTED
+PASS: FALSE HIT SHOWN IN FULL

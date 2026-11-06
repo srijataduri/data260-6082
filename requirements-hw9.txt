@@ -1,0 +1,5 @@
+-r requirements-hw8.txt
+redis==7.4.1
+numpy==2.5.3
+sentence-transformers==5.7.0
+PyYAML==6.0.3

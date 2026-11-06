@@ -1,0 +1,27 @@
+name: data260-hw9
+
+services:
+  redis:
+    image: redis/redis-stack-server:latest
+    container_name: s6082-redis
+    ports:
+      - "6379:6379"
+    environment:
+      REDIS_ARGS: >-
+        --appendonly yes
+        --save 60 1
+    volumes:
+      - s6082_hw9_redis_data:/data
+    healthcheck:
+      test:
+        - CMD
+        - redis-cli
+        - ping
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  s6082_hw9_redis_data:
+    name: s6082_hw9_redis_data

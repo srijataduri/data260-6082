@@ -1,0 +1,80 @@
+{
+  "student": "Srija Taduri",
+  "student_id": "019166082",
+  "sid4": 6082,
+  "assignment": "Homework 9",
+  "commit_hash": "60bc2901effd1ff46e5a75dc32f765b07088a11f",
+  "configuration": {
+    "domain": "Municipal Transit Incidents",
+    "primary_entity": "Incident",
+    "redis_prefix": "s6082",
+    "port": 9682,
+    "ollama_model": "qwen3:8b",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "all_passed": true,
+  "passed_checks": 12,
+  "total_checks": 12,
+  "checks": [
+    {
+      "name": "Required files",
+      "passed": true,
+      "detail": "all HW9 implementation and evidence files exist"
+    },
+    {
+      "name": "Python compilation",
+      "passed": true,
+      "detail": "all HW9 Python files compiled"
+    },
+    {
+      "name": "Personal configuration",
+      "passed": true,
+      "detail": "SID4, prefix, port, domain, and models verified"
+    },
+    {
+      "name": "Part 1 Redis counter",
+      "passed": true,
+      "detail": "25 accesses and synchronization at 10 and 20 verified"
+    },
+    {
+      "name": "Part 2 semantic cache",
+      "passed": true,
+      "detail": "hit, miss, paraphrase, similarity, and latency verified"
+    },
+    {
+      "name": "Part 3 cache cases",
+      "passed": true,
+      "detail": "40 cases with four balanced categories verified"
+    },
+    {
+      "name": "Part 3 threshold sweep",
+      "passed": true,
+      "detail": "five thresholds, costs, selection, and false hit verified"
+    },
+    {
+      "name": "Part 3 invalidation",
+      "passed": true,
+      "detail": "stale hit, version invalidation, and refresh verified"
+    },
+    {
+      "name": "Part 4 datasets",
+      "passed": true,
+      "detail": "reference and input-only datasets verified"
+    },
+    {
+      "name": "Part 4 agent system",
+      "passed": true,
+      "detail": "revision, lesson reuse, attempt limit, and variants verified"
+    },
+    {
+      "name": "Evidence and documentation",
+      "passed": true,
+      "detail": "screenshots and documentation verified"
+    },
+    {
+      "name": "Secret scan",
+      "passed": true,
+      "detail": "no common secrets found in HW9 files"
+    }
+  ]
+}

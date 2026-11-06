@@ -1,0 +1,23 @@
+Student: Srija Taduri | SID4: 6082
+HW9 PART 4: LESSONS AND FOUR VARIANTS
+====================================================================
+LESSON VALIDATION
+Before/after: 1/3 -> 1/3
+Previously correct retained: True
+Lesson kept: True | Test data unchanged: True
+--------------------------------------------------------------------
+LESSON REUSE
+Variant: Validated Improvement
+Lesson: lesson_001 | Later item: test_001
+Lesson loaded: True | Final result: PASS
+--------------------------------------------------------------------
+Variant                 Correct Wrong Attempts  Latency
+Baseline                      4     2    1.000   5006.256 ms
+Evaluator Repair              6     0    1.333   6492.279 ms
+Lesson Memory                 3     3    1.000   6165.402 ms
+Validated Improvement         6     0    1.500  13843.488 ms
+====================================================================
+PASS: LESSON SAVED, LOADED, AND REUSED
+PASS: REUSED LESSON FINISHED WITH PASS
+PASS: FOUR VARIANTS TESTED ON HELD-OUT DATA
+LIMITATION: LESSON MEMORY DID NOT IMPROVE EVERY TEST CASE

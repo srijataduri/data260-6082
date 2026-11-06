@@ -1,0 +1,463 @@
+{
+  "student": "Srija Taduri",
+  "sid4": 6082,
+  "domain": "Municipal Transit Incidents",
+  "records": [
+    {
+      "id": "train_001",
+      "question": "What should dispatch do first when a transit vehicle breaks down with passengers?",
+      "canonical_answer": "Confirm passenger safety, obtain the exact vehicle location, check for injuries or accessibility needs, and arrange assistance or a replacement vehicle.",
+      "required_facts": [
+        {
+          "fact": "passenger safety",
+          "keywords": [
+            "passenger safety",
+            "passengers are safe",
+            "ensure safety"
+          ]
+        },
+        {
+          "fact": "exact location",
+          "keywords": [
+            "exact location",
+            "vehicle location",
+            "location"
+          ]
+        },
+        {
+          "fact": "injuries or accessibility needs",
+          "keywords": [
+            "injuries",
+            "medical",
+            "accessibility"
+          ]
+        },
+        {
+          "fact": "replacement or assistance",
+          "keywords": [
+            "replacement vehicle",
+            "assistance",
+            "roadside support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "train_002",
+      "question": "What information should staff record after a passenger injury on a bus?",
+      "canonical_answer": "Record the time, location, injury details, vehicle and operator, witnesses, and the emergency response provided.",
+      "required_facts": [
+        {
+          "fact": "time and location",
+          "keywords": [
+            "time",
+            "location"
+          ]
+        },
+        {
+          "fact": "injury details",
+          "keywords": [
+            "injury",
+            "medical condition"
+          ]
+        },
+        {
+          "fact": "vehicle or operator",
+          "keywords": [
+            "vehicle",
+            "operator",
+            "bus number"
+          ]
+        },
+        {
+          "fact": "witnesses and response",
+          "keywords": [
+            "witness",
+            "emergency response",
+            "paramedic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "train_003",
+      "question": "What should be documented when a bus wheelchair lift malfunctions?",
+      "canonical_answer": "Document the vehicle, location, failure details, affected passenger, assistance provided, and maintenance notification.",
+      "required_facts": [
+        {
+          "fact": "vehicle and location",
+          "keywords": [
+            "vehicle",
+            "bus",
+            "location"
+          ]
+        },
+        {
+          "fact": "failure details",
+          "keywords": [
+            "failure",
+            "malfunction",
+            "lift"
+          ]
+        },
+        {
+          "fact": "affected passenger",
+          "keywords": [
+            "passenger",
+            "rider"
+          ]
+        },
+        {
+          "fact": "assistance and maintenance",
+          "keywords": [
+            "assistance",
+            "maintenance",
+            "repair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val_001",
+      "question": "What details should be recorded for a Route 22 service delay?",
+      "canonical_answer": "Record the delay time, exact location, cause, expected duration, affected stops, and passenger notifications.",
+      "required_facts": [
+        {
+          "fact": "time and location",
+          "keywords": [
+            "time",
+            "location"
+          ]
+        },
+        {
+          "fact": "cause and duration",
+          "keywords": [
+            "cause",
+            "duration",
+            "how long"
+          ]
+        },
+        {
+          "fact": "affected stops",
+          "keywords": [
+            "affected stops",
+            "stops"
+          ]
+        },
+        {
+          "fact": "passenger notification",
+          "keywords": [
+            "passenger notification",
+            "notify passengers",
+            "rider alerts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val_002",
+      "question": "What should staff document when a child is reported missing at a station?",
+      "canonical_answer": "Document the child's description, last known location, reporting person, time, staff actions, and police or security notifications.",
+      "required_facts": [
+        {
+          "fact": "child description",
+          "keywords": [
+            "description",
+            "appearance"
+          ]
+        },
+        {
+          "fact": "last known location",
+          "keywords": [
+            "last known location",
+            "last seen",
+            "location"
+          ]
+        },
+        {
+          "fact": "reporter and time",
+          "keywords": [
+            "reporting person",
+            "reporter",
+            "time"
+          ]
+        },
+        {
+          "fact": "security notification",
+          "keywords": [
+            "security",
+            "police",
+            "authorities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "val_003",
+      "question": "What should dispatch record when severe weather suspends a transit route?",
+      "canonical_answer": "Record the affected route, weather condition, suspension time, impacted stops, rider notifications, and service restoration status.",
+      "required_facts": [
+        {
+          "fact": "route and weather",
+          "keywords": [
+            "route",
+            "weather"
+          ]
+        },
+        {
+          "fact": "suspension time",
+          "keywords": [
+            "suspension time",
+            "time"
+          ]
+        },
+        {
+          "fact": "affected stops",
+          "keywords": [
+            "affected stops",
+            "impacted stops",
+            "stops"
+          ]
+        },
+        {
+          "fact": "notification and restoration",
+          "keywords": [
+            "notify",
+            "rider alerts",
+            "restoration",
+            "resume"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test_001",
+      "question": "A bus stalls during service. What should the dispatcher confirm and arrange?",
+      "canonical_answer": "Confirm passenger safety, the bus's exact location, injuries or accessibility needs, then arrange assistance or a replacement bus.",
+      "required_facts": [
+        {
+          "fact": "passenger safety",
+          "keywords": [
+            "passenger safety",
+            "passengers are safe",
+            "ensure safety"
+          ]
+        },
+        {
+          "fact": "exact location",
+          "keywords": [
+            "exact location",
+            "bus location",
+            "location"
+          ]
+        },
+        {
+          "fact": "injuries or accessibility",
+          "keywords": [
+            "injuries",
+            "medical",
+            "accessibility"
+          ]
+        },
+        {
+          "fact": "assistance or replacement",
+          "keywords": [
+            "assistance",
+            "replacement bus",
+            "replacement vehicle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test_002",
+      "question": "Which facts belong in a report about a passenger who was hurt on a transit vehicle?",
+      "canonical_answer": "Include the time, location, injury details, vehicle and operator, witnesses, and emergency response.",
+      "required_facts": [
+        {
+          "fact": "time and location",
+          "keywords": [
+            "time",
+            "location"
+          ]
+        },
+        {
+          "fact": "injury details",
+          "keywords": [
+            "injury",
+            "medical"
+          ]
+        },
+        {
+          "fact": "vehicle or operator",
+          "keywords": [
+            "vehicle",
+            "operator"
+          ]
+        },
+        {
+          "fact": "witness and response",
+          "keywords": [
+            "witness",
+            "emergency response",
+            "paramedic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test_003",
+      "question": "What must staff capture in a report about an accessibility lift failure?",
+      "canonical_answer": "Capture the vehicle, location, malfunction details, affected rider, assistance, and maintenance notification.",
+      "required_facts": [
+        {
+          "fact": "vehicle and location",
+          "keywords": [
+            "vehicle",
+            "bus",
+            "location"
+          ]
+        },
+        {
+          "fact": "malfunction details",
+          "keywords": [
+            "malfunction",
+            "failure",
+            "lift"
+          ]
+        },
+        {
+          "fact": "affected rider",
+          "keywords": [
+            "rider",
+            "passenger"
+          ]
+        },
+        {
+          "fact": "assistance and maintenance",
+          "keywords": [
+            "assistance",
+            "maintenance",
+            "repair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test_004",
+      "question": "What information belongs in a report when bad weather stops route service?",
+      "canonical_answer": "Include the route, weather condition, suspension time, affected stops, rider notifications, and restoration status.",
+      "required_facts": [
+        {
+          "fact": "route and weather",
+          "keywords": [
+            "route",
+            "weather"
+          ]
+        },
+        {
+          "fact": "time and affected stops",
+          "keywords": [
+            "time",
+            "affected stops",
+            "stops"
+          ]
+        },
+        {
+          "fact": "rider notification",
+          "keywords": [
+            "notify",
+            "rider alerts",
+            "passenger alerts"
+          ]
+        },
+        {
+          "fact": "restoration status",
+          "keywords": [
+            "restoration",
+            "resume",
+            "service status"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test_005",
+      "question": "What should dispatch document when an obstruction forces a bus detour?",
+      "canonical_answer": "Document the obstruction location, affected route, detour path, start time, delays, and rider notifications.",
+      "required_facts": [
+        {
+          "fact": "obstruction location",
+          "keywords": [
+            "obstruction location",
+            "location"
+          ]
+        },
+        {
+          "fact": "route and detour",
+          "keywords": [
+            "route",
+            "detour path",
+            "detour"
+          ]
+        },
+        {
+          "fact": "time and delay",
+          "keywords": [
+            "start time",
+            "time",
+            "delay"
+          ]
+        },
+        {
+          "fact": "rider notification",
+          "keywords": [
+            "notify",
+            "rider alerts",
+            "passenger notification"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "test_006",
+      "question": "What should an operator report when the fare machine is not working?",
+      "canonical_answer": "Report the vehicle, route, time, error symptoms, temporary fare-handling action, and maintenance notification.",
+      "required_facts": [
+        {
+          "fact": "vehicle and route",
+          "keywords": [
+            "vehicle",
+            "bus",
+            "route"
+          ]
+        },
+        {
+          "fact": "time and symptoms",
+          "keywords": [
+            "time",
+            "error",
+            "symptoms",
+            "malfunction"
+          ]
+        },
+        {
+          "fact": "temporary fare handling",
+          "keywords": [
+            "fare handling",
+            "temporary",
+            "allow passengers"
+          ]
+        },
+        {
+          "fact": "maintenance notification",
+          "keywords": [
+            "maintenance",
+            "repair",
+            "technician"
+          ]
+        }
+      ]
+    }
+  ]
+}

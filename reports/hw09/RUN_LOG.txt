@@ -1,0 +1,119 @@
+DATA 260 HOMEWORK 9 RUN LOG
+===========================
+
+Student: Srija Taduri
+Student ID: 019166082
+SID4: 6082
+Domain: Municipal Transit Incidents
+Redis prefix: s6082
+Local model: qwen3:8b
+Embedding model: all-MiniLM-L6-v2
+
+PART 1: REDIS VIEW COUNTER
+==========================
+
+The incident was accessed 25 times using Redis INCR. The counter
+synchronized with SQLite at counts 10 and 20.
+
+Final results:
+- Redis count: 25
+- SQLite count: 20
+- Synchronization points: 10 and 20
+- Redis prefix check: passed
+
+Redis records every access immediately. SQLite is updated only every
+ten accesses, so Redis ended at 25 while SQLite ended at 20.
+
+PART 2: SEMANTIC RESPONSE CACHE
+===============================
+
+The semantic cache was placed before the HW8 Planner, Writer, and
+Reviewer pipeline. Cache hits returned saved answers from Redis.
+Cache misses ran the agent pipeline and stored the approved answer.
+
+Final results:
+- Similarity threshold: 0.85
+- Queries: 10
+- Cache hits: 6
+- Cache misses: 4
+- Paraphrase hits: 2
+- Hit rate: 60.00%
+- Average cache-hit latency: 19.929 ms
+- Average pipeline latency: 19732.048 ms
+- Cached documents: 4
+
+Cache hits were faster because they required only local embedding and
+Redis lookup. Cache misses also required the Kafka agents and Ollama.
+
+PART 3: THRESHOLD AND INVALIDATION
+==================================
+
+The committed cache_cases.yaml contains 40 cases: 10 exact duplicates,
+10 paraphrases, 10 similar questions with different answers, and 10
+unrelated questions.
+
+Threshold results:
+- 0.75: hit 50.00%, false hit 5.00%, cost 30
+- 0.80: hit 47.50%, false hit 5.00%, cost 31
+- 0.85: hit 35.00%, false hit 0.00%, cost 26
+- 0.90: hit 25.00%, false hit 0.00%, cost 30
+- 0.95: hit 25.00%, false hit 0.00%, cost 30
+
+The cost model assigned one unit to a miss and ten units to a false
+hit. Threshold 0.85 was selected because it had the lowest total cost
+and no false hits in the labeled evaluation.
+
+A false hit occurred at threshold 0.80 between a Route 22 delay
+question and a planned schedule-change question. Similar wording
+produced similarity 0.803504 even though the answers were different.
+
+For stale-cache testing, the incident changed from data version 1 to
+version 2. The stale answer was demonstrated, the mismatch was found,
+one cache document was invalidated, and the current answer was cached.
+
+Version checking improves correctness but adds version-lookup and
+cache-management overhead.
+
+PART 4: SELF-IMPROVING AGENTS
+=============================
+
+The Answering Agent used local qwen3:8b and relevant saved lessons.
+The Evaluator Agent checked answers against the reference dataset and
+returned PASS or REVISE with feedback.
+
+A controlled incomplete answer received REVISE. The Answering Agent
+used the feedback, produced a second answer, and received PASS. The
+system stopped after no more than two attempts.
+
+A lesson was saved and later reused. Validation remained 1/3 before
+and after the lesson, previously correct cases remained correct, and
+the held-out test dataset remained unchanged.
+
+Variant results:
+- Baseline: 4 correct, 2 incorrect, 1.000 average attempts
+- Evaluator Repair: 6 correct, 0 incorrect, 1.333 average attempts
+- Lesson Memory: 3 correct, 3 incorrect, 1.000 average attempts
+- Validated Improvement: 6 correct, 0 incorrect, 1.500 average attempts
+
+The limitation is that lesson memory did not improve every test case.
+Evaluator Repair and Validated Improvement achieved the best accuracy
+but required additional attempts and latency.
+
+TECHNICAL DIFFICULTIES
+======================
+
+Docker initially failed because the Mac had insufficient disk space.
+Unused installer files were removed, Docker was restarted, and Kafka
+and Redis connections were restored.
+
+The first evaluator used strict phrase matching. The matching logic
+was corrected to recognize equivalent wording while still checking
+the required reference facts.
+
+FINAL STATUS
+============
+
+- Part 1: passed
+- Part 2: passed
+- Part 3: passed
+- Part 4: passed

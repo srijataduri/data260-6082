@@ -1,0 +1,22 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 9 PART 3: STALE ANSWER AND INVALIDATION
+========================================================================
+Relation record:         s6082_rel:incident-6082-001
+Cached data version:     1
+Current data version:    2
+Stale hit occurred:      True
+Stale similarity:        1.0000
+Version mismatch found:  True
+Documents invalidated:   1
+Miss after invalidation: True
+Fresh answer cached:     True
+------------------------------------------------------------------------
+OLD CACHED ANSWER
+Route 22 Downtown Service Delay: Road construction caused a major delay near downtown San Jose.
+------------------------------------------------------------------------
+CURRENT CORRECT ANSWER
+Route 22 Downtown Service Delay: Road construction has cleared and Route 22 service has returned to normal.
+========================================================================
+PASS: STALE HIT DEMONSTRATED
+PASS: VERSION-BASED INVALIDATION
+PASS: CURRENT ANSWER RECACHED
