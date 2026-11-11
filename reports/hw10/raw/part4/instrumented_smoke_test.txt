@@ -1,0 +1,20 @@
+Removed prior smoke-test cache entry: 1
+[HW10] CACHE MISS - sent to instrumented pipeline partition=0 offset=1 trace_id=b7155380-4ba3-4d92-9db9-bcd2e2c6df6a
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 10 INSTRUMENTED PIPELINE CHECK
+========================================================================
+Miss trace ID: b7155380-4ba3-4d92-9db9-bcd2e2c6df6a
+Miss result:   miss
+Miss stages:   ['cache_lookup', 'inbox', 'planner', 'tasks', 'writer', 'drafts', 'reviewer', 'final']
+Miss latency:  21932.055 ms
+------------------------------------------------------------------------
+Hit trace ID:  e09c6ae3-b38f-474f-91a9-cdda0f017969
+Hit result:    hit
+Hit stages:    ['cache_lookup']
+Hit latency:   10.501 ms
+========================================================================
+PASS: CACHE MISS COMPLETED PLANNER-WRITER-REVIEWER
+PASS: CACHE HIT SKIPPED THE AGENT PIPELINE
+PASS: CORRELATION ID REUSED AS TRACE ID
+PASS: PLAN, DRAFT, AND FINAL ANSWER CAPTURED
+Saved: reports/hw10/raw/part4/instrumented_smoke_result.json

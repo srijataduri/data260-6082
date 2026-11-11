@@ -1,0 +1,26 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 10 PART 4: STAGE LATENCY EXPERIMENT
+============================================================================
+Confirmed cache misses: 50/50
+Cache hits in experiment: 0
+Miss end-to-end p50: 61058.505 ms
+Miss end-to-end p95: 88132.189 ms
+Separate cache-hit latency: 10.501 ms
+----------------------------------------------------------------------------
+Stage                     p50 ms      p95 ms       % E2E
+----------------------------------------------------------------------------
+cache_lookup             405.932     621.929      0.760%
+planner                 7266.498   13585.625     13.523%
+writer                  8340.627   12373.331     14.235%
+reviewer                8221.056   13944.996     14.129%
+queue_wait_total          44.005      75.301      0.090%
+evaluation             34783.463   50430.105     57.264%
+----------------------------------------------------------------------------
+Dominant contributor: evaluation (57.264%)
+Optimize first: Reduce judge calls by combining rubric checks, use a smaller validated judge, or evaluate asynchronously outside the user-facing request path.
+============================================================================
+PASS: 50 REQUESTS COMPLETED
+PASS: ALL 50 REQUESTS CONFIRMED MISSES
+PASS: P50 AND P95 CALCULATED
+PASS: STAGE PERCENTAGES CALCULATED
+PASS: CACHE-HIT LATENCY KEPT SEPARATE

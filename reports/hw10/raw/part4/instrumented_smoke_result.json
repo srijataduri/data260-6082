@@ -1,0 +1,159 @@
+{
+  "student": "Srija Taduri",
+  "sid4": 6082,
+  "question": "A depot radio console reports duplicate operator IDs after a firmware restart. What should the transit controller verify and record?",
+  "cache_miss": {
+    "trace_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a",
+    "correlation_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a",
+    "question": "A depot radio console reports duplicate operator IDs after a firmware restart. What should the transit controller verify and record?",
+    "plan": "1. Verify the operator ID assignments in the system database for any duplicate entries.  \n2. Record the specific operator IDs that are duplicated and the times they were assigned.  \n3. Check the firmware version and any recent updates that may have caused the duplication issue.",
+    "draft": "The transit controller should verify the operator ID assignments in the system database for duplicates, record the specific IDs and times they were assigned, and check the firmware version and recent updates that may have caused the duplication.",
+    "answer": "The transit controller should verify the operator ID assignments in the system database for duplicates, record the specific IDs and times they were assigned, and check the firmware version and recent updates that may have caused the duplication.",
+    "review": "Checked for clarity, safety, relevance, and unsupported claims.",
+    "cache_hit": false,
+    "cache_result": "miss",
+    "similarity": 0.143179,
+    "threshold": 0.85,
+    "latency_ms": 21932.055,
+    "source": "kafka_agent_pipeline",
+    "matched_query": null,
+    "cache_key": "s6082:semantic:document:84d817f3dd983276374c",
+    "data_version": "1",
+    "record_id": "incident-6082-001"
+  },
+  "cache_hit": {
+    "trace_id": "e09c6ae3-b38f-474f-91a9-cdda0f017969",
+    "correlation_id": "e09c6ae3-b38f-474f-91a9-cdda0f017969",
+    "question": "A depot radio console reports duplicate operator IDs after a firmware restart. What should the transit controller verify and record?",
+    "answer": "The transit controller should verify the operator ID assignments in the system database for duplicates, record the specific IDs and times they were assigned, and check the firmware version and recent updates that may have caused the duplication.",
+    "cache_hit": true,
+    "cache_result": "hit",
+    "similarity": 1.0,
+    "threshold": 0.85,
+    "latency_ms": 10.501,
+    "source": "redis_semantic_cache",
+    "matched_query": "A depot radio console reports duplicate operator IDs after a firmware restart. What should the transit controller verify and record?",
+    "cache_key": "s6082:semantic:document:84d817f3dd983276374c",
+    "data_version": "1",
+    "record_id": "incident-6082-001"
+  },
+  "miss_trace": [
+    {
+      "duration_ms": 8.903,
+      "end_time": "2026-11-11T07:04:36.357370+00:00",
+      "error": null,
+      "metadata": {
+        "cache_result": "miss",
+        "similarity": 0.143179,
+        "threshold": 0.85
+      },
+      "stage": "cache_lookup",
+      "start_time": "2026-11-11T07:04:36.348455+00:00",
+      "status": "ok",
+      "trace_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a"
+    },
+    {
+      "duration_ms": 13.583,
+      "end_time": "2026-11-11T07:04:39.406737+00:00",
+      "error": null,
+      "metadata": {
+        "topic_stage": "inbox"
+      },
+      "stage": "inbox",
+      "start_time": "2026-11-11T07:04:39.393154+00:00",
+      "status": "ok",
+      "trace_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a"
+    },
+    {
+      "duration_ms": 11231.395,
+      "end_time": "2026-11-11T07:04:50.639258+00:00",
+      "error": null,
+      "metadata": {
+        "agent": "planner",
+        "model": "qwen3:8b"
+      },
+      "stage": "planner",
+      "start_time": "2026-11-11T07:04:39.407952+00:00",
+      "status": "ok",
+      "trace_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a"
+    },
+    {
+      "duration_ms": 18.682,
+      "end_time": "2026-11-11T07:04:50.661253+00:00",
+      "error": null,
+      "metadata": {
+        "topic_stage": "tasks"
+      },
+      "stage": "tasks",
+      "start_time": "2026-11-11T07:04:50.642571+00:00",
+      "status": "ok",
+      "trace_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a"
+    },
+    {
+      "duration_ms": 3683.281,
+      "end_time": "2026-11-11T07:04:54.345316+00:00",
+      "error": null,
+      "metadata": {
+        "agent": "writer",
+        "model": "qwen3:8b"
+      },
+      "stage": "writer",
+      "start_time": "2026-11-11T07:04:50.662057+00:00",
+      "status": "ok",
+      "trace_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a"
+    },
+    {
+      "duration_ms": 10.918,
+      "end_time": "2026-11-11T07:04:54.356878+00:00",
+      "error": null,
+      "metadata": {
+        "topic_stage": "drafts"
+      },
+      "stage": "drafts",
+      "start_time": "2026-11-11T07:04:54.345960+00:00",
+      "status": "ok",
+      "trace_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a"
+    },
+    {
+      "duration_ms": 3521.078,
+      "end_time": "2026-11-11T07:04:57.879032+00:00",
+      "error": null,
+      "metadata": {
+        "agent": "reviewer",
+        "model": "qwen3:8b"
+      },
+      "stage": "reviewer",
+      "start_time": "2026-11-11T07:04:54.357970+00:00",
+      "status": "ok",
+      "trace_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a"
+    },
+    {
+      "duration_ms": 12.744,
+      "end_time": "2026-11-11T07:04:57.892780+00:00",
+      "error": null,
+      "metadata": {
+        "topic": "s6082_final"
+      },
+      "stage": "final",
+      "start_time": "2026-11-11T07:04:57.880036+00:00",
+      "status": "ok",
+      "trace_id": "b7155380-4ba3-4d92-9db9-bcd2e2c6df6a"
+    }
+  ],
+  "hit_trace": [
+    {
+      "duration_ms": 10.188,
+      "end_time": "2026-11-11T07:04:58.291063+00:00",
+      "error": null,
+      "metadata": {
+        "cache_result": "hit",
+        "similarity": 1.0,
+        "threshold": 0.85
+      },
+      "stage": "cache_lookup",
+      "start_time": "2026-11-11T07:04:58.280866+00:00",
+      "status": "ok",
+      "trace_id": "e09c6ae3-b38f-474f-91a9-cdda0f017969"
+    }
+  ]
+}
