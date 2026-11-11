@@ -1,0 +1,29 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 10 PART 3: LOCAL JUDGE VALIDATION
+========================================================================
+Frozen human-label commit: e9fd85d
+Evaluation cases:          20
+Judge runs:               3
+Judge:                    ollama/qwen3:8b
+Framework:                DeepEval GEval
+------------------------------------------------------------------------
+HUMAN-JUDGE AGREEMENT
+Spearman correlation:     0.089856
+Mean absolute difference: 1.55
+------------------------------------------------------------------------
+JUDGE REPEATABILITY
+Repeated comparisons:     40
+Changed comparisons:      0
+Change rate:              0.000%
+Cases with score change:  0/20
+Maximum score change:     0
+------------------------------------------------------------------------
+TRUST ASSESSMENT
+Trusted for gating:       False
+Conclusion: The judge was completely repeatable, but its agreement with the human labels was weak. It should not independently gate deployment; human review is required.
+========================================================================
+PASS: FROZEN HUMAN LABELS VERIFIED
+PASS: 20 CASES JUDGED THREE TIMES
+PASS: SPEARMAN AND MAD CALCULATED
+PASS: REPEATABILITY MEASURED
+PASS: EVIDENCE-BASED TRUST DECISION RECORDED
