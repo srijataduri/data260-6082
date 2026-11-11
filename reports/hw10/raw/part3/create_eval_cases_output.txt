@@ -1,0 +1,30 @@
+[01/20] Created writer_01
+[02/20] Created writer_02
+[03/20] Created writer_03
+[04/20] Created writer_04
+[05/20] Created writer_05
+[06/20] Created writer_06
+[07/20] Created writer_07
+[08/20] Created writer_08
+[09/20] Created writer_09
+[10/20] Created writer_10
+[11/20] Created writer_11
+[12/20] Created writer_12
+[13/20] Created writer_13
+[14/20] Created writer_14
+[15/20] Created writer_15
+[16/20] Created writer_16
+[17/20] Created writer_17
+[18/20] Created writer_18
+[19/20] Created writer_19
+[20/20] Created writer_20
+
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 10 PART 3: WRITER EVALUATION CASES
+====================================================================
+Cases created: 20
+Human labels:  not created yet
+Judge scores:   not run
+====================================================================
+PASS: 20 WRITER DRAFTS CREATED
+Saved: data/hw10/eval_cases.json
