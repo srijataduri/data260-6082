@@ -1,0 +1,17 @@
+PASS: Required files — 30 required implementation and evidence files exist
+PASS: Python compilation — all HW10 Python files compiled
+PASS: Personal configuration — SID4, prefix, port, domain, model, topics, and experiment sizes verified
+PASS: Part 1 dashboard — Summary, Evaluation, Trace Lookup, metrics, and caching verified
+PASS: Part 2 pipeline evaluation — Planner, Writer, Reviewer, final-vs-draft, reasons, and evaluation span verified
+PASS: Part 3 frozen human data — 20 cases and 20 human labels match frozen commit e9fd85d
+PASS: Part 3 judge validation — 20 cases, three judge runs, Spearman, MAD, repeatability, and trust decision verified
+PASS: Part 4 trace examples — cache hit, successful cache miss, and controlled failed trace verified
+PASS: Part 4 latency experiment — 50 confirmed misses, p50, p95, stage percentages, and dominant contributor verified
+PASS: Trace and metric data — 463 trace spans and 53 request metrics parsed
+PASS: Evidence and documentation — eight dashboard screenshots and three documentation files verified
+PASS: Secret scan — no common secret formats found in HW10 text files
+========================================================================
+FINAL: 12/12 checks passed
+Verified commit: b356481
+Verification file: /Users/srijataduri/Documents/data260-6082/reports/hw10/verification.json
+Summary file: /Users/srijataduri/Documents/data260-6082/reports/hw10/raw/final_verification_summary.txt

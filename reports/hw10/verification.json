@@ -1,0 +1,74 @@
+{
+  "student": "Srija Taduri",
+  "student_id": "019166082",
+  "sid4": 6082,
+  "domain": "Municipal Transit Incidents",
+  "branch": "hw10",
+  "commit_hash": "b3564811bacc2d4f7f13e079e5adf3cdc729a328",
+  "verified_at": "2026-11-12T05:46:04.854796+00:00",
+  "passed_checks": 12,
+  "total_checks": 12,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "Required files",
+      "status": "PASS",
+      "detail": "30 required implementation and evidence files exist"
+    },
+    {
+      "name": "Python compilation",
+      "status": "PASS",
+      "detail": "all HW10 Python files compiled"
+    },
+    {
+      "name": "Personal configuration",
+      "status": "PASS",
+      "detail": "SID4, prefix, port, domain, model, topics, and experiment sizes verified"
+    },
+    {
+      "name": "Part 1 dashboard",
+      "status": "PASS",
+      "detail": "Summary, Evaluation, Trace Lookup, metrics, and caching verified"
+    },
+    {
+      "name": "Part 2 pipeline evaluation",
+      "status": "PASS",
+      "detail": "Planner, Writer, Reviewer, final-vs-draft, reasons, and evaluation span verified"
+    },
+    {
+      "name": "Part 3 frozen human data",
+      "status": "PASS",
+      "detail": "20 cases and 20 human labels match frozen commit e9fd85d"
+    },
+    {
+      "name": "Part 3 judge validation",
+      "status": "PASS",
+      "detail": "20 cases, three judge runs, Spearman, MAD, repeatability, and trust decision verified"
+    },
+    {
+      "name": "Part 4 trace examples",
+      "status": "PASS",
+      "detail": "cache hit, successful cache miss, and controlled failed trace verified"
+    },
+    {
+      "name": "Part 4 latency experiment",
+      "status": "PASS",
+      "detail": "50 confirmed misses, p50, p95, stage percentages, and dominant contributor verified"
+    },
+    {
+      "name": "Trace and metric data",
+      "status": "PASS",
+      "detail": "463 trace spans and 53 request metrics parsed"
+    },
+    {
+      "name": "Evidence and documentation",
+      "status": "PASS",
+      "detail": "eight dashboard screenshots and three documentation files verified"
+    },
+    {
+      "name": "Secret scan",
+      "status": "PASS",
+      "detail": "no common secret formats found in HW10 text files"
+    }
+  ]
+}
