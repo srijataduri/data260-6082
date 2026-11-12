@@ -1,0 +1,196 @@
+DATA 260 HOMEWORK 10 RUN LOG
+================================
+
+Student: Srija Taduri
+Student ID: 019166082
+SID4: 6082
+Prefix: s6082
+Domain: Municipal Transit Incidents
+Branch: hw10
+
+1. ENVIRONMENT
+--------------
+
+Python environment:
+  conda activate data260
+
+Main dependencies:
+  streamlit 1.67.0
+  deepeval 4.3.3
+  click 8.3.3
+  huggingface-hub 0.36.2
+  transformers 4.57.6
+  sentence-transformers 5.7.0
+  scipy 1.18.1
+  pandas 3.0.6
+
+Local services:
+  Kafka: 127.0.0.1:9092
+  Redis: 127.0.0.1:6379
+  Ollama: 127.0.0.1:11434
+  Model: qwen3:8b
+  Streamlit: 127.0.0.1:10682
+
+Kafka topics:
+  s6082_inbox
+  s6082_tasks
+  s6082_drafts
+  s6082_final
+
+2. PART 1: OPERATIONS DASHBOARD
+--------------------------------
+
+Implemented a Streamlit dashboard with three pages:
+
+  Summary
+    - Last-24-hours request metrics
+    - Cache hits and misses
+    - Semantic-cache hit rate
+    - Error count and error rate
+    - End-to-end p50 and p95 latency
+    - Fixed 50-cache-miss experiment table
+    - Data sources and time windows
+
+  Evaluation
+    - Planner plan-quality score
+    - Writer helpfulness score
+    - Reviewer final-answer helpfulness score
+    - Final-versus-draft comparison
+    - Human-versus-judge validation
+    - Judge repeatability and deployment-gating conclusion
+
+  Trace Lookup
+    - trace_id input
+    - Cache-hit trace
+    - Successful cache-miss trace
+    - Controlled-failure trace
+    - Ordered stages, timestamps, durations, statuses, and errors
+
+Eight dashboard screenshots were captured in:
+  reports/hw10/screenshots/
+
+3. PART 2: PIPELINE EVALUATION
+-------------------------------
+
+The Planner, Writer, and Reviewer outputs were evaluated with
+DeepEval GEval and the local Ollama qwen3:8b judge.
+
+Results:
+  Plan quality: 5/5
+  Writer helpfulness: 5/5
+  Final-answer helpfulness: 5/5
+  Writer draft score: 5/5
+  Reviewer final score: 5/5
+  Difference: 0
+
+Interpretation:
+  The final answer did not improve the Writer draft on the
+  1-5 helpfulness scale. The three agents nevertheless showed
+  strong overall coordination.
+
+Evidence:
+  reports/hw10/raw/part2/pipeline_evaluation.json
+  reports/hw10/raw/part2/pipeline_evaluation_output.txt
+
+4. PART 3: LOCAL JUDGE VALIDATION
+----------------------------------
+
+Created 20 Writer evaluation cases and manually labeled every
+case on the required 1-5 helpfulness scale.
+
+The cases and human labels were frozen before the automated
+judge was run.
+
+Frozen commit:
+  e9fd85d1adfa2dd0ee0148524654d69347a319fa
+
+The local judge evaluated all 20 cases three times.
+
+Results:
+  Spearman correlation: 0.089856
+  Mean absolute difference: 1.55
+  Repeated comparisons: 40
+  Changed comparisons: 0
+  Change rate: 0.000%
+  Cases with score changes: 0/20
+
+Conclusion:
+  The judge was completely repeatable, but its agreement with
+  the human labels was weak. It should not independently gate
+  deployment. Human review remains required.
+
+Evidence:
+  data/hw10/eval_cases.json
+  data/hw10/human_labels.csv
+  reports/hw10/raw/part3/judge_validation.json
+  reports/hw10/raw/part3/judge_scores.csv
+  reports/hw10/raw/part3/part3_judge_summary.txt
+
+5. PART 4: TRACING AND LATENCY
+-------------------------------
+
+Correlation IDs were propagated as trace IDs across the
+cache and Kafka agent pipeline.
+
+Required trace examples:
+  Cache hit:
+    e09c6ae3-b38f-474f-91a9-cdda0f017969
+
+  Successful cache miss:
+    b7155380-4ba3-4d92-9db9-bcd2e2c6df6a
+
+  Controlled failure:
+    65c21809-6d75-4906-bb7e-c64efb7c7eaf
+
+Successful cache-miss stages:
+  cache_lookup
+  inbox
+  planner
+  tasks
+  writer
+  drafts
+  reviewer
+  final
+
+The evaluated trace also contains an evaluation stage.
+
+Controlled failure:
+  Failed stage: planner
+  Error: Controlled HW10 failure at planner
+  The trace stopped at the failed stage.
+
+The latency experiment completed 50 requests and confirmed
+that all 50 were cache misses.
+
+Miss end-to-end latency:
+  p50: 61058.505 ms
+  p95: 88132.189 ms
+
+Dominant contributor:
+  evaluation at 57.264% of miss end-to-end latency
+
+Recommended optimization:
+  Reduce judge calls by combining rubric checks, use a smaller
+  validated judge, or perform evaluation asynchronously outside
+  the user-facing request path.
+
+Evidence:
+  data/hw10/trace_spans.jsonl
+  data/hw10/request_metrics.jsonl
+  reports/hw10/raw/part4/latency_experiment.json
+  reports/hw10/raw/part4/latency_stage_table.csv
+  reports/hw10/raw/part4/part4_trace_examples.txt
+  reports/hw10/raw/part4/part4_latency_summary.txt
+
+6. QUALITY CHECKS
+------------------
+
+The HW10 Python files passed:
+  Ruff lint
+  Ruff format check
+  Python compilation
+  git diff --check
+
+Temporary dashboard and agent processes were stopped after
+the screenshots and experimental evidence were captured.
+Temporary PID and runtime log files were not committed.
