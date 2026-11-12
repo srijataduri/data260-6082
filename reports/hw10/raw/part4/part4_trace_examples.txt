@@ -1,0 +1,24 @@
+Student: Srija Taduri | SID4: 6082
+HOMEWORK 10 PART 4: REQUIRED TRACE EXAMPLES
+============================================================================
+CACHE HIT
+Trace ID: e09c6ae3-b38f-474f-91a9-cdda0f017969
+Stages: ['cache_lookup']
+Latency: 10.501 ms
+----------------------------------------------------------------------------
+SUCCESSFUL CACHE MISS
+Trace ID: b7155380-4ba3-4d92-9db9-bcd2e2c6df6a
+Stages: ['cache_lookup', 'inbox', 'planner', 'tasks', 'writer', 'drafts', 'reviewer', 'final']
+Latency: 21932.055 ms
+----------------------------------------------------------------------------
+CONTROLLED FAILED TRACE
+Trace ID: 65c21809-6d75-4906-bb7e-c64efb7c7eaf
+Stages: ['cache_lookup', 'inbox', 'planner']
+Statuses: ['ok', 'ok', 'error']
+Failed stage: planner
+Error: Controlled HW10 failure at planner
+============================================================================
+PASS: CACHE-HIT TRACE CAPTURED
+PASS: SUCCESSFUL CACHE-MISS TRACE CAPTURED
+PASS: FAILED TRACE CAPTURED
+PASS: CORRELATION ID REUSED AS TRACE ID

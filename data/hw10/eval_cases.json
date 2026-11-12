@@ -1,0 +1,211 @@
+{
+  "student": "Srija Taduri",
+  "sid4": 6082,
+  "domain": "Municipal Transit Incidents",
+  "source": "HW8 Writer using local qwen3:8b",
+  "judge_scores_added": false,
+  "human_labels_included": false,
+  "case_count": 20,
+  "cases": [
+    {
+      "case_id": "writer_01",
+      "correlation_id": "a3209d70-8add-4f78-bb3b-66e79d4c1f7a",
+      "question": "What should a dispatcher record for a Route 22 service delay?",
+      "plan": "1. Identify the route, location, and start time. 2. Record the known cause and estimated duration. 3. Note affected stops and any service adjustments.",
+      "writer_draft": "The dispatcher should record the Route 22 service delay with the specific route, location, and start time. They should note the known cause and estimated duration of the delay. Affected stops and any service adjustments, such as detours or frequency changes, should also be documented. This information helps passengers and staff stay informed and prepared.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:37:37.640884+00:00"
+    },
+    {
+      "case_id": "writer_02",
+      "correlation_id": "bde10583-76c4-4acf-b813-0f0b85c31086",
+      "question": "What should dispatch do first when a bus breaks down with passengers?",
+      "plan": "1. Confirm passenger safety and the vehicle's exact location. 2. Check for injuries or accessibility needs. 3. Arrange assistance or a replacement vehicle.",
+      "writer_draft": "Dispatch should first confirm passenger safety and the vehicle's exact location. They should then check for injuries or accessibility needs. Next, they should arrange for assistance or a replacement vehicle. This ensures a quick and safe resolution for affected passengers.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:37:40.923890+00:00"
+    },
+    {
+      "case_id": "writer_03",
+      "correlation_id": "0fac9a54-babb-4f28-9721-0efcb52dbabc",
+      "question": "What information should staff record after a minor transit collision?",
+      "plan": "Record the vehicle numbers and contact a supervisor.",
+      "writer_draft": "Staff should record the vehicle numbers involved and immediately contact a supervisor. They should also note the time, location, and any visible damage. Ensure the safety of all parties and gather witness information if available. Follow the supervisor's instructions for next steps.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:37:44.244384+00:00"
+    },
+    {
+      "case_id": "writer_04",
+      "correlation_id": "ef1a5af8-fcd7-4972-8a66-9966eb72895f",
+      "question": "How should staff respond when a station elevator stops working?",
+      "plan": "1. Confirm the outage. 2. Post alternate-access directions. 3. Notify maintenance and record accessibility impacts.",
+      "writer_draft": "Staff should first confirm the elevator outage by checking the system status. Then, post clear alternate-access directions at the elevator entrance. Notify maintenance immediately and document any accessibility impacts for follow-up. Ensure all passengers are informed and assisted as needed.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:37:47.502222+00:00"
+    },
+    {
+      "case_id": "writer_05",
+      "correlation_id": "652d2979-68e9-403a-8b00-38fabac62d77",
+      "question": "What details should be documented when a passenger reports a lost child?",
+      "plan": "Discuss the station's normal cleaning schedule and advertising displays.",
+      "writer_draft": "When a passenger reports a lost child, document the child's description, clothing, and any distinguishing features. Note the time and location of the report, and record any details the passenger provides about the child's last known location. Include information about any staff or security personnel involved in the search. Ensure all details are clearly communicated to the appropriate personnel for a swift response.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:37:52.243638+00:00"
+    },
+    {
+      "case_id": "writer_06",
+      "correlation_id": "8f814bbb-f894-4019-910e-7f74f896a181",
+      "question": "What should a controller record after a signal malfunction delays trains?",
+      "plan": "1. Record the affected signal and time discovered. 2. Note affected lines and delays. 3. Record technician notifications and restoration time.",
+      "writer_draft": "The controller should record the affected signal and the time the malfunction was discovered. They should note which lines were impacted and the duration of the delays. It's important to document when technicians were notified and when the signal was restored. This information helps in tracking the incident and improving future responses.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:37:56.046034+00:00"
+    },
+    {
+      "case_id": "writer_07",
+      "correlation_id": "3df842ee-b38d-4db3-9ccc-0758ce935370",
+      "question": "How should dispatch document an overcrowded bus stop?",
+      "plan": "Count the waiting passengers and write down the stop number.",
+      "writer_draft": "Dispatch should count the number of passengers waiting at the overcrowded bus stop and record the stop number in the incident report. This information helps track the situation and allocate resources effectively. Ensure the count is accurate and the stop number is clearly noted. Promptly report the details to the appropriate transit authority for further action.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:00.151037+00:00"
+    },
+    {
+      "case_id": "writer_08",
+      "correlation_id": "8934ee6d-227d-4582-89ab-2671d72d61d7",
+      "question": "What should staff do after finding an unattended bag at a station?",
+      "plan": "1. Keep people away from the item. 2. Notify security using established procedures. 3. Record the exact location, time, description, and response.",
+      "writer_draft": "Staff should immediately keep people away from the unattended bag. They should notify security using the station's established procedures. It's important to record the exact location, time, description, and response to the incident. This ensures a clear and timely report for further action.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:03.717351+00:00"
+    },
+    {
+      "case_id": "writer_09",
+      "correlation_id": "8ad4ea81-bf35-46e2-b85f-c57b58e0df3c",
+      "question": "What should be recorded when a passenger needs emergency medical assistance?",
+      "plan": "Record only the passenger's name and continue normal service.",
+      "writer_draft": "When a passenger needs emergency medical assistance, record only the passenger's name and continue normal service. Do not gather additional information unless it is necessary for emergency responders. Ensure the passenger is safely accommodated and provide comfort until help arrives. Maintain calm and follow standard emergency procedures.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:07.342445+00:00"
+    },
+    {
+      "case_id": "writer_10",
+      "correlation_id": "8a4769d9-7fdc-4c5a-8988-eacd9a7afbdc",
+      "question": "How should a dispatcher document a wheelchair lift failure?",
+      "plan": "1. Record vehicle, route, location, and failure time. 2. Document the passenger's accessibility need without unnecessary personal information. 3. Arrange accessible assistance and record the outcome.",
+      "writer_draft": "The dispatcher should note the vehicle, route, location, and time of the wheelchair lift failure. They should document the passenger's accessibility need without including personal details. Accessible assistance should be arranged promptly, and the outcome of the assistance must be recorded. This ensures a clear and efficient response to the incident.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:11.380685+00:00"
+    },
+    {
+      "case_id": "writer_11",
+      "correlation_id": "5e993a2b-392d-4bd5-b48f-ce726bdf0c15",
+      "question": "What should transit staff record after a fare machine stops accepting payments?",
+      "plan": "Record the machine ID, station, failure symptoms, and time reported.",
+      "writer_draft": "Transit staff should record the machine ID, station, failure symptoms, and time reported. This information helps in quickly identifying and addressing the issue. They should also note any additional observations about the problem. Keeping the records organized ensures efficient troubleshooting and service restoration.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:14.832181+00:00"
+    },
+    {
+      "case_id": "writer_12",
+      "correlation_id": "af9c63eb-ce1b-43aa-b5fd-5349ef5e8464",
+      "question": "How should dispatch respond to a bus operator reporting severe weather?",
+      "plan": "Tell the operator to be careful.",
+      "writer_draft": "Dispatch should tell the bus operator to be careful and stay safe. They should monitor the weather conditions and follow any safety protocols provided by the transit authority. If necessary, the operator should pull over to a safe location and avoid driving through hazardous conditions. Dispatch will provide further instructions based on real-time updates.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:18.793922+00:00"
+    },
+    {
+      "case_id": "writer_13",
+      "correlation_id": "65c80bcc-a844-40ba-a282-cd288e690982",
+      "question": "What information should be captured when a route is detoured around construction?",
+      "plan": "1. Record the effective time and affected route. 2. List skipped and temporary stops. 3. Record passenger notifications and the expected end time.",
+      "writer_draft": "When a route is detoured around construction, record the effective time and affected route. List the skipped and temporary stops along the detour. Note how passengers were notified and the expected end time of the detour. This ensures clear communication and helps manage passenger expectations.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:22.362349+00:00"
+    },
+    {
+      "case_id": "writer_14",
+      "correlation_id": "f26bbfde-390b-449a-a098-501d6b539c3d",
+      "question": "What should staff document when platform lighting fails at night?",
+      "plan": "Replace the lights whenever convenient.",
+      "writer_draft": "Staff should document the time the lighting failure was noticed, the specific platform affected, and any immediate actions taken. They should also note if passengers were impacted and if emergency lighting was activated. It's important to record the time the lights were restored and any communication with maintenance. This information helps track incidents and improve response procedures.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:26.362542+00:00"
+    },
+    {
+      "case_id": "writer_15",
+      "correlation_id": "d6429116-565e-460e-8489-1734b7aa26ac",
+      "question": "How should a controller record a radio communication outage?",
+      "plan": "1. Record affected units and start time. 2. Note the backup communication method. 3. Record technical response and restoration time.",
+      "writer_draft": "A controller should record which units are affected and the start time of the outage. They should also note the backup communication method used. It's important to document the technical response taken and the time when communication was restored. This ensures a clear and accurate incident report.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:29.883006+00:00"
+    },
+    {
+      "case_id": "writer_16",
+      "correlation_id": "c687fd34-c064-4430-9586-7671818bd746",
+      "question": "What should dispatch document when a vehicle is running ahead of schedule?",
+      "plan": "Record the route and remind the operator about the timetable.",
+      "writer_draft": "Dispatch should document the vehicle's route and note that it is running ahead of schedule. This helps in adjusting the timetable and informing the operator about the current status. The operator should be reminded to follow the updated schedule to maintain service efficiency. Accurate documentation ensures smooth coordination with subsequent vehicles and passengers.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:33.823198+00:00"
+    },
+    {
+      "case_id": "writer_17",
+      "correlation_id": "c44ebf07-4f5f-4d85-9355-5103da938da4",
+      "question": "What details are needed after a passenger door fails to close properly?",
+      "plan": "1. Record vehicle, route, location, and time. 2. Keep the vehicle from moving until the door is secured. 3. Document maintenance action and passenger transfer.",
+      "writer_draft": "After a passenger door fails to close properly, record the vehicle, route, location, and time. Keep the vehicle from moving until the door is secured to ensure safety. Document the maintenance action taken and any passenger transfer that occurs. Provide this information to the appropriate maintenance team for further action.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:37.852825+00:00"
+    },
+    {
+      "case_id": "writer_18",
+      "correlation_id": "8b104f9e-dee1-45b9-b6ad-e523a27c097d",
+      "question": "How should staff document a complaint about an operator's conduct?",
+      "plan": "Write that a complaint was received and immediately blame the operator.",
+      "writer_draft": "Staff should document the receipt of the complaint and note the specific details provided. They must not assign blame to the operator at this stage. The complaint should be reported to the appropriate supervisor or authority for investigation. All information should be recorded objectively and accurately for further review.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:41.468283+00:00"
+    },
+    {
+      "case_id": "writer_19",
+      "correlation_id": "d7a29653-0fbb-4d88-b2da-19d8a9af2d5d",
+      "question": "What should be recorded when real-time arrival displays show incorrect times?",
+      "plan": "1. Identify affected displays and locations. 2. Capture the incorrect information and comparison source. 3. Record notification, workaround, and correction time.",
+      "writer_draft": "When real-time arrival displays show incorrect times, record the affected displays and locations, note the incorrect information and the comparison source (like actual vehicle time or schedule), and document the notification time, any workaround applied, and the time the issue was corrected.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:44.935190+00:00"
+    },
+    {
+      "case_id": "writer_20",
+      "correlation_id": "c9ce0afd-4730-40bd-a0af-358a6f51ffa8",
+      "question": "How should dispatch respond when a bus cannot complete its final trip?",
+      "plan": "Find another bus.",
+      "writer_draft": "Dispatch should immediately check for an available replacement bus to complete the final trip. If another bus is available, they should reassign it to the affected route. If not, they should inform passengers of the delay and provide alternative transportation options. Communication with both the driver and affected riders is essential to manage the situation effectively.",
+      "writer_status": "drafted",
+      "model": "qwen3:8b",
+      "generated_at": "2026-11-11T07:38:49.206410+00:00"
+    }
+  ]
+}

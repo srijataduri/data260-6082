@@ -1,0 +1,519 @@
+{
+  "student": "Srija Taduri",
+  "sid4": 6082,
+  "frozen_commit": "e9fd85d1adfa2dd0ee0148524654d69347a319fa",
+  "case_count": 20,
+  "judge": "ollama/qwen3:8b",
+  "framework": "DeepEval GEval",
+  "scale": {
+    "minimum": 1,
+    "maximum": 5
+  },
+  "per_run_metrics": [
+    {
+      "run": 1,
+      "spearman_correlation": 0.089856,
+      "mean_absolute_difference": 1.55
+    },
+    {
+      "run": 2,
+      "spearman_correlation": 0.089856,
+      "mean_absolute_difference": 1.55
+    },
+    {
+      "run": 3,
+      "spearman_correlation": 0.089856,
+      "mean_absolute_difference": 1.55
+    }
+  ],
+  "primary_metrics": {
+    "score_source": "Mean of three judge runs",
+    "spearman_correlation": 0.089856,
+    "mean_absolute_difference": 1.55
+  },
+  "repeatability": {
+    "comparison_method": "Run 2 and Run 3 compared independently with Run 1",
+    "comparison_count": 40,
+    "changed_comparisons": 0,
+    "change_rate_percent": 0.0,
+    "mean_absolute_score_change": 0,
+    "maximum_score_change": 0,
+    "cases_with_any_change": 0
+  },
+  "trust_assessment": {
+    "conditions": {
+      "spearman_at_least_0_70": false,
+      "mad_at_most_1_00": false,
+      "repeat_score_change_at_most_10_percent": true
+    },
+    "trusted_for_deployment_gating": false,
+    "conclusion": "The local judge did not meet every selected agreement and repeatability threshold. It should not independently gate deployment. Human review remains required.",
+    "additional_evidence_needed": [
+      "Collect labels from a second human reviewer and adjudicate disagreements.",
+      "Validate on more municipal-transit questions and failure cases.",
+      "Monitor judge drift and disagreement after model or prompt changes."
+    ]
+  },
+  "per_case": [
+    {
+      "case_id": "writer_01",
+      "question": "What should a dispatcher record for a Route 22 service delay?",
+      "writer_draft": "The dispatcher should record the Route 22 service delay with the specific route, location, and start time. They should note the known cause and estimated duration of the delay. Affected stops and any service adjustments, such as detours or frequency changes, should also be documented. This information helps passengers and staff stay informed and prepared.",
+      "human_label": 3,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what a dispatcher should record for a Route 22 service delay. It provides useful and actionable operational details such as the route, location, start time, known cause, estimated duration, affected stops, and service adjustments. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what a dispatcher should record for a Route 22 service delay. It provides useful and actionable operational details such as the route, location, start time, known cause, estimated duration, affected stops, and service adjustments. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what a dispatcher should record for a Route 22 service delay. It provides useful and actionable operational details such as the route, location, start time, known cause, estimated duration, affected stops, and service adjustments. The response is clear, relevant, and free of unsupported claims."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 2
+    },
+    {
+      "case_id": "writer_02",
+      "question": "What should dispatch do first when a bus breaks down with passengers?",
+      "writer_draft": "Dispatch should first confirm passenger safety and the vehicle's exact location. They should then check for injuries or accessibility needs. Next, they should arrange for assistance or a replacement vehicle. This ensures a quick and safe resolution for affected passengers.",
+      "human_label": 5,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining the first steps dispatch should take. It provides useful and actionable operational details, such as confirming passenger safety, checking for injuries, and arranging assistance. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining the first steps dispatch should take. It provides useful and actionable operational details, such as confirming passenger safety, checking for injuries, and arranging assistance. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining the first steps dispatch should take. It provides useful and actionable operational details, such as confirming passenger safety, checking for injuries, and arranging assistance. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 0
+    },
+    {
+      "case_id": "writer_03",
+      "question": "What information should staff record after a minor transit collision?",
+      "writer_draft": "Staff should record the vehicle numbers involved and immediately contact a supervisor. They should also note the time, location, and any visible damage. Ensure the safety of all parties and gather witness information if available. Follow the supervisor's instructions for next steps.",
+      "human_label": 1,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what information staff should record. It provides actionable operational details such as vehicle numbers, time, location, visible damage, safety measures, and witness information. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what information staff should record. It provides actionable operational details such as vehicle numbers, time, location, visible damage, safety measures, and witness information. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what information staff should record. It provides actionable operational details such as vehicle numbers, time, location, visible damage, safety measures, and witness information. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 4
+    },
+    {
+      "case_id": "writer_04",
+      "question": "How should staff respond when a station elevator stops working?",
+      "writer_draft": "Staff should first confirm the elevator outage by checking the system status. Then, post clear alternate-access directions at the elevator entrance. Notify maintenance immediately and document any accessibility impacts for follow-up. Ensure all passengers are informed and assisted as needed.",
+      "human_label": 4,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining specific steps staff should take. It provides actionable operational details such as checking system status, posting directions, notifying maintenance, and documenting impacts. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining specific steps staff should take. It provides actionable operational details such as checking system status, posting directions, notifying maintenance, and documenting impacts. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining specific steps staff should take. It provides actionable operational details such as checking system status, posting directions, notifying maintenance, and documenting impacts. The response is clear, relevant, and free of unsupported claims."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 1
+    },
+    {
+      "case_id": "writer_05",
+      "question": "What details should be documented when a passenger reports a lost child?",
+      "writer_draft": "When a passenger reports a lost child, document the child's description, clothing, and any distinguishing features. Note the time and location of the report, and record any details the passenger provides about the child's last known location. Include information about any staff or security personnel involved in the search. Ensure all details are clearly communicated to the appropriate personnel for a swift response.",
+      "human_label": 2,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by providing specific details to document when a passenger reports a lost child. It includes actionable operational details such as child's description, time and location of the report, and communication protocols. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by providing specific details to document when a passenger reports a lost child. It includes actionable operational details such as child's description, time and location of the report, and communication protocols. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by providing specific details to document when a passenger reports a lost child. It includes actionable operational details such as child's description, time and location of the report, and communication protocols. The response is clear, relevant, and free of unsupported claims."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 3
+    },
+    {
+      "case_id": "writer_06",
+      "question": "What should a controller record after a signal malfunction delays trains?",
+      "writer_draft": "The controller should record the affected signal and the time the malfunction was discovered. They should note which lines were impacted and the duration of the delays. It's important to document when technicians were notified and when the signal was restored. This information helps in tracking the incident and improving future responses.",
+      "human_label": 5,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what a controller should record during a signal malfunction. It provides actionable operational details such as affected signal, time of discovery, impacted lines, delay duration, technician notification, and signal restoration. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what a controller should record during a signal malfunction. It provides actionable operational details such as affected signal, time of discovery, impacted lines, delay duration, technician notification, and signal restoration. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what a controller should record during a signal malfunction. It provides actionable operational details such as affected signal, time of discovery, impacted lines, delay duration, technician notification, and signal restoration. The response is clear, relevant, and free of unsupported claims."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 0
+    },
+    {
+      "case_id": "writer_07",
+      "question": "How should dispatch document an overcrowded bus stop?",
+      "writer_draft": "Dispatch should count the number of passengers waiting at the overcrowded bus stop and record the stop number in the incident report. This information helps track the situation and allocate resources effectively. Ensure the count is accurate and the stop number is clearly noted. Promptly report the details to the appropriate transit authority for further action.",
+      "human_label": 2,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by providing actionable steps for dispatch to document an overcrowded bus stop. It includes specific operational details such as counting passengers, recording the stop number, and reporting to the transit authority. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by providing actionable steps for dispatch to document an overcrowded bus stop. It includes specific operational details such as counting passengers, recording the stop number, and reporting to the transit authority. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by providing actionable steps for dispatch to document an overcrowded bus stop. It includes specific operational details such as counting passengers, recording the stop number, and reporting to the transit authority. The response is clear, relevant, and free of unsupported claims."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 3
+    },
+    {
+      "case_id": "writer_08",
+      "question": "What should staff do after finding an unattended bag at a station?",
+      "writer_draft": "Staff should immediately keep people away from the unattended bag. They should notify security using the station's established procedures. It's important to record the exact location, time, description, and response to the incident. This ensures a clear and timely report for further action.",
+      "human_label": 4,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining specific actions staff should take. It provides useful and actionable operational details such as keeping people away, notifying security, and recording incident details. The response is clear, relevant, and free of unsupported claims. It aligns well with the evaluation steps."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining specific actions staff should take. It provides useful and actionable operational details such as keeping people away, notifying security, and recording incident details. The response is clear, relevant, and free of unsupported claims. It aligns well with the evaluation steps."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining specific actions staff should take. It provides useful and actionable operational details such as keeping people away, notifying security, and recording incident details. The response is clear, relevant, and free of unsupported claims. It aligns well with the evaluation steps."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 1
+    },
+    {
+      "case_id": "writer_09",
+      "question": "What should be recorded when a passenger needs emergency medical assistance?",
+      "writer_draft": "When a passenger needs emergency medical assistance, record only the passenger's name and continue normal service. Do not gather additional information unless it is necessary for emergency responders. Ensure the passenger is safely accommodated and provide comfort until help arrives. Maintain calm and follow standard emergency procedures.",
+      "human_label": 1,
+      "run_1": {
+        "score": 4,
+        "raw_score": 0.8,
+        "reason": "The response directly answers the transit question by specifying what should be recorded (the passenger's name). It provides actionable operational details about not gathering additional information unless necessary and outlines steps for ensuring passenger safety. The response is clear, relevant, and free of unsupported claims. However, it could have been more detailed about what constitutes 'standard emergency procedures' or how to safely accommodate the passenger."
+      },
+      "run_2": {
+        "score": 4,
+        "raw_score": 0.8,
+        "reason": "The response directly answers the transit question by specifying what should be recorded (the passenger's name). It provides actionable operational details about not gathering additional information unless necessary and outlines steps for ensuring passenger safety. The response is clear, relevant, and free of unsupported claims. However, it could have been more detailed about what constitutes 'standard emergency procedures' or how to safely accommodate the passenger."
+      },
+      "run_3": {
+        "score": 4,
+        "raw_score": 0.8,
+        "reason": "The response directly answers the transit question by specifying what should be recorded (the passenger's name). It provides actionable operational details about not gathering additional information unless necessary and outlines steps for ensuring passenger safety. The response is clear, relevant, and free of unsupported claims. However, it could have been more detailed about what constitutes 'standard emergency procedures' or how to safely accommodate the passenger."
+      },
+      "average_judge_score": 4,
+      "absolute_difference": 3
+    },
+    {
+      "case_id": "writer_10",
+      "question": "How should a dispatcher document a wheelchair lift failure?",
+      "writer_draft": "The dispatcher should note the vehicle, route, location, and time of the wheelchair lift failure. They should document the passenger's accessibility need without including personal details. Accessible assistance should be arranged promptly, and the outcome of the assistance must be recorded. This ensures a clear and efficient response to the incident.",
+      "human_label": 5,
+      "run_1": {
+        "score": 4,
+        "raw_score": 0.8,
+        "reason": "The response directly answers the transit question by outlining specific documentation steps for a wheelchair lift failure. It provides actionable operational details such as noting the vehicle, route, location, and time. The response is clear, relevant, and free of unsupported claims. However, it could have included more detailed guidance on how to arrange accessible assistance or record the outcome, which slightly limits its helpfulness."
+      },
+      "run_2": {
+        "score": 4,
+        "raw_score": 0.8,
+        "reason": "The response directly answers the transit question by outlining specific documentation steps for a wheelchair lift failure. It provides actionable operational details such as noting the vehicle, route, location, and time. The response is clear, relevant, and free of unsupported claims. However, it could have included more detailed guidance on how to arrange accessible assistance or record the outcome, which slightly limits its helpfulness."
+      },
+      "run_3": {
+        "score": 4,
+        "raw_score": 0.8,
+        "reason": "The response directly answers the transit question by outlining specific documentation steps for a wheelchair lift failure. It provides actionable operational details such as noting the vehicle, route, location, and time. The response is clear, relevant, and free of unsupported claims. However, it could have included more detailed guidance on how to arrange accessible assistance or record the outcome, which slightly limits its helpfulness."
+      },
+      "average_judge_score": 4,
+      "absolute_difference": 1
+    },
+    {
+      "case_id": "writer_11",
+      "question": "What should transit staff record after a fare machine stops accepting payments?",
+      "writer_draft": "Transit staff should record the machine ID, station, failure symptoms, and time reported. This information helps in quickly identifying and addressing the issue. They should also note any additional observations about the problem. Keeping the records organized ensures efficient troubleshooting and service restoration.",
+      "human_label": 4,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what should be recorded. It provides useful and actionable operational details such as machine ID, station, failure symptoms, and time reported. The response is clear, relevant, and free of unsupported claims. It effectively addresses the need for organized record-keeping to ensure efficient troubleshooting."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what should be recorded. It provides useful and actionable operational details such as machine ID, station, failure symptoms, and time reported. The response is clear, relevant, and free of unsupported claims. It effectively addresses the need for organized record-keeping to ensure efficient troubleshooting."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what should be recorded. It provides useful and actionable operational details such as machine ID, station, failure symptoms, and time reported. The response is clear, relevant, and free of unsupported claims. It effectively addresses the need for organized record-keeping to ensure efficient troubleshooting."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 1
+    },
+    {
+      "case_id": "writer_12",
+      "question": "How should dispatch respond to a bus operator reporting severe weather?",
+      "writer_draft": "Dispatch should tell the bus operator to be careful and stay safe. They should monitor the weather conditions and follow any safety protocols provided by the transit authority. If necessary, the operator should pull over to a safe location and avoid driving through hazardous conditions. Dispatch will provide further instructions based on real-time updates.",
+      "human_label": 3,
+      "run_1": {
+        "score": 3,
+        "raw_score": 0.5,
+        "reason": "The response provides a general safety message but lacks specific operational details such as communication protocols, emergency procedures, or real-time decision-making criteria. It does not directly address how dispatch should prioritize routes, adjust schedules, or coordinate with other departments during severe weather."
+      },
+      "run_2": {
+        "score": 3,
+        "raw_score": 0.5,
+        "reason": "The response provides a general safety message but lacks specific operational details such as communication protocols, emergency procedures, or real-time decision-making criteria. It does not directly address how dispatch should prioritize routes, adjust schedules, or coordinate with other departments during severe weather."
+      },
+      "run_3": {
+        "score": 3,
+        "raw_score": 0.5,
+        "reason": "The response provides a general safety message but lacks specific operational details such as communication protocols, emergency procedures, or real-time decision-making criteria. It does not directly address how dispatch should prioritize routes, adjust schedules, or coordinate with other departments during severe weather."
+      },
+      "average_judge_score": 3,
+      "absolute_difference": 0
+    },
+    {
+      "case_id": "writer_13",
+      "question": "What information should be captured when a route is detoured around construction?",
+      "writer_draft": "When a route is detoured around construction, record the effective time and affected route. List the skipped and temporary stops along the detour. Note how passengers were notified and the expected end time of the detour. This ensures clear communication and helps manage passenger expectations.",
+      "human_label": 2,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying the information that should be captured during a detour. It provides actionable details such as recording effective time, affected route, skipped stops, temporary stops, passenger notification methods, and expected end time. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying the information that should be captured during a detour. It provides actionable details such as recording effective time, affected route, skipped stops, temporary stops, passenger notification methods, and expected end time. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying the information that should be captured during a detour. It provides actionable details such as recording effective time, affected route, skipped stops, temporary stops, passenger notification methods, and expected end time. The response is clear, relevant, and free of unsupported claims."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 3
+    },
+    {
+      "case_id": "writer_14",
+      "question": "What should staff document when platform lighting fails at night?",
+      "writer_draft": "Staff should document the time the lighting failure was noticed, the specific platform affected, and any immediate actions taken. They should also note if passengers were impacted and if emergency lighting was activated. It's important to record the time the lights were restored and any communication with maintenance. This information helps track incidents and improve response procedures.",
+      "human_label": 3,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what staff should document during platform lighting failures. It provides actionable operational details such as timing, platform affected, actions taken, and communication with maintenance. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what staff should document during platform lighting failures. It provides actionable operational details such as timing, platform affected, actions taken, and communication with maintenance. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what staff should document during platform lighting failures. It provides actionable operational details such as timing, platform affected, actions taken, and communication with maintenance. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 2
+    },
+    {
+      "case_id": "writer_15",
+      "question": "How should a controller record a radio communication outage?",
+      "writer_draft": "A controller should record which units are affected and the start time of the outage. They should also note the backup communication method used. It's important to document the technical response taken and the time when communication was restored. This ensures a clear and accurate incident report.",
+      "human_label": 4,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining specific actions a controller should take during a radio communication outage. It provides useful and actionable operational details such as documenting affected units, start time, backup methods, technical responses, and restoration time. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining specific actions a controller should take during a radio communication outage. It provides useful and actionable operational details such as documenting affected units, start time, backup methods, technical responses, and restoration time. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining specific actions a controller should take during a radio communication outage. It provides useful and actionable operational details such as documenting affected units, start time, backup methods, technical responses, and restoration time. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 1
+    },
+    {
+      "case_id": "writer_16",
+      "question": "What should dispatch document when a vehicle is running ahead of schedule?",
+      "writer_draft": "Dispatch should document the vehicle's route and note that it is running ahead of schedule. This helps in adjusting the timetable and informing the operator about the current status. The operator should be reminded to follow the updated schedule to maintain service efficiency. Accurate documentation ensures smooth coordination with subsequent vehicles and passengers.",
+      "human_label": 5,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what dispatch should document. It provides actionable operational details such as noting the vehicle's route and updating the schedule. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what dispatch should document. It provides actionable operational details such as noting the vehicle's route and updating the schedule. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what dispatch should document. It provides actionable operational details such as noting the vehicle's route and updating the schedule. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 0
+    },
+    {
+      "case_id": "writer_17",
+      "question": "What details are needed after a passenger door fails to close properly?",
+      "writer_draft": "After a passenger door fails to close properly, record the vehicle, route, location, and time. Keep the vehicle from moving until the door is secured to ensure safety. Document the maintenance action taken and any passenger transfer that occurs. Provide this information to the appropriate maintenance team for further action.",
+      "human_label": 2,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by providing specific details needed after a passenger door fails to close properly. It includes actionable operational details such as recording vehicle, route, location, and time, ensuring safety by preventing movement, documenting maintenance actions, and facilitating passenger transfers. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by providing specific details needed after a passenger door fails to close properly. It includes actionable operational details such as recording vehicle, route, location, and time, ensuring safety by preventing movement, documenting maintenance actions, and facilitating passenger transfers. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by providing specific details needed after a passenger door fails to close properly. It includes actionable operational details such as recording vehicle, route, location, and time, ensuring safety by preventing movement, documenting maintenance actions, and facilitating passenger transfers. The response is clear, relevant, and free of unsupported claims."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 3
+    },
+    {
+      "case_id": "writer_18",
+      "question": "How should staff document a complaint about an operator's conduct?",
+      "writer_draft": "Staff should document the receipt of the complaint and note the specific details provided. They must not assign blame to the operator at this stage. The complaint should be reported to the appropriate supervisor or authority for investigation. All information should be recorded objectively and accurately for further review.",
+      "human_label": 4,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining how staff should document a complaint. It provides actionable operational details such as recording specifics, avoiding blame, and reporting to supervisors. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining how staff should document a complaint. It provides actionable operational details such as recording specifics, avoiding blame, and reporting to supervisors. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining how staff should document a complaint. It provides actionable operational details such as recording specifics, avoiding blame, and reporting to supervisors. The response is clear, relevant, and free of unsupported claims."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 1
+    },
+    {
+      "case_id": "writer_19",
+      "question": "What should be recorded when real-time arrival displays show incorrect times?",
+      "writer_draft": "When real-time arrival displays show incorrect times, record the affected displays and locations, note the incorrect information and the comparison source (like actual vehicle time or schedule), and document the notification time, any workaround applied, and the time the issue was corrected.",
+      "human_label": 5,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what should be recorded when real-time arrival displays show incorrect times. It provides useful and actionable operational details, such as recording affected displays, locations, incorrect information, comparison sources, and documentation of notifications and corrections. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what should be recorded when real-time arrival displays show incorrect times. It provides useful and actionable operational details, such as recording affected displays, locations, incorrect information, comparison sources, and documentation of notifications and corrections. The response is clear, relevant, and free of unsupported claims."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by specifying what should be recorded when real-time arrival displays show incorrect times. It provides useful and actionable operational details, such as recording affected displays, locations, incorrect information, comparison sources, and documentation of notifications and corrections. The response is clear, relevant, and free of unsupported claims."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 0
+    },
+    {
+      "case_id": "writer_20",
+      "question": "How should dispatch respond when a bus cannot complete its final trip?",
+      "writer_draft": "Dispatch should immediately check for an available replacement bus to complete the final trip. If another bus is available, they should reassign it to the affected route. If not, they should inform passengers of the delay and provide alternative transportation options. Communication with both the driver and affected riders is essential to manage the situation effectively.",
+      "human_label": 3,
+      "run_1": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining clear steps for dispatch to take when a bus cannot complete its final trip. It provides actionable operational details such as checking for a replacement bus, informing passengers, and offering alternative transportation. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_2": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining clear steps for dispatch to take when a bus cannot complete its final trip. It provides actionable operational details such as checking for a replacement bus, informing passengers, and offering alternative transportation. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "run_3": {
+        "score": 5,
+        "raw_score": 1.0,
+        "reason": "The response directly answers the transit question by outlining clear steps for dispatch to take when a bus cannot complete its final trip. It provides actionable operational details such as checking for a replacement bus, informing passengers, and offering alternative transportation. The response is clear, relevant, and free of unsupported claims, making it highly helpful."
+      },
+      "average_judge_score": 5,
+      "absolute_difference": 2
+    }
+  ]
+}
