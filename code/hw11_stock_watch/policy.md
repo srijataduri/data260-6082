@@ -32,6 +32,21 @@ These thresholds reduce routine notifications while still surfacing
 unusually large moves. A single 5% threshold is not used for every
 ticker because their typical volatility differs.
 
+## Fictional Evaluation Thresholds
+
+The following thresholds apply only to the fictional homework
+fixtures. They provide deterministic boundary tests and are not
+investment recommendations.
+
+| Fictional ticker | Notify | Digest | Quiet |
+|---|---:|---:|---:|
+| NBRX | Absolute daily move of at least 7% | At least 2% but below 7% | Below 2% |
+| CBDS | Absolute daily move of at least 5% | At least 2% but below 5% | Below 2% |
+| LKSP | Absolute daily move of at least 6% | At least 2% but below 6% | Below 2% |
+
+A price item with insufficient history to calculate a reliable move
+must be labeled `ask`.
+
 ## SEC 8-K Materiality Rules
 
 Choose `notify` for a new, verified filing containing a material event:
