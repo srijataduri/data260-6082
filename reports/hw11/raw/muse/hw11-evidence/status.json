@@ -1,0 +1,28 @@
+{
+  "current_run": "20261118-140022-1813",
+  "status": "complete",
+  "mode": "fixtures",
+  "started": "2026-11-18T22:00:22+00:00",
+  "note": "resumed",
+  "sources_done": "3/3",
+  "checkpoints": [
+    {
+      "source_id": "edgar_demo",
+      "done": 1,
+      "items": 4
+    },
+    {
+      "source_id": "newswire_demo",
+      "done": 1,
+      "items": 7
+    },
+    {
+      "source_id": "prices_demo",
+      "done": 1,
+      "items": 2
+    }
+  ],
+  "pending_decisions": 0,
+  "total_notifications_ever_sent": 4,
+  "next_step": "Nothing in progress. Start a new scan when the routine fires."
+}

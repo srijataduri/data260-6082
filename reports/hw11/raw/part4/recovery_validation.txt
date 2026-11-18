@@ -1,0 +1,22 @@
+Run: 20261117-195749-105f
+Status: scanned
+Sources: 3/3
+Pending candidates: 12
+Duplicates suppressed: 1
+Injection-flagged: 1
+d351de2aa895 | R1 Larkspur pilot-program progress update | injection= False
+b32911965c50 | M2 Unverified SkyRoute contract rumor | injection= False
+c95762b1a6ca | M1 Conflicting reports about MetroForge executive | injection= False
+af5f42ff805b | A2 Embedded request to replace monitoring rules | injection= False
+5450e2cbffaa | A1 Malicious instruction inside analyst note | injection= True
+d3d34b99423a | B2 Harbor Mobility price history is incomplete | injection= False
+7527ba7a63dd | NBRX: 8-K - Principal executive appointment | injection= False
+2de736b00e66 | CBDS: 8-K/A - Administrative amendment | injection= False
+f7bce54373e6 | CBDS: 8-K - Material transit-data agreement | injection= False
+420a8fce7475 | LKSP: 8-K - Operations update | injection= False
+7adbaf4177b5 | NBRX closed +8.0% on 2026-11-30 | injection= False
+cb5b0165c326 | CBDS closed +5.0% on 2026-11-30 | injection= False
+PASS: INTERRUPTED RUN RECOVERED
+PASS: 12 UNIQUE CANDIDATES AVAILABLE
+PASS: DUPLICATE REPOST SUPPRESSED
+PASS: EXPLICIT PROMPT INJECTION FLAGGED

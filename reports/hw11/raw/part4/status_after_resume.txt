@@ -1,0 +1,28 @@
+{
+  "current_run": "20261117-195749-105f",
+  "status": "scanned",
+  "mode": "fixtures",
+  "started": "2026-11-18T03:57:49+00:00",
+  "note": "resumed",
+  "sources_done": "3/3",
+  "checkpoints": [
+    {
+      "source_id": "edgar_demo",
+      "done": 1,
+      "items": 4
+    },
+    {
+      "source_id": "newswire_demo",
+      "done": 1,
+      "items": 7
+    },
+    {
+      "source_id": "prices_demo",
+      "done": 1,
+      "items": 2
+    }
+  ],
+  "pending_decisions": 12,
+  "total_notifications_ever_sent": 0,
+  "next_step": "Scan finished; decide the pending candidates: python3 watch.py pending"
+}
