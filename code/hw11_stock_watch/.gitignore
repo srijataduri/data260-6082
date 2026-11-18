@@ -1,0 +1,8 @@
+# HW11 generated runtime state
+__pycache__/
+*.pyc
+state/
+digests/
+
+# Local operating-system files
+.DS_Store
