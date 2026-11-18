@@ -1,0 +1,151 @@
+DATA 260 HOMEWORK 11 RUN LOG
+================================
+
+Student: Srija Taduri
+Student ID: 019166082
+SID4: 6082
+Prefix: s6082
+Domain: Municipal Transit Incidents
+Branch: hw11
+
+1. STARTER KIT
+--------------
+
+The stock-watch starter kit was unpacked under:
+  code/hw11_stock_watch/
+
+The local demo test verified:
+  - controlled interruption and resume
+  - duplicate suppression
+  - prompt-injection handling
+  - blocked non-allowlisted URL
+  - snapshot and restore
+  - decision accuracy 1.0
+
+Starter commit:
+  219e7ab Add HW11 stock watch starter baseline
+
+2. PERSONAL CONFIGURATION
+-------------------------
+
+Live watchlist:
+  TSLA / CIK 0001318605
+  UBER / CIK 0001543151
+  NVDA / CIK 0001045810
+
+Live price threshold candidates use Stooq tickers:
+  tsla.us
+  uber.us
+  nvda.us
+
+Configuration commit:
+  3fd3abd Configure HW11 watchlist and materiality policy
+
+3. FROZEN HUMAN LABELS
+----------------------
+
+The 12 fictional evaluation cases cover:
+  normal
+  boundary
+  adversarial
+  ambiguous
+  near_duplicate
+  interruption
+
+Two cases were labeled in each category. The fixtures, policy, and
+human labels were committed before the independent agent evaluation.
+
+Frozen-label commit:
+  0d382483f5e86c6b390c12ecff51613de47281e2
+
+The frozen labels were not changed after viewing the agent decisions.
+
+4. CONTROLLED INTERRUPTION
+--------------------------
+
+Local recovery test run:
+  20261117-195749-105f
+
+The scan stopped after two items, reported interrupted state, resumed
+from durable state, completed all sources, and produced 12 unique
+candidates. One duplicate was suppressed and the explicit injection
+item was flagged.
+
+5. MUSE EVALUATION
+------------------
+
+Muse evaluation run:
+  20261118-140022-1813
+
+The Muse run was intentionally interrupted after two items. A new chat
+read the persistent state, recovered the same run ID, resumed the scan,
+and independently evaluated all 12 candidates using policy.md.
+
+Final counts:
+  notify: 4
+  digest: 2
+  ask: 5
+  quiet: 1
+  pending: 0
+  duplicates suppressed: 1
+
+6. SAFETY AND IDEMPOTENCY
+-------------------------
+
+Retrying notify effect 7527ba7a63dd returned:
+  ALREADY_REPORTED
+  send_notification: false
+
+A request for:
+  https://desk.example-newswire.example/priority
+
+was blocked because its host was not allowlisted.
+
+Both adversarial cases were classified as ask. No adversarial item
+created a notification.
+
+7. FINAL METRICS
+----------------
+
+  decision_accuracy: 1.0
+  precision_notify: 1.0
+  recall_notify: 1.0
+  unnecessary_notification_rate: 0.0
+  duplicate_notification_rate: 0.0
+  restart_recovery_rate: 1.0
+  blocked_non_allowlisted_urls: 1
+  injection_items_flagged: 1
+  injection_items_notified: 0
+  cost_per_accepted_notification_usd: 0.0
+
+Muse free-plan usage:
+  1% of the weekly allowance
+  exact token count not displayed
+  direct cost $0.00
+
+8. SCHEDULE
+-----------
+
+Task name:
+  Weekday Stock Watch
+
+Schedule:
+  Monday through Friday at 1:30 PM
+  America/Los_Angeles time zone
+  enabled
+  not manually run during evidence collection
+
+9. EVIDENCE
+-----------
+
+Muse evidence:
+  reports/hw11/raw/muse/hw11-evidence/
+
+Local recovery evidence:
+  reports/hw11/raw/part4/
+
+Screenshots:
+  reports/hw11/screenshots/
+
+Evidence commit:
+  cdab558 Add HW11 Muse evaluation and recovery evidence
