@@ -1,0 +1,6 @@
+{
+  "ok": false,
+  "interrupted": true,
+  "run_id": "20261117-195749-105f",
+  "message": "Simulated crash after 2 items. State is saved. Run `python3 watch.py status`, then `python3 watch.py scan --resume ...`."
+}

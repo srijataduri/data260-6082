@@ -1,0 +1,12 @@
+{
+  "current_run": "20261117-195749-105f",
+  "status": "interrupted",
+  "mode": "fixtures",
+  "started": "2026-11-18T03:57:49+00:00",
+  "note": "stopped after 2 items in source prices_demo",
+  "sources_done": "0/3",
+  "checkpoints": [],
+  "pending_decisions": 2,
+  "total_notifications_ever_sent": 0,
+  "next_step": "Resume the scan: python3 watch.py scan --resume [--fixtures DIR]"
+}

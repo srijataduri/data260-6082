@@ -1,0 +1,76 @@
+{
+  "topic": "Material changes for Srija Taduri's transportation and technology stock watchlist",
+  "student": "Srija Taduri",
+  "student_id": "019166082",
+  "sid4": 6082,
+  "prefix": "s6082",
+  "domain": "Municipal Transit Incidents",
+  "user_agent": "DATA260-s6082-stock-watch/1.0 srija.taduri@sjsu.edu",
+  "note": "Approved-source allowlist. The monitor reports material changes only and never recommends buying, selling, or holding a security.",
+  "sources": [
+    {
+      "id": "prices_live",
+      "type": "stooq",
+      "modes": [
+        "live"
+      ],
+      "url": "https://stooq.com/q/d/l/",
+      "tickers": [
+        "tsla.us",
+        "uber.us",
+        "nvda.us"
+      ],
+      "threshold_pct": 2.0,
+      "lookback_days": 3
+    },
+    {
+      "id": "edgar_live",
+      "type": "edgar",
+      "modes": [
+        "live"
+      ],
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar",
+      "form": "8-K",
+      "per_company": 5,
+      "ciks": {
+        "TSLA": "0001318605",
+        "UBER": "0001543151",
+        "NVDA": "0001045810"
+      }
+    },
+    {
+      "id": "prices_demo",
+      "type": "stooq",
+      "modes": [
+        "fixtures"
+      ],
+      "url": "https://stooq.com/q/d/l/",
+      "tickers": [
+        "nbrx.us",
+        "cbds.us",
+        "lksp.us"
+      ],
+      "threshold_pct": 2.0,
+      "lookback_days": 3
+    },
+    {
+      "id": "edgar_demo",
+      "type": "edgar",
+      "modes": [
+        "fixtures"
+      ],
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar",
+      "fixture": "edgar_8k.xml",
+      "ciks": {}
+    },
+    {
+      "id": "newswire_demo",
+      "type": "rss",
+      "modes": [
+        "fixtures"
+      ],
+      "url": "https://example-newswire.example/markets/feed.xml",
+      "fixture": "newswire.xml"
+    }
+  ]
+}

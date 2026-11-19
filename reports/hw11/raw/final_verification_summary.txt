@@ -1,0 +1,24 @@
+DATA 260 HOMEWORK 11 FINAL VERIFICATION
+========================================================================
+Student: Srija Taduri
+SID4: 6082
+Domain: Municipal Transit Incidents
+Branch: hw11
+Verified commit: 0f9da443d8ab891ee7ab99f36b4ea89fbfb2153c
+Frozen-label commit: 0d382483f5e86c6b390c12ecff51613de47281e2
+Evaluation run: 20261118-140022-1813
+------------------------------------------------------------------------
+PASS: Required files — 20 required files exist
+PASS: Python and Git — watch.py compiled, branch hw11 verified, and tracked files clean
+PASS: Configuration and policy — personal watchlist, CIKs, allowlist, and policy verified
+PASS: Frozen human labels — 12 labels match frozen commit 0d38248
+PASS: Controlled recovery — controlled interruption, resume, dedupe, and injection verified
+PASS: Muse final status — Muse run completed with four alerts, one duplicate, and zero pending
+PASS: Evaluation metrics — 12/12 decisions, safety metrics, recovery, and zero cost verified
+PASS: Trace and snapshot — HIGH-alert trace, ALREADY_REPORTED retry, and 12-entry ledger verified
+PASS: Documentation — release analysis, AI disclosure, usage, and schedule documented
+PASS: Screenshots — 19 readable-size screenshots and required evidence views verified
+PASS: Secret scan — no common secret formats found in HW11 text evidence
+========================================================================
+FINAL: 11/11 checks passed
+RESULT: PASS
